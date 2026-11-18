@@ -1,15 +1,31 @@
-# ORIVEXY Verify
+# ORIVEXY Verify — website
 
-**Check every IBAN and account holder against the bank certificate before you pay.**
-Odoo module (15, 16, 17, 18, 19, 20) and desktop app for Windows, macOS and Linux. 100 % local.
+Source of **[orivexy.github.io](https://orivexy.github.io/)**, the website of ORIVEXY Verify, an Odoo module that
+checks every supplier payment against the bank's ownership certificate before two different people sign it.
 
-**Comprueba cada IBAN y su titular contra el certificado del banco antes de pagar.**
-Módulo de Odoo (15 a 20) y app de escritorio para Windows, macOS y Linux. Todo en local.
+![ORIVEXY Verify: the validator inside a payment ticket](img/v2/en-validador.webp)
 
-- Web (ES): <https://orivexy.github.io/>
-- Web (EN): <https://orivexy.github.io/en/>
-- Live demo: <https://orivexy.github.io/demo/>
-- Odoo module on Odoo Apps (€449.99 one-time per Odoo version, all in one for Odoo.sh): <https://apps.odoo.com/apps/modules/20.0/orivexy_validator>
-- Desktop app (Windows): no longer sold · [Privacy](https://orivexy.github.io/privacy.html) · [Terms](https://orivexy.github.io/terms.html)
+| | |
+|---|---|
+| Buy the module | [Odoo Apps · €449.99 one-time](https://apps.odoo.com/apps/modules/18.0/orivexy_payments) (Odoo 15 to 20) |
+| Website | [English](https://orivexy.github.io/) · [Español](https://orivexy.github.io/es/) · [Català](https://orivexy.github.io/ca/) |
+| Install on Odoo.sh | [Step-by-step guide (ES)](https://orivexy.github.io/odoo-sh/) |
+| Legal | [Privacy](https://orivexy.github.io/privacy.html) · [Terms](https://orivexy.github.io/terms.html) |
 
-![ORIVEXY Verify](img/banner_en.gif)
+This repository holds only the website. The module itself is sold on Odoo Apps and is not distributed here.
+
+## How the site is built
+
+- `_src/textos.py` — every text, in English, Spanish and Catalan.
+- `_src/build.py` — writes `index.html`, `es/index.html` and `ca/index.html` from those texts.
+- `_src/capturas.py` — crops the real module screenshots into `img/v2/`.
+- `assets/web.css`, `assets/web.js` — styles and the three live parts (document switch, four steps, email check).
+
+```bash
+python _src/build.py
+```
+
+Every company, person and IBAN shown is fictitious (bank code 7031, which does not exist).
+Archive pictures are credited in `assets/credits.json` and in the page footer.
+
+Contact: ericmunizgeneb@gmail.com
