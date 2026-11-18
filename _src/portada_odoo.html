@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- Portada de la ficha de Odoo Apps (1200 x 600). Se renderiza a
+     orivexy-pagos-wt/odoo/orivexy_payments/static/description/cover.png con Playwright. -->
+<html lang="en"><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'H'; font-weight: 300; src: url(../assets/fonts/stack-sans-headline-latin.woff2) format('woff2'); }
+@font-face { font-family: 'T'; font-weight: 400; src: url(../assets/fonts/stack-sans-text-latin.woff2) format('woff2'); }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1200px; height: 600px; overflow: hidden; }
+body { position: relative; background: #08585f; font-family: 'T', sans-serif; color: #0f2747; }
+.top { position: absolute; inset: 0 0 50% 0; background: #f5f8fa; }
+.brand { position: absolute; left: 56px; top: 44px; display: flex; align-items: center; gap: 12px; font-size: 22px; letter-spacing: .02em; }
+.brand img { width: 40px; height: 40px; border-radius: 9px; }
+h1 { position: absolute; left: 52px; top: 300px; transform: translateY(-50%); font-family: 'H'; font-weight: 300;
+     font-size: 78px; line-height: .98; letter-spacing: -.02em; }
+h1 span { display: table; }
+h1 .low { color: #f5f8fa; }
+.sub { position: absolute; left: 56px; bottom: 44px; width: 470px; color: #f5f8fa; font-size: 20px; line-height: 1.4; }
+.shot { position: absolute; right: 48px; top: 120px; width: 520px; border-radius: 12px; overflow: hidden;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, .28); background: #fff; }
+.shot img { display: block; width: 100%; }
+.price { position: absolute; right: 48px; bottom: 44px; color: #f5f8fa; font-size: 20px; }
+.price b { font-family: 'H'; font-weight: 300; font-size: 40px; color: #f2b33d; margin-right: 8px; }
+</style></head><body>
+<div class="top"></div>
+<div class="brand"><img src="../../orivexy-pagos-wt/odoo/orivexy_payments/static/description/icon.png" alt="">ORIVEXY Verify</div>
+<h1><span>PAY THE</span><span class="low">RIGHT PERSON</span></h1>
+<p class="sub">Every supplier IBAN checked against the bank's ownership certificate, two signatures, then the SEPA file. Inside Odoo.</p>
+<div class="shot"><img src="portada_tarjetas.png" alt=""></div>
+<p class="price"><b>€449.99</b>one-time · Odoo 15–20</p>
+</body></html>

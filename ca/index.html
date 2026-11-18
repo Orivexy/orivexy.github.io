@@ -3,228 +3,173 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ORIVEXY Verify · Comprova IBAN i titular abans de pagar</title>
-<meta name="description" content="Abans de pagar, ORIVEXY Verify creua cada IBAN de la remesa amb el certificat de titularitat del banc i et diu quins pagaments van a una altra persona. Mòdul tot en un per a Odoo 15–20 a Odoo.sh. 449,99 €, pagament únic. Tot en local.">
+<title>ORIVEXY Verify · Comprova cada pagament a proveïdors a Odoo abans de pagar</title>
+<meta name="description" content="Mòdul d&#x27;Odoo per a pagaments a proveïdors: cada pagament és un tiquet, el seu IBAN es compara amb el certificat de titularitat del banc, signen dues persones i només llavors es genera el fitxer SEPA. Odoo 15–20, Odoo.sh. 449,99 €, una vegada.">
 <link rel="canonical" href="https://orivexy.github.io/ca/">
-<link rel="alternate" hreflang="en" href="https://orivexy.github.io/">
 <link rel="alternate" hreflang="es" href="https://orivexy.github.io/es/">
 <link rel="alternate" hreflang="ca" href="https://orivexy.github.io/ca/">
+<link rel="alternate" hreflang="en" href="https://orivexy.github.io/">
 <link rel="alternate" hreflang="x-default" href="https://orivexy.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ca_ES">
-<meta property="og:title" content="ORIVEXY Verify · Comprova IBAN i titular abans de pagar">
-<meta property="og:description" content="Abans de pagar, ORIVEXY Verify creua cada IBAN de la remesa amb el certificat de titularitat del banc i et diu quins pagaments van a una altra persona. Mòdul tot en un per a Odoo 15–20 a Odoo.sh. 449,99 €, pagament únic. Tot en local.">
-<meta property="og:image" content="https://orivexy.github.io/img/web-resultados-odoo.jpg">
+<meta property="og:title" content="ORIVEXY Verify · Comprova cada pagament a proveïdors a Odoo abans de pagar">
+<meta property="og:description" content="Mòdul d&#x27;Odoo per a pagaments a proveïdors: cada pagament és un tiquet, el seu IBAN es compara amb el certificat de titularitat del banc, signen dues persones i només llavors es genera el fitxer SEPA. Odoo 15–20, Odoo.sh. 449,99 €, una vegada.">
+<meta property="og:image" content="https://orivexy.github.io/img/v2/es-validador.webp">
 <meta property="og:url" content="https://orivexy.github.io/ca/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0f2747">
 <link rel="icon" href="../img/web-simbolo.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/stack-sans-text-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/stack-sans-headline-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/web.css?v=7beab6a9">
+<link rel="stylesheet" href="../assets/web.css?v=e193337f">
 <script>document.documentElement.classList.add('js')</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ORIVEXY Verify", "applicationCategory": "BusinessApplication", "operatingSystem": "Odoo 15–20 (Odoo.sh, Community, Enterprise)", "description": "Abans de pagar, ORIVEXY Verify creua cada IBAN de la remesa amb el certificat de titularitat del banc i et diu quins pagaments van a una altra persona. Mòdul tot en un per a Odoo 15–20 a Odoo.sh. 449,99 €, pagament únic. Tot en local.", "inLanguage": "ca", "url": "https://orivexy.github.io/ca/", "image": "https://orivexy.github.io/img/web-resultados-odoo.jpg", "author": {"@type": "Person", "name": "Eric Muñiz Genebriera"}, "offers": {"@type": "Offer", "price": "449.99", "priceCurrency": "EUR", "url": "https://apps.odoo.com/apps/modules/18.0/orivexy_validator", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ORIVEXY Verify", "applicationCategory": "BusinessApplication", "operatingSystem": "Odoo 15–20 (Odoo.sh, Community, Enterprise)", "description": "Mòdul d'Odoo per a pagaments a proveïdors: cada pagament és un tiquet, el seu IBAN es compara amb el certificat de titularitat del banc, signen dues persones i només llavors es genera el fitxer SEPA. Odoo 15–20, Odoo.sh. 449,99 €, una vegada.", "inLanguage": "ca", "url": "https://orivexy.github.io/ca/", "image": "https://orivexy.github.io/img/v2/es-validador.webp", "author": {"@type": "Person", "name": "Eric Muñiz Genebriera"}, "offers": {"@type": "Offer", "price": "449.99", "priceCurrency": "EUR", "url": "https://apps.odoo.com/apps/modules/18.0/orivexy_payments", "availability": "https://schema.org/InStock"}}</script>
 </head>
 <body>
+<header class="bar">
+  <a class="bar__brand" href="../"><img src="../img/web-simbolo.svg" width="28" height="28" alt="">ORIVEXY Verify</a>
+  <nav class="bar__nav" aria-label="ORIVEXY Verify"><span class="bar__langs"><a href="../es/" lang="es" hreflang="es">ES</a><a href="../ca/" lang="ca" hreflang="ca" aria-current="page">CA</a><a href=".././" lang="en" hreflang="en">EN</a></span><a class="button button--small" href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments" aria-label="Comprar a Odoo Apps"><span class="wide">Comprar a Odoo Apps</span><span class="narrow" aria-hidden="true">Comprar</span></a></nav>
+</header>
 <main>
-<section class="hero" aria-labelledby="titulo">
-  <div class="hero__stage">
-    <header class="top">
-      <a class="brand" href="../ca/"><img src="../img/web-simbolo.svg" width="30" height="30" alt="">ORIVEXY Verify</a>
-      <nav aria-label="Com funciona"><a class="link " href="#com">Com funciona</a><a class="link opt" href="#pagaments">Pagaments</a><a class="link opt2" href="#preu">Preu</a><span class="langs"><a href="../es/" lang="es" hreflang="es">ES</a><a href="../ca/" lang="ca" hreflang="ca" aria-current="page">CA</a><a href=".././" lang="en" hreflang="en">EN</a></span><a class="button button--small" href="../demo/">Provar la demo</a></nav>
-    </header>
-    <div class="hero__body">
-      <h1 class="hero__title" id="titulo"><span class="hero__a" data-rise>Un IBAN vàlid</span> <span class="hero__b" data-rise style="--d:2">d&#x27;algú altre</span></h1>
-      <div class="reel" role="group" aria-label="Quatre vistes d&#x27;ORIVEXY Verify">
-    <div class="reel__track">
-    <div class="reel__frame is-far"><img src="../img/web-reel-certificado.jpg" width="1008" height="567" alt="Certificat de titularitat fictici amb tres comptes"></div>
-    <div class="reel__frame reel__frame--live" data-ui>
-      <div class="ui-card result-frame">
-        <div class="result-frame__top"><span>Pagament 3 de 9 · remesa de dimarts</span><span>ORIVEXY Verify</span></div>
-        <div class="result-frame__pair">
-          <div><span class="ui-label">A la teva remesa</span><strong>Ficticia Beta 2024 SL</strong><span class="iban">ES25 0011 0022 0033 0044 0055</span></div>
-          <div><span class="ui-label">Al certificat del banc</span><strong>Gamma Servicios Ficticios SA</strong><span class="iban">ES25 0011 0022 0033 0044 0055</span></div>
-        </div>
-        <div class="result-frame__note"><span class="badge badge--other">UN ALTRE TITULAR</span><span>L&#x27;IBAN és al certificat, però a nom d&#x27;una altra empresa.</span></div>
+<section class="hero" aria-labelledby="t">
+  <div class="water water--top"><h1 class="water__h" id="t"><span class="water__line"><span class="water__in">PAGA A QUI</span></span><span class="water__line"><span class="water__in">TOCA</span></span></h1></div>
+  <div class="water water--low" aria-hidden="true"><p class="water__h"><span class="water__line"><span class="water__in">PAGA A QUI</span></span><span class="water__line"><span class="water__in">TOCA</span></span></p></div>
+  <div class="hero__low">
+    <p class="hero__sub">ORIVEXY Verify és un mòdul d&#x27;Odoo que compara cada pagament a proveïdors amb el certificat de titularitat del banc i exigeix dues signatures abans que existeixi el fitxer SEPA. 449,99 €, una vegada.</p>
+    <figure class="hero__shot"><video class="hero__video" src="../img/v2/es-validador.webm" poster="../img/v2/es-validador.webp"
+      width="1280" height="800" autoplay muted loop playsinline preload="metadata" aria-label="El validador dins d&#x27;un tiquet d&#x27;Odoo: el compte de la factura no és el del certificat del banc. Dades fictícies."></video></figure>
+  </div>
+</section>
+<section class="ch ch--verdict" data-verdict="email" aria-labelledby="ctl-t">
+  <div class="verdict__text">
+    <h2 class="h-sec" id="ctl-t" data-ctl-head aria-live="polite">No coincideix.</h2>
+    <p class="lead" data-ctl-p>El correu demana pagar a ES04 7031 0203 4350 0060 0073; el certificat de Talleres Brisa diu ES37 7031 0202 0910 0020 0042. El tiquet es posa en vermell i ningú no el pot signar.</p>
+  </div>
+  <div class="verdict__ctl" data-ui>
+    <fieldset class="seg">
+      <legend>Document adjunt al tiquet</legend>
+      <div class="seg__opts"><label class="seg__opt"><input type="radio" name="doc" value="email" checked><span>Correu de «compte nou»</span></label><label class="seg__opt"><input type="radio" name="doc" value="invoice"><span>Factura</span></label><label class="seg__opt"><input type="radio" name="doc" value="shot"><span>Captura</span></label><label class="seg__opt"><input type="radio" name="doc" value="new"><span>Proveïdor nou</span></label></div>
+    </fieldset>
+    <p class="seg__value"><span class="seg__dot" aria-hidden="true"></span><span data-ctl-value>IBAN no coincident</span></p>
+  </div>
+</section>
+<section class="ch ch--how" aria-labelledby="how-t">
+  <div class="how__left">
+    <h2 class="h-sec" id="how-t" data-how-clause aria-live="polite">Primer, un tiquet per pagament</h2>
+    <p class="body" data-how-p>Qui demana la signatura adjunta el fitxer del banc, una captura de la transferència o la factura. Sense document no hi ha signatures.</p>
+  </div>
+  <div class="how__right" data-ui><figure class="stage__pic is-on" data-stage-pic="0"><img class="" src="../img/v2/es-tablero.webp" width="1600" height="933" alt="El tauler de tiquets a Odoo, amb pagaments ficticis" fetchpriority="high"></figure><figure class="stage__pic" data-stage-pic="1"><img class="" src="../img/v2/es-validador.webp" width="1600" height="822" alt="La pestanya Validador d&#x27;un tiquet: el compte no coincideix amb el certificat" loading="lazy" decoding="async"></figure><figure class="stage__pic" data-stage-pic="2"><img class="" src="../img/v2/es-firma-pendiente.webp" width="1600" height="511" alt="Un tiquet pendent de la segona signatura" loading="lazy" decoding="async"></figure><figure class="stage__pic" data-stage-pic="3"><img class="" src="../img/v2/es-autorizado.webp" width="1600" height="511" alt="Un tiquet autoritzat amb dues signatures" loading="lazy" decoding="async"></figure></div>
+  <div class="how__rail">
+    <label class="sr-only" for="how-range">Els quatre passos d&#x27;un pagament</label>
+    <input id="how-range" type="range" min="0" max="3" step="1" value="0" data-how-range
+           aria-valuetext="Tiquet">
+    <ol class="how__names" aria-hidden="true"><li class="is-on">Tiquet</li><li>Validador</li><li>Primera signatura</li><li>Signat</li></ol>
+  </div>
+</section>
+<section class="board" aria-labelledby="board-t">
+  <div class="tile tile--head"><h2 class="h-sec" id="board-t">Dins del teu Odoo</h2></div>
+  <figure class="tile tile--light tile--certificados" style="--c:6;--r:4" data-reveal>
+      <div class="tile__pic" data-ui><img class="" src="../img/v2/es-certificados.webp" width="1600" height="353" alt="Certificats" loading="lazy" decoding="async"></div>
+      <figcaption><strong>Certificats</strong><span>Un certificat bancari per proveïdor i empresa. Només PDF, mai no se sobreescriu.</span></figcaption>
+    </figure><figure class="tile tile--navy tile--subir" style="--c:3;--r:4" data-reveal>
+      <div class="tile__pic" data-ui><img class="" src="../img/v2/es-subir.webp" width="1100" height="404" alt="Pujar" loading="lazy" decoding="async"></div>
+      <figcaption><strong>Pujar</strong><span>Empresa i proveïdor, obligatoris abans del fitxer.</span></figcaption>
+    </figure><figure class="tile tile--amber tile--semaforo" style="--c:6;--r:2" data-reveal>
+      <div class="tile__pic" data-ui><img class="" src="../img/v2/es-semaforo.webp" width="1400" height="110" alt="Cinc resultats" loading="lazy" decoding="async"></div>
+      <figcaption><strong>Cinc resultats</strong><span>Coincideix, no coincideix, sense certificat, no llegible i revisió manual.</span></figcaption>
+    </figure><figure class="tile tile--deep tile--visor" style="--c:3;--r:4" data-reveal>
+      <div class="tile__pic" data-ui><img class="" src="../img/v2/es-visor.webp" width="1100" height="822" alt="Veure el fitxer" loading="lazy" decoding="async"></div>
+      <figcaption><strong>Veure el fitxer</strong><span>El PDF del banc s&#x27;obre al tiquet.</span></figcaption>
+    </figure><figure class="tile tile--paper2 tile--firmas" style="--c:3;--r:2" data-reveal>
+      <div class="tile__pic" data-ui><img class="" src="../img/v2/es-firmas.webp" width="1400" height="402" alt="Dues signatures" loading="lazy" decoding="async"></div>
+      <figcaption><strong>Dues signatures</strong><span>Mai la mateixa persona dues vegades.</span></figcaption>
+    </figure><figure class="tile tile--light tile--tablero" style="--c:3;--r:2" data-reveal>
+      <div class="tile__pic" data-ui><img class="" src="../img/v2/es-tablero.webp" width="1600" height="933" alt="Tauler de tiquets" loading="lazy" decoding="async"></div>
+      <figcaption><strong>Tauler de tiquets</strong><span>Qui el té i què hi falta.</span></figcaption>
+    </figure><figure class="tile tile--navy tile--panel" style="--c:6;--r:2" data-reveal>
+      <div class="tile__pic" data-ui><img class="" src="../img/v2/es-panel.webp" width="1400" height="467" alt="Panell principal" loading="lazy" decoding="async"></div>
+      <figcaption><strong>Panell principal</strong><span>Pendents, primera i segona signatura, finalitzats.</span></figcaption>
+    </figure><figure class="tile tile--deep tile--actividad" style="--c:3;--r:2" data-reveal>
+      <div class="tile__pic" data-ui><img class="" src="../img/v2/es-actividad.webp" width="1600" height="556" alt="Activitat" loading="lazy" decoding="async"></div>
+      <figcaption><strong>Activitat</strong><span>Cada document pujat, amb qui i quan.</span></figcaption>
+    </figure>
+</section>
+<section class="ch ch--io" aria-labelledby="io-t" data-io>
+  <div class="io__in">
+    <label class="io__label" for="io-email">El correu que va enviar el proveïdor</label>
+    <textarea id="io-email" class="io__email" rows="11" spellcheck="false" data-io-email>De: comptes@talleres-brisa.example
+Assumpte: Noves dades bancàries
+
+Hola,
+a partir d&#x27;aquest mes, pagueu la factura T-0981 al nostre compte nou:
+ES04 7031 0203 4350 0060 0073
+
+Gràcies,
+Talleres Brisa SL</textarea>
+  </div>
+  <div class="io__out">
+    <div class="vcard vcard--mismatch" data-ui data-io-card aria-live="polite">
+      <div class="vcard__top">
+        <span class="vcard__icon" aria-hidden="true"></span>
+        <div><p class="vcard__plain" data-io-plain>El compte del document NO és el del certificat. No el paguis.</p><p class="vcard__src">invoice_T-0981.pdf</p></div>
+        <span class="vcard__badge" data-io-badge>IBAN no coincident</span>
       </div>
-    </div>
-    <div class="reel__frame is-far"><img src="../img/web-reel-odoo.jpg" width="1008" height="567" alt="Resultats d&#x27;una validació a Odoo, amb dades fictícies"></div>
-    <div class="reel__frame is-far"><video src="../img/web-clip-validacion.mp4" poster="../img/web-clip-validacion.jpg" muted loop playsinline preload="metadata" aria-label="Una validació a Odoo, del vídeo d&#x27;instal·lació"></video></div>
-    </div>
-  </div>
-      <div class="hero__foot">
-        <p class="hero__sub" data-rise style="--d:3">ORIVEXY Verify creua cada pagament de la remesa amb el certificat de titularitat del banc i et diu, abans de pagar, quins van a la persona correcta. Mòdul tot en un per a Odoo 15–20 a Odoo.sh: 449,99 €, pagament únic.</p>
-        <div class="hero__actions" data-rise style="--d:4"><a class="button" href="../demo/">Provar la demo</a><a class="link" href="https://apps.odoo.com/apps/modules/18.0/orivexy_validator">Veure-ho a Odoo Apps</a></div>
+      <div class="vcard__compare">
+        <div class="vcard__side"><p class="vcard__lbl">Compte del document</p><p class="vcard__iban" data-io-doc>ES04 7031 0203 4350 0060 0073</p><p class="vcard__src">Talleres Brisa SL</p></div>
+        <div class="vcard__side vcard__side--cert"><p class="vcard__lbl">Compte del certificat</p><p class="vcard__iban">ES37 7031 0202 0910 0020 0042</p><p class="vcard__src">Talleres Brisa SL</p></div>
       </div>
+      <p class="vcard__note" data-io-note>L&#x27;IBAN no és a cap certificat del proveïdor.</p>
+      <p class="vcard__src">certificado_brisa.pdf · Talleres Brisa SL</p>
     </div>
   </div>
+  <h2 class="io__head" id="io-t"><span>Un correu</span> <span>contra el certificat</span></h2>
 </section>
-
-<section class="wrap section" aria-labelledby="intro-t">
-  <h2 class="intro__title" id="intro-t" data-reveal>Què fa</h2>
-  <div class="grid">
-    <p class="intro__lead" data-reveal style="--d:1">Abans d&#x27;enviar una remesa, ORIVEXY Verify busca cada IBAN al certificat de titularitat del banc i compara el nom del titular. Et diu quins pagaments són correctes, quins van a una altra persona i quins no hi apareixen.</p>
-    <div class="intro__cols"><p data-reveal style="--d:2"><b>Per a qui.</b> Per a qui paga proveïdors des d&#x27;Odoo o prepara remeses SEPA: comptabilitat, tresoreria, administració. També per a partners d&#x27;Odoo que l&#x27;instal·len als seus clients.</p><p data-reveal style="--d:3"><b>Què comprova.</b> Que l&#x27;IBAN és vàlid (85 països, longitud i dígits de control), que surt al certificat i que el titular coincideix. Accents, majúscules i «S.L.» davant «SL» no compten; un cognom diferent, sí. I avisa si un IBAN es repeteix a la remesa. El que no es pot llegir (escanejat sense OCR, malmès o protegit) va a revisió manual, mai a correcte.</p><p data-reveal style="--d:4"><b>On.</b> Dins de la teva base de dades d&#x27;Odoo.sh. Els IBAN, els noms i els fitxers no surten de la instal·lació: el mòdul no crida cap servei extern.</p><p data-reveal style="--d:5"><b>Com començar.</b> Prova la demo al navegador, amb dades fictícies i sense registrar-te. Després baixa el mòdul d&#x27;Odoo Apps per a la teva versió d&#x27;Odoo i integra&#x27;l a la teva base de dades.</p><p data-reveal style="--d:6"><b>Comptes de proveïdors.</b> Amb Comptabilitat, cada compte bancari guarda el seu certificat amb data de caducitat i un estat: sense verificar, verificat, caducat o no coincideix.</p><p data-reveal style="--d:7"><b>Canvis d&#x27;IBAN.</b> Si algú canvia l&#x27;IBAN o el titular d&#x27;un compte, torna a «sense verificar», queda una nota al contacte i els responsables reben una tasca.</p><p data-reveal style="--d:8"><b>Pagaments sortints.</b> «Comprovar beneficiaris» revisa els pagaments seleccionats amb els certificats desats. Opcionalment, bloqueja pagar a comptes sense verificar si no hi ha la nota d&#x27;un responsable.</p><p data-reveal style="--d:9"><b>Amb la verificació del banc.</b> Des d&#x27;octubre de 2025 els bancs de la zona euro comproven el beneficiari de cada transferència. ORIVEXY revisa la remesa sencera abans d&#x27;enviar-la i en deixa constància.</p></div>
-  </div>
-</section>
-
-<section class="wrap section how" id="com" aria-labelledby="how-t">
-  <div class="how__inner">
-    <h2 class="head how__title" id="how-t" data-reveal>Dos fitxers i un botó</h2>
-    <div class="how__step" data-reveal>
-      <p class="how__say">Primer, el certificat del banc.</p>
-      <div class="how__call" data-ui><div class="file-chip"><span class="file-chip__icon">PDF</span><span><strong>certificat_titularitat_beta.pdf</strong><br><span class="ui-label">PDF o XML SEPA</span></span></div></div>
-      <div class="how__resp" data-ui><div class="ui-card read-list"><div class="read-list__head"><span>3 comptes llegits</span><span class="badge badge--ok">OK</span></div><div class="read-list__row"><span class="iban">ES14 0415 0026 0037 0048 0059</span><span>Ficticia Beta 2024 SL</span></div><div class="read-list__row"><span class="iban">ES41 0314 0025 0036 0047 0058</span><span>Ficticia Alfa SL</span></div><div class="read-list__row"><span class="iban">ES68 0213 0024 0035 0046 0057</span><span>Carlos Martínez Soler</span></div></div></div>
+<section class="ch ch--price" aria-labelledby="price-t">
+  <div class="ticket">
+    <div class="ticket__main">
+      <h2 class="h-sec" id="price-t">ORIVEXY Verify per a Odoo</h2>
+      <ul class="ticket__lines"><li>Odoo 15, 16, 17, 18, 19 o 20</li><li>Community o Enterprise, Odoo.sh o el teu servidor</li><li>Una carpeta per copiar, res més per instal·lar</li><li>Sense subscripció i sense caducitat</li></ul>
     </div>
-    <div class="how__step" data-reveal>
-      <p class="how__say">Després, la remesa que pagaràs.</p>
-      <div class="how__call" data-ui><pre class="batch-lines" aria-label="TXT, CSV, Excel, PDF o XML SEPA">IBAN | Titular
-ES14 0415 0026 0037 0048 0059 | FICTICIA BETA 2024, S.L.
-ES41 0314 0025 0036 0047 0058 | Ficticia Alfa SA
-ES68 0213 0024 0035 0046 0057 | Carlos Martín Soler
-ES85 0999 0099 0099 0099 0099 | Mario Torres Ficticio
-ES95 0112 0023 0034 0045 0057 | María López Ruiz</pre><span class="ui-label">TXT, CSV, Excel, PDF o XML SEPA</span></div>
-      <div class="how__resp" data-ui><div class="ui-card read-list"><div class="read-list__head"><span>5 pagaments llegits</span><span class="badge badge--ok">OK</span></div></div></div>
+    <div class="ticket__stub">
+      <p class="ticket__num">449,99 €</p>
+      <p class="ticket__per">una vegada per versió d&#x27;Odoo</p>
+      <a class="button button--bar" href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments">Comprar a Odoo Apps</a>
     </div>
-    <div class="how__step how__step--wide" data-reveal>
-      <p class="how__say">I prem VALIDAR.</p>
-      <div class="how__call" data-ui><span class="validate-btn">VALIDAR</span></div>
-      <div class="how__resp" data-ui><div class="ui-card results"><table><thead><tr><th scope="col">IBAN</th><th scope="col">A la remesa</th><th scope="col">Al certificat</th><th scope="col">Resultat</th><th scope="col">Nota</th></tr></thead><tbody><tr><td class="iban">ES14 0415 0026 0037 0048 0059</td><td>FICTICIA BETA 2024, S.L.</td><td>Ficticia Beta 2024 SL</td><td><span class="badge badge--ok">CORRECTE</span></td><td>Només canvien la puntuació i l&#x27;«S.L.»</td></tr><tr><td class="iban">ES41 0314 0025 0036 0047 0058</td><td>Ficticia Alfa SA</td><td>Ficticia Alfa SL</td><td><span class="badge badge--review">REVISIÓ MANUAL</span></td><td>Una altra forma jurídica: ho decideix una persona</td></tr><tr><td class="iban">ES68 0213 0024 0035 0046 0057</td><td>Carlos Martín Soler</td><td>Carlos Martínez Soler</td><td><span class="badge badge--other">UN ALTRE TITULAR</span></td><td>No coincideix amb el titular del certificat</td></tr><tr><td class="iban">ES85 0999 0099 0099 0099 0099</td><td>Mario Torres Ficticio</td><td>—</td><td><span class="badge badge--missing">IBAN NO TROBAT</span></td><td>No és a cap certificat</td></tr><tr><td class="iban">ES95 0112 0023 0034 0045 0057</td><td>María López Ruiz</td><td>—</td><td><span class="badge badge--invalid">IBAN NO VÀLID</span></td><td>Els dígits de control no quadren</td></tr></tbody></table><div class="results__counts ui-label">1 correcte · 1 en revisió · 1 d&#x27;un altre titular · 1 sense certificat · 1 no vàlid</div></div></div>
+    <span class="ticket__notch ticket__notch--a" aria-hidden="true"></span>
+    <span class="ticket__notch ticket__notch--b" aria-hidden="true"></span>
+  </div>
+  <figure class="price__pic"><img src="../img/v2/archivo-chequera.webp" width="1600" height="494" loading="lazy" decoding="async" alt="Un talonari del Bank of New Zealand, segle XIX, obert per les matrius"><figcaption>Talonari del Bank of New Zealand, segle XIX.</figcaption></figure>
+</section>
+<section class="ch ch--faq" aria-labelledby="faq-t">
+  <div class="faq__side">
+    <h2 class="h-sec" id="faq-t">Preguntes</h2>
+    <figure class="faq__pic"><img src="../img/v2/archivo-cheque.webp" width="1400" height="581" loading="lazy" decoding="async" alt="Un xec sense fer servir del Ludlow Old Bank, Anglaterra, segle XIX, amb la línia del beneficiari en blanc"><figcaption>Xec del Ludlow Old Bank, segle XIX.</figcaption></figure>
+  </div>
+  <div class="faq__list"><details name="faq" open><summary>Substitueix la verificació del beneficiari del meu banc?<span class="plus" aria-hidden="true"></span></summary><p>No, la complementa. Des d&#x27;octubre de 2025 els bancs de la zona euro comproven el nom del beneficiari en cada transferència, però l&#x27;empresa pot renunciar a aquesta comprovació en els enviaments per lots. ORIVEXY compara cada pagament amb el certificat que emet el banc del proveïdor abans de signar res, i deixa constància de qui va decidir què.</p></details><details name="faq"><summary>Què ha d&#x27;adjuntar qui demana la signatura?<span class="plus" aria-hidden="true"></span></summary><p>Un document amb el compte: el fitxer del banc (XML o TXT), una captura de la transferència introduïda al banc o la factura. Sense document, el tiquet no pot demanar signatures.</p></details><details name="faq"><summary>Quins certificats fa servir?<span class="plus" aria-hidden="true"></span></summary><p>Només els certificats bancaris pujats a Certificats per a la mateixa empresa i el mateix client o proveïdor. Cadascun és un PDF amb la seva empresa, el seu contacte i la data de pujada, i un de nou mai no en substitueix un d&#x27;anterior.</p></details><details name="faq"><summary>I si no hi ha certificat o no pot llegir el compte?<span class="plus" aria-hidden="true"></span></summary><p>Mai no es marca com a correcte. El tiquet diu «Sense certificat» o «Dades no llegibles» i per què, i decideix una persona.</p></details><details name="faq"><summary>Llegeix captures de pantalla i escanejats?<span class="plus" aria-hidden="true"></span></summary><p>Sí, amb l&#x27;OCR que va dins del mòdul, també a Odoo.sh. Una imatge mai no es dona per vàlida sola: encara que el compte coincideixi, passa a revisió manual.</p></details><details name="faq"><summary>Consulta el banc o mou diners?<span class="plus" aria-hidden="true"></span></summary><p>No. Compara els teus documents amb els certificats que has pujat, genera el fitxer SEPA que tu envies al banc i guarda el registre. No demostra que un certificat sigui autèntic ni que un compte estigui actiu.</p></details><details name="faq"><summary>Amb quines versions d&#x27;Odoo funciona?<span class="plus" aria-hidden="true"></span></summary><p>Odoo 15, 16, 17, 18, 19 i 20, Community o Enterprise, a Odoo.sh o al teu servidor. No a Odoo Online: no admet mòduls propis.</p></details><details name="faq"><summary>Surt cap dada del meu Odoo?<span class="plus" aria-hidden="true"></span></summary><p>No. Tot funciona dins de la teva base de dades i el mòdul no fa crides externes.</p></details></div>
+</section>
+<section class="ch ch--cta" aria-labelledby="cta-t">
+  <div class="cta__text">
+    <h2 class="h-sec" id="cta-t"><span>Comença per</span> <span>un certificat</span></h2>
+    <p class="body">Compra el mòdul a Odoo Apps, copia la seva carpeta a la teva branca d&#x27;Odoo.sh i puja els certificats dels teus proveïdors. El pagament següent ja surt comprovat.</p>
+  </div>
+  <div class="dlg" data-ui role="group" aria-labelledby="dlg-t">
+    <p class="dlg__title" id="dlg-t">Pujar un certificat bancari</p>
+    <div class="dlg__body">
+      <div class="dlg__row"><span class="dlg__lbl">Empresa</span><span class="dlg__val">Empresa Demo SL</span></div>
+      <div class="dlg__row"><label class="dlg__lbl" for="dlg-contact">Client o proveïdor</label><input id="dlg-contact" class="dlg__input" value="Talleres Brisa SL" autocomplete="off"></div>
+      <div class="dlg__row"><span class="dlg__lbl" id="dlg-kind">Client o proveïdor</span><div class="dseg" role="radiogroup" aria-labelledby="dlg-kind"><label class="dseg__opt"><input type="radio" name="kind" value="0"><span>Client</span></label><label class="dseg__opt"><input type="radio" name="kind" value="1" checked><span>Proveïdor</span></label></div></div>
+      <div class="dlg__row"><span class="dlg__lbl">Certificat bancari (PDF)</span><span class="dlg__file">certificado_brisa.pdf</span></div>
     </div>
-  </div>
-</section>
-
-<section class="wrap section grid" aria-labelledby="states-t">
-  <h2 class="head states__title" id="states-t" data-reveal>El que és dubtós ho decideix una persona</h2>
-  
-    <div class="states__row" data-reveal>
-      <p class="states__word">Pendent</p>
-      <div class="states__copy" data-ui><div class="ui-card review-row">
-        <div class="review-row__main"><div><span class="ui-label">A la remesa</span><strong>Juana Pérez Ficticia</strong><span class="iban ui-label">ES84 0516 0027 0038 0049 0060</span></div><div><span class="ui-label">Al certificat</span><strong>Juan Pérez Ficticio</strong><span class="iban ui-label">ES84 0516 0027 0038 0049 0060</span></div><span><span class="badge badge--review">REVISIÓ MANUAL</span></span></div>
-        <p class="review-row__log"><span class="badge badge--missing">PENDENT</span> &nbsp;Nom semblant, no idèntic: Juana i Juan.</p>
-        <div class="review-row__actions"><span class="ui-btn" aria-hidden="true">Iniciar la revisió</span></div>
-      </div></div>
-    </div>
-    <div class="states__row" data-reveal data-review-live>
-      <p class="states__word">En revisió</p>
-      <div class="states__copy" data-ui><div class="ui-card review-row">
-        <div class="review-row__main"><div><span class="ui-label">A la remesa</span><strong>Juana Pérez Ficticia</strong><span class="iban ui-label">ES84 0516 0027 0038 0049 0060</span></div><div><span class="ui-label">Al certificat</span><strong>Juan Pérez Ficticio</strong><span class="iban ui-label">ES84 0516 0027 0038 0049 0060</span></div><span data-review-status class="badge badge--review">EN REVISIÓ</span></div>
-        <p class="review-row__log">Nom semblant, no idèntic: Juana i Juan.</p>
-        <div data-review-actions>
-          <label class="ui-label" for="review-note">Què has comprovat</label>
-          <textarea id="review-note" rows="2">He trucat al proveïdor: el compte és d&#x27;en Juan, no de la Juana. Retinc el pagament.</textarea>
-          <div class="review-row__actions" style="margin-top:8px"><button type="button" class="ui-btn" data-resolve>Resoldre</button><button type="button" class="ui-btn ui-btn--ghost">Descartar</button><span class="review-row__log" data-review-msg role="status"></span></div>
-        </div>
-      </div></div>
-    </div>
-    <div class="states__row" data-reveal id="review-done">
-      <p class="states__word">Resolt</p>
-      <div class="states__copy" data-ui><div class="ui-card review-row">
-        <div class="review-row__main"><div><span class="ui-label">A la remesa</span><strong>Juana Pérez Ficticia</strong><span class="iban ui-label">ES84 0516 0027 0038 0049 0060</span></div><div><span class="ui-label">Al certificat</span><strong>Juan Pérez Ficticio</strong><span class="iban ui-label">ES84 0516 0027 0038 0049 0060</span></div><span><span class="badge badge--ok">RESOLT</span></span></div>
-        <p class="review-row__note">He trucat al proveïdor: el compte és d&#x27;en Juan, no de la Juana. Retinc el pagament.</p>
-        <p class="review-row__log">Laura · comptabilitat · 11/11/2026 10:42 · queda a l&#x27;historial; el resultat no es pot editar</p>
-      </div></div>
-    </div>
-</section>
-
-<section class="wrap lab" data-lab aria-labelledby="lab-t">
-  <h2 class="lab__title" id="lab-t" data-reveal>Prova com compara</h2>
-  <div class="lab__field"><div class="ui-card check" data-ui aria-live="polite">
-        <div class="check__head"><span>Comprovació del pagament</span><span class="ui-label">ORIVEXY Verify</span></div>
-        <div class="check__row"><span class="ui-label">IBAN</span><strong class="iban" data-out="iban">ES14 0415 0026 0037 0048 0059</strong></div>
-        <div class="check__row"><span class="ui-label">Titular a la remesa</span><strong data-out="mine">FICTICIA BETA 2024, S.L.</strong></div>
-        <div class="check__row"><span class="ui-label">Titular al certificat</span><strong data-out="cert">Ficticia Beta 2024 SL</strong></div>
-        <ul class="check__list">
-          <li><span>Format i dígits de control</span><span data-out="c-format" class="yes">Sí</span></li>
-          <li><span>És al certificat</span><span data-out="c-in" class="yes">Sí</span></li>
-          <li><span>Titular</span><span data-out="c-holder" class="yes">Igual després de normalitzar</span></li>
-        </ul>
-        <div class="check__verdict"><span data-out="badge" class="badge badge--ok">CORRECTE</span><span class="check__why" data-out="why">Les mateixes paraules: només canvien majúscules, accents o puntuació.</span></div>
-        <p class="check__foot">Regles simplificades per a aquesta pàgina. La demo fa servir el motor complet.</p>
-      </div></div>
-  <div class="lab__text">
-    <div class="lab__block" data-reveal><h3>Escriu el titular com el tinguis.</h3><p>Majúscules, accents, comes i «S.L.» davant «SL» no compten. L&#x27;ordre de les paraules només és igual si són exactament les mateixes.</p><div class="lab__control"><label for="lab-holder">Titular a la remesa</label><input class="field" id="lab-holder" value="FICTICIA BETA 2024, S.L." autocomplete="off" spellcheck="false"></div></div><div class="lab__block" data-reveal><h3>Canvia la forma jurídica.</h3><p>S.L. davant S.A. o GmbH no és un detall: pot ser una altra empresa. Va a revisió manual, mai a correcte.</p><div class="lab__control"><div class="seg" role="group" aria-label="Canvia la forma jurídica."><button type="button" data-legal="S.L." aria-pressed="false">S.L.</button><button type="button" data-legal="S.A." aria-pressed="false">S.A.</button><button type="button" data-legal="GmbH" aria-pressed="false">GmbH</button></div></div></div><div class="lab__block" data-reveal><h3>Equivoca&#x27;t en un dígit.</h3><p>Una errada trenca els dígits de control de l&#x27;IBAN i es detecta abans de mirar el certificat.</p><div class="lab__control"><div class="seg" role="group" aria-label="Equivoca&#x27;t en un dígit."><button type="button" data-typo="0" aria-pressed="true">IBAN bé</button><button type="button" data-typo="1" aria-pressed="false">Amb una errada</button></div></div></div><div class="lab__block" data-reveal><h3>Treu el certificat.</h3><p>Si l&#x27;IBAN no surt a cap certificat, no es dona per bo: demana el certificat o confirma el compte.</p><div class="lab__control"><label class="switch"><input type="checkbox" id="lab-cert" checked> Certificat de Ficticia Beta carregat</label></div></div>
-  </div>
-</section>
-
-<section class="wrap proof" aria-labelledby="proof-t">
-  <h2 id="proof-t">Instal·lat i provat a</h2>
-  <ul><li><a class="link" href="https://apps.odoo.com/apps/modules/15.0/orivexy_validator">Odoo 15</a></li><li><a class="link" href="https://apps.odoo.com/apps/modules/16.0/orivexy_validator">Odoo 16</a></li><li><a class="link" href="https://apps.odoo.com/apps/modules/17.0/orivexy_validator">Odoo 17</a></li><li><a class="link" href="https://apps.odoo.com/apps/modules/18.0/orivexy_validator">Odoo 18</a></li><li><a class="link" href="https://apps.odoo.com/apps/modules/19.0/orivexy_validator">Odoo 19</a></li><li><a class="link" href="https://apps.odoo.com/apps/modules/20.0/orivexy_validator">Odoo 20</a></li></ul>
-  <p class="proof__note">Provat a Odoo Community 15–20 en un entorn que imita Odoo.sh (instal·lar, validar, actualitzar i desinstal·lar); encara sense provar en un projecte real d&#x27;Odoo.sh. També per a Enterprise; no serveix per a Odoo Online.</p>
-</section>
-
-<section class="wrap section" id="pagaments" aria-labelledby="pay-t">
-  <div class="pay__head">
-    <h2 class="pay__title" id="pay-t" data-reveal><span class="soft">Pagaments a Odoo 18:</span><span>amb doble signatura</span></h2>
-    <a class="button button--ink" href="mailto:ericmunizgeneb@gmail.com?subject=Demanar%20una%20demostració%20%C2%B7%20ORIVEXY%20Verify" data-reveal>Demanar una demostració</a>
-  </div>
-  <p class="pay__intro" data-reveal>En pilot. La mateixa comprovació, dins del circuit complet de pagaments: Tiquets i Validador com a aplicacions pròpies, documents, dues signatures de persones diferents, fitxer SEPA i una auditoria que ningú no pot retocar sense que es noti. S&#x27;instal·la en una branca de proves del teu Odoo 18 i es prova amb dades fictícies abans de tocar res real. Preu a mida. L&#x27;exemple fa servir persones i dades fictícies.</p>
-  <div class="pay__body">
-    <div class="pay__tabs" role="tablist" aria-label="amb doble signatura" aria-orientation="vertical"><button class="pay__tab" role="tab" id="tab-l" aria-controls="panel-l" aria-selected="true" tabindex="0"><b>Laura</b><span>Comptabilitat</span></button><button class="pay__tab" role="tab" id="tab-m" aria-controls="panel-m" aria-selected="false" tabindex="-1"><b>Marc</b><span>Validació</span></button><button class="pay__tab" role="tab" id="tab-a" aria-controls="panel-a" aria-selected="false" tabindex="-1"><b>Ana</b><span>Administració</span></button></div>
-    <div><ol class="pay__bands" role="tabpanel" id="panel-l" aria-labelledby="tab-l"><li class="pay__band"><span class="pay__time">09:05</span><span class="pay__what"><b>Prepara la remesa de dimarts</b><span>12 transferències a proveïdors, importades o creades a mà</span></span><span class="avatar avatar--l" aria-hidden="true">L</span></li><li class="pay__band"><span class="pay__time">09:12</span><span class="pay__what"><b>Puja el certificat de Ficticia Beta</b><span>ORIVEXY el llegeix, el classifica i en treu l&#x27;IBAN i el titular</span></span><span class="avatar avatar--l" aria-hidden="true">L</span></li><li class="pay__band"><span class="pay__time">09:20</span><span class="pay__what"><b>Un pagament queda bloquejat</b><span>El certificat no acredita el compte nou i l&#x27;empresa exigeix certificat per signar</span></span><span class="avatar avatar--l" aria-hidden="true">L</span></li><li class="pay__band"><span class="pay__time">09:31</span><span class="pay__what"><b>Dona la primera signatura als 11 correctes</b><span>El que falta surt en vermell i no deixa avançar</span></span><span class="avatar avatar--l" aria-hidden="true">L</span></li></ol><ol class="pay__bands" role="tabpanel" id="panel-m" aria-labelledby="tab-m" hidden><li class="pay__band"><span class="pay__time">10:02</span><span class="pay__what"><b>Obre el tiquet del pagament bloquejat</b><span>El botó verd reuneix documents, tiquets i validacions del proveïdor</span></span><span class="avatar avatar--m" aria-hidden="true">M</span></li><li class="pay__band"><span class="pay__time">10:10</span><span class="pay__what"><b>Rebutja el canvi de compte</b><span>Un correu demanava pagar en un altre banc; el motiu queda registrat</span></span><span class="avatar avatar--m" aria-hidden="true">M</span></li><li class="pay__band"><span class="pay__time">10:15</span><span class="pay__what"><b>Valida el certificat de Ficticia Beta</b><span>Només un validador o un administrador pot validar o rebutjar documents</span></span><span class="avatar avatar--m" aria-hidden="true">M</span></li></ol><ol class="pay__bands" role="tabpanel" id="panel-a" aria-labelledby="tab-a" hidden><li class="pay__band"><span class="pay__time">11:40</span><span class="pay__what"><b>Dona la segona signatura</b><span>Ha de ser una altra persona: qui va signar primer no pot signar dues vegades</span></span><span class="avatar avatar--a" aria-hidden="true">A</span></li><li class="pay__band"><span class="pay__time">11:45</span><span class="pay__what"><b>Genera el fitxer SEPA</b><span>Només amb el que s&#x27;ha aprovat; si algú canvia un import, les signatures deixen de valer</span></span><span class="avatar avatar--a" aria-hidden="true">A</span></li><li class="pay__band"><span class="pay__time">12:00</span><span class="pay__what"><b>Revisa l&#x27;auditoria</b><span>Qui ha fet què i quan, amb l&#x27;abans i el després; ningú no la pot retocar sense que es noti</span></span><span class="avatar avatar--a" aria-hidden="true">A</span></li></ol></div>
-  </div>
-  <div class="pay__shots">
-    <figure data-reveal><img src="../img/web-pagos-tablero.jpg" width="1600" height="894" loading="lazy" alt="Tauler de tiquets de pagaments a Odoo, amb dades fictícies"><figcaption>L&#x27;aplicació Tiquets: qui l&#x27;ha creat, a qui està assignat, què falta i el pas següent.</figcaption></figure>
-    <figure data-reveal style="--d:1"><img src="../img/web-pagos-relacionado.jpg" width="1600" height="950" loading="lazy" alt="Tiquet amb el resultat de «Validar comptes bancaris», amb dades fictícies"><figcaption>«Validar comptes bancaris» en un tiquet: cada IBAN dels seus documents, davant dels certificats del proveïdor.</figcaption></figure>
-  </div>
-</section>
-
-<section class="wrap section" aria-labelledby="inst-t">
-  <div class="inst__head">
-    <h2 class="head" id="inst-t" data-reveal>Instal·lar-lo a Odoo.sh</h2>
-    <p data-reveal style="--d:1">Un vídeo de 8 minuts, amb subtítols en castellà, català i anglès: de la compra a Odoo Apps a la primera validació.</p>
-  </div>
-  <div class="inst__tiles"><a class="inst__tile" href="../odoo-sh/" data-reveal style="--d:0"><div class="inst__pic"><img src="../img/web-instalar-1.jpg" width="960" height="540" loading="lazy" alt="Fotograma del vídeo d&#x27;instal·lació: Preparació · Baixar-lo d&#x27;Odoo Apps"></div><div class="inst__strip"><b>Preparació</b><span>00:51 · Baixar-lo d&#x27;Odoo Apps</span></div></a><a class="inst__tile" href="../odoo-sh/" data-reveal style="--d:1"><div class="inst__pic"><img src="../img/web-instalar-2.jpg" width="960" height="540" loading="lazy" alt="Fotograma del vídeo d&#x27;instal·lació: Instal·lació · La branca a Odoo.sh"></div><div class="inst__strip"><b>Instal·lació</b><span>02:19 · La branca a Odoo.sh</span></div></a><a class="inst__tile" href="../odoo-sh/" data-reveal style="--d:2"><div class="inst__pic"><img src="../img/web-instalar-3.jpg" width="960" height="540" loading="lazy" alt="Fotograma del vídeo d&#x27;instal·lació: Configuració · Qui veu què"></div><div class="inst__strip"><b>Configuració</b><span>03:31 · Qui veu què</span></div></a><a class="inst__tile" href="../odoo-sh/" data-reveal style="--d:3"><div class="inst__pic"><img src="../img/web-instalar-4.jpg" width="960" height="540" loading="lazy" alt="Fotograma del vídeo d&#x27;instal·lació: Demostració · La primera validació"></div><div class="inst__strip"><b>Demostració</b><span>04:23 · La primera validació</span></div></a></div>
-  <div class="inst__more">
-    <div data-reveal><h3>Després, al teu Odoo</h3><ol><li>Espera que la branca surti en verd: no hi ha llibreries per instal·lar.</li><li>Obre Validació › Provar amb dades d&#x27;exemple: un semàfor de colors resumeix la remesa i cada fila diu per què.</li><li>Activa el mode desenvolupador, actualitza la llista d&#x27;aplicacions, cerca «ORIVEXY» i prem Activa.</li></ol><p class="small muted" style="margin-top:12px">Fes servir el PDF amb text que dona el banc o l&#x27;XML SEPA: Odoo.sh no llegeix PDF escanejats (imatges).</p></div>
-    <div data-reveal style="--d:1"><h3>Baixa&#x27;l per a Odoo.sh</h3><p>Compra el mòdul a Odoo Apps, tria la teva versió d&#x27;Odoo i baixa el ZIP. Copia les dues carpetes del ZIP, orivexy_validator i orivexy_validator_account, a l&#x27;arrel d&#x27;una branca del teu repositori i fes push. El complement orivexy_validator_account només s&#x27;instal·la si fas servir Facturació. Tot hi va a dins: no cal instal·lar res més.</p>
-      <div class="code"><pre><code id="cmd">git add orivexy_validator orivexy_validator_account && git commit -m "ORIVEXY Verify" && git push</code></pre><button type="button" data-copy="cmd">Copiar</button></div>
-      <div class="price__actions"><a class="button" href="https://apps.odoo.com/apps/modules/18.0/orivexy_validator">Baixar a Odoo Apps</a><a class="link" href="../odoo-sh/">Guia pas a pas amb vídeo</a></div></div>
-  </div>
-</section>
-
-<section class="wrap price" id="preu" aria-labelledby="price-t">
-  <div class="price__text">
-    <h2 id="price-t">Un preu, una vegada</h2>
-    <p>Sense subscripció i sense caducitat. El mòdul es compra a Odoo Apps, una vegada per cada versió d&#x27;Odoo, i s&#x27;instal·la a la teva base de dades d&#x27;Odoo.sh copiant dues carpetes.</p>
-  </div>
-  <div class="price__fig">
-    <p class="price__num nums"><span>449,99</span><span class="price__cur">€</span><span class="price__per">una vegada</span></p>
-    <img class="price__mark" src="../img/web-simbolo.svg" width="100" height="100" alt="">
-    <ul class="price__list"><li>Odoo 15, 16, 17, 18, 19 o 20, Community o Enterprise</li><li>Tot en un per a Odoo.sh: res a instal·lar</li><li>Sense subscripció i sense caducitat</li><li>Es compra i es baixa a Odoo Apps</li></ul>
-    <p class="price__alt">Els pagaments amb doble signatura per a Odoo 18 són en pilot i tenen preu a mida per a cada empresa: <a class="link" href="mailto:ericmunizgeneb@gmail.com?subject=Pagaments%20amb%20doble%20signatura%20ORIVEXY%20Verify">demana una demostració per correu</a> i t'explico com funciona.</p>
-    <div class="price__actions"><a class="button" href="https://apps.odoo.com/apps/modules/18.0/orivexy_validator">Comprar a Odoo Apps</a></div>
-  </div>
-</section>
-
-<section class="wrap section faq" aria-labelledby="faq-t">
-  <h2 class="faq__title" id="faq-t">Preguntes</h2>
-  <div class="faq__list"><details name="faq"><summary>Substitueix la verificació del beneficiari del banc?</summary><p>No, la complementa. Des del 9 d&#x27;octubre de 2025 els bancs de la zona euro han de comprovar nom i IBAN a les transferències en euros, però en els enviaments per lots l&#x27;empresa hi pot renunciar. ORIVEXY revisa tota la remesa abans d&#x27;enviar-la, contra el certificat de titularitat que emet el banc del proveïdor, i deixa constància de què s&#x27;ha revisat i qui ho ha decidit.</p></details><details name="faq"><summary>Què passa si un nom està escrit diferent?</summary><p>Accents, majúscules, puntuació i «S.L.» davant «SL» no compten. L&#x27;ordre de les paraules només s&#x27;ignora si hi surten exactament les mateixes. Un cognom diferent o que falta es marca, i els casos dubtosos van a revisió manual.</p></details><details name="faq"><summary>Consulta el banc o bloqueja pagaments?</summary><p>No consulta el banc: compara la remesa amb el certificat que tu aportes. No demostra que un compte existeixi o estigui actiu ni que el certificat sigui autèntic. El validador no bloqueja pagaments: et diu quins revisar. Si fas servir Facturació, el complement pot impedir confirmar pagaments a comptes no verificats; ve desactivat.</p></details><details name="faq"><summary>Quins fitxers accepta?</summary><p>PDF, XML (també SEPA pain.001 i pain.008), XLSX, DOCX, CSV, TXT, JSON, ZIP i les imatges JPG, JPEG, PNG i WEBP, tant en certificats com en el fitxer a comprovar. Les imatges i els PDF escanejats necessiten OCR al servidor; si no n&#x27;hi ha, fes servir el PDF amb text del banc o l&#x27;XML SEPA. El fitxer a comprovar admet fins a 16 MB i cada certificat fins a 64 MB; les remeses de més de 2.000 files es validen en segon pla. A Odoo, els resultats s&#x27;exporten a PDF, CSV i Excel amb els IBAN emmascarats.</p></details><details name="faq"><summary>Funciona a Odoo Online?</summary><p>No: Odoo Online no admet mòduls propis. Està fet per a Odoo.sh, amb Odoo 15, 16, 17, 18, 19 o 20, Community o Enterprise.</p></details><details name="faq"><summary>Les meves dades surten de l&#x27;empresa?</summary><p>No. Tot es processa a la teva base de dades d&#x27;Odoo.sh; el mòdul no fa crides externes i mai no envia IBAN, noms ni fitxers fora de la instal·lació.</p></details><details name="faq"><summary>En quins idiomes està?</summary><p>En català, castellà i anglès; les notes de cada resultat, en castellà. Llegeix certificats en 9 idiomes i valida IBAN dels 85 països que el fan servir.</p></details><details name="faq"><summary>Com sé que l&#x27;encerta?</summary><p>A la versió 0.1.13 es va mesurar amb 2.000 parells sintètics de noms semblants: cap «correcte» fals. La versió publicada passa més de 750 proves automàtiques. Tot i així, confirma-ho sempre abans de pagar.</p></details><details name="faq"><summary>Ho puc provar abans?</summary><p>Sí: la demo funciona al navegador amb dades fictícies, sense registrar-te. Si vols provar-lo amb els teus fitxers, escriu-me i ho provem junts al teu equip; no enviïs dades bancàries per correu.</p></details></div>
-</section>
-
-<section class="wrap contact" aria-labelledby="contact-t">
-  <div class="contact__inner">
-    <h2 id="contact-t" data-reveal><span class="soft">Vols provar una remesa?</span>Escriu-me i ho mirem.</h2>
-    <form data-contact data-reveal style="--d:1">
-      <label class="sr-only" for="contact-q">La teva pregunta i el teu correu</label>
-      <input id="contact-q" name="q" placeholder="La teva pregunta i el teu correu" autocomplete="off">
-      <button type="submit" aria-label="Enviar per correu"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-    </form>
-    <p class="contact__hint">S&#x27;obrirà el teu programa de correu amb el missatge a punt. No hi posis IBAN ni dades bancàries.</p>
-    <dl><div><dt>Correu</dt><dd><a class="link" href="mailto:ericmunizgeneb@gmail.com">ericmunizgeneb@gmail.com</a></dd></div><div><dt>Odoo Apps</dt><dd><a class="link" href="https://apps.odoo.com/apps/modules/18.0/orivexy_validator">apps.odoo.com · orivexy_validator</a></dd></div><div><dt>Des de</dt><dd>Espanya</dd></div></dl>
+    <div class="dlg__foot"><a class="button" href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments">Aconsegueix-lo a Odoo Apps</a></div>
   </div>
 </section>
 </main>
-
-<footer class="foot">
-  <div class="tile tile--say"><p>Comprova-ho abans de pagar.</p><p class="foot__legal">© 2026 ORIVEXY · Eric Muñiz Genebriera, desenvolupador independent (Espanya). Els exemples fan servir persones, empreses i IBAN ficticis. · <a href="mailto:ericmunizgeneb@gmail.com">ericmunizgeneb@gmail.com</a></p></div>
-  <nav class="tile tile--nav" aria-label="ORIVEXY Verify"><ul><li><a href="../demo/">Demo</a></li><li><a href="../odoo-sh/">Instal·lar a Odoo.sh</a></li><li><a href="https://apps.odoo.com/apps/modules/18.0/orivexy_validator">Odoo Apps</a></li><li><a href="../privacy.html">Privadesa</a></li><li><a href="../terms.html">Condicions</a></li></ul></nav>
-  <div class="tile tile--time"><span class="small muted">Hora a Espanya</span><strong data-clock></strong></div>
-  <div class="tile tile--mail"><a href="mailto:ericmunizgeneb@gmail.com">ericmunizgeneb@gmail.com</a></div>
-  <div class="tile tile--word" aria-hidden="true"><span>ORIVEXY Verify</span></div>
-  <a class="tile tile--go" href="../demo/"><p>Prova la demo, sense registrar-te</p><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><path d="M14 42L42 14M20 14h22v22" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="square"/></svg></a>
+<footer class="foot" aria-label="ORIVEXY Verify">
+  <div class="foot__top"><div class="foot__notes"><p>ORIVEXY Verify · Eric Muñiz Genebriera, desenvolupador independent, Espanya.</p><p>Totes les persones, empreses i IBAN d&#x27;aquesta pàgina són ficticis.</p></div><a class="foot__up" href="#t">Tornar a dalt</a></div>
+  <a class="foot__mail" href="mailto:ericmunizgeneb@gmail.com" aria-label="Escriure a ORIVEXY: ericmunizgeneb@gmail.com"><span>ericmunizgeneb</span><span>@gmail.com</span></a>
+  <div class="foot__meta"><p><a href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments">Odoo Apps</a> · <a href="../privacy.html">Privadesa</a> · <a href="../terms.html">Condicions</a></p><p>© 2026 ORIVEXY · Imatges: <a href="https://commons.wikimedia.org/wiki/File:ChequeRockeEyton.jpg">xec, Ludlow Old Bank</a> (domini públic) i <a href="https://commons.wikimedia.org/wiki/File:Chequebook_(AM_793743-1).jpg">talonari, Bank of New Zealand</a> (CC BY 4.0), via Wikimedia Commons</p><p>Espanya · 2026</p></div>
 </footer>
-<script type="application/json" id="i18n">{"yes": "Sí", "no": "No", "notChecked": "Sense comprovar", "copy": "Copiar", "copied": "Copiada", "copyFail": "Copia-la a mà", "why": {"identical": "Coincideix exactament.", "punct": "Les mateixes paraules: només canvien majúscules, accents o puntuació.", "order": "Les mateixes paraules en un altre ordre.", "legal": "Una altra forma jurídica: pot ser una altra empresa. Ho decideix una persona.", "legalMissing": "En un dels dos falta la forma jurídica: ho decideix una persona.", "similar": "S'assembla, però no és igual: ho decideix una persona.", "other": "No coincideix amb el titular del certificat. Retén el pagament.", "empty": "Escriu un titular.", "invalid": "Els dígits de control no quadren: corregeix el número.", "missing": "Aquest IBAN no és a cap certificat: demana el certificat o confirma el compte."}, "how": {"identical": "Idèntic", "normalised": "Igual després de normalitzar", "similar": "Semblant", "different": "Diferent"}, "review": {"resolved": "RESOLT", "by": "Tu", "needNote": "Escriu què has comprovat: la nota és obligatòria."}, "result": {"ok": "CORRECTE", "review": "REVISIÓ MANUAL", "other": "UN ALTRE TITULAR", "missing": "IBAN NO TROBAT", "invalid": "IBAN NO VÀLID"}, "mail": "ericmunizgeneb@gmail.com", "mailSubject": "ORIVEXY Verify: consulta des del web", "lab": {"iban": "ES14 0415 0026 0037 0048 0059", "ibanTypo": "ES14 0415 0026 0037 0048 0050", "certHolder": "Ficticia Beta 2024 SL", "noCert": "—"}}</script>
-<script src="../assets/web.js?v=7beab6a9" defer></script>
+<script type="application/json" id="i18n">{"ctl": {"email": ["No coincideix.", "IBAN no coincident", "El correu demana pagar a ES04 7031 0203 4350 0060 0073; el certificat de Talleres Brisa diu ES37 7031 0202 0910 0020 0042. El tiquet es posa en vermell i ningú no el pot signar."], "invoice": ["Coincideix.", "IBAN coincident", "El compte de la factura és el del certificat bancari de Suministros Nimbo, a nom del mateix titular. El tiquet pot passar a signatures."], "shot": ["El mira una persona.", "Revisió manual", "El compte de la captura coincideix, però una imatge mai no és prova per si sola: algú la revisa abans de la primera signatura."], "new": ["Encara sense certificat.", "Sense certificat", "Distribuciones Ocaso no té certificat bancari a Odoo. Res no es dona per correcte fins que se'n puja un."]}, "how": [["Tiquet", "Primer, un tiquet per pagament", "Qui demana la signatura adjunta el fitxer del banc, una captura de la transferència o la factura. Sense document no hi ha signatures."], ["Validador", "Després, document contra certificat", "El seu IBAN es compara amb el certificat de la mateixa empresa i proveïdor, caràcter a caràcter. Un compte diferent surt en vermell."], ["Primera signatura", "Llavors, una primera signatura", "Un primer signant amb nom aprova aquesta versió exacta del pagament. Si alguna cosa canvia, la signatura deixa de valer."], ["Signat", "Finalment, signa una altra persona", "La segona signatura mai no és de qui ha signat primer. Només llavors es genera el fitxer SEPA per al banc, amb el que s'ha aprovat."]], "io": {"match": ["El compte del document és el del certificat.", "IBAN coincident", "L'IBAN i el titular són al certificat."], "mismatch": ["El compte del document NO és el del certificat. No el paguis.", "IBAN no coincident", "L'IBAN no és a cap certificat del proveïdor."], "invalid": ["El compte del document NO és el del certificat. No el paguis.", "IBAN no coincident", "L'IBAN no és vàlid (dígits de control)."], "none": ["No s'ha pogut llegir el compte al document.", "Dades no llegibles", "No s'ha trobat cap IBAN al document."]}, "cert": "ES3770310202091000200042"}</script>
+<script src="../assets/web.js?v=e193337f" defer></script>
 </body>
 </html>
