@@ -5,7 +5,7 @@
 <meta property="og:title" content="Instalar ORIVEXY Verify en Odoo.sh">
 <meta property="og:image" content="https://orivexy.github.io/odoo-sh/miniatura.jpg">
 <link rel="canonical" href="https://orivexy.github.io/odoo-sh/">
-<link rel="icon" href="../demo/logo.png">
+<link rel="icon" href="../img/web-simbolo.svg">
 <style>
 :root { --fondo:#F6F8FB; --texto:#0F1E3D; --suave:#526378; --borde:#D5DDE7; --marino:#0F2747; --verde:#0E7C86; }
 * { box-sizing:border-box; }
@@ -36,7 +36,7 @@ a { color:var(--verde); }
 footer { border-top:1px solid var(--borde); padding:24px 0 48px; color:var(--suave); font-size:.95rem; }
 </style></head><body>
 <header><div class="ancho">
-  <a class="marca" href="../"><img src="../demo/logo.png" alt=""> ORIVEXY Verify</a>
+  <a class="marca" href="../"><img src="../img/web-simbolo.svg" alt=""> ORIVEXY Verify</a>
   <h1>Instalar ORIVEXY Verify en Odoo.sh</h1>
   <p>Vídeo tutorial completo, de la descarga en Odoo Apps a la primera validación. Debajo tienes la misma guía por escrito.</p>
 </div></header>
@@ -47,16 +47,16 @@ footer { border-top:1px solid var(--borde); padding:24px 0 48px; color:var(--sua
     <track kind="subtitles" srclang="ca" label="Català" src="odoo-sh-installation.ca.vtt">
     <track kind="subtitles" srclang="en" label="English" src="odoo-sh-installation.en.vtt">
   </video></div>
-  <p class="aviso"><strong>Qué enseña el vídeo:</strong> está grabado con el paquete completo de Odoo 18. El módulo de Odoo Apps (ORIVEXY Verify) incluye el validador; el panel con Tickets y la doble firma son del paquete de pagos, que no se vende en Odoo Apps.</p>
+  <p class="aviso"><strong>Qué enseña el vídeo:</strong> está grabado con una versión anterior en Odoo 18. Desde la 0.1 de Odoo Apps todo va en un solo módulo, <code>orivexy_payments</code>, con los tickets, el validador dentro de cada ticket y la doble firma; los pasos de instalación son los mismos.</p>
   <div class="capitulos"><b>Capítulos:</b> <a href="#" onclick="var v=document.querySelector('video');v.currentTime=0;v.play();return false">00:00 · 1. Introducción</a><a href="#" onclick="var v=document.querySelector('video');v.currentTime=51;v.play();return false">00:51 · 2. Preparación</a><a href="#" onclick="var v=document.querySelector('video');v.currentTime=139;v.play();return false">02:19 · 3. Instalación</a><a href="#" onclick="var v=document.querySelector('video');v.currentTime=211;v.play();return false">03:31 · 4. Configuración</a><a href="#" onclick="var v=document.querySelector('video');v.currentTime=263;v.play();return false">04:23 · 5. Demostración</a><a href="#" onclick="var v=document.querySelector('video');v.currentTime=412;v.play();return false">06:52 · 6. Comprobación</a></div>
   <div class="descargas">
     <a href="odoo-sh-installation.mp4" download>Descargar el vídeo (MP4)</a>
     Subtítulos: <a href="odoo-sh-installation.srt" download>Español</a> · <a href="odoo-sh-installation.ca.srt" download>Català</a> · <a href="odoo-sh-installation.en.srt" download>English</a>
-    <a href="https://apps.odoo.com/apps/modules/18.0/orivexy_validator" target="_blank" rel="noopener">ORIVEXY Verify en Odoo Apps</a>
+    <a href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments" target="_blank" rel="noopener">ORIVEXY Verify en Odoo Apps</a>
   </div>
 </div>
 <main class="ancho" id="guia"><h1>ORIVEXY Verify para Odoo · Manual del cliente</h1>
-<p>Versión del módulo: <strong>0.1.17</strong> · Odoo 15, 16, 17, 18, 19 y 20 (Community y Enterprise, en Odoo.sh) · 449,99 € pago único por versión de Odoo en Odoo Apps.
+<p>Versión del módulo: <strong>0.1</strong> · Odoo 15, 16, 17, 18, 19 y 20 (Community y Enterprise, en Odoo.sh) · 449,99 € pago único por versión de Odoo en Odoo Apps.
 Probado en Odoo Community 15–20 en un entorno que imita Odoo.sh; aún sin probar en un proyecto real de Odoo.sh.
 Vídeo de instalación en Odoo.sh: esta página</p>
 <p>ORIVEXY Verify comprueba, <strong>antes de pagar</strong>, que cada IBAN de una remesa pertenece a quien dice ser.
@@ -108,24 +108,22 @@ Odoo: ningún dato bancario sale de tu servidor.</p>
 <h3>2.1 En Odoo.sh (paso a paso)</h3>
 <ol>
 <li><strong>Compra y descarga.</strong> En Odoo Apps, elige la versión de Odoo de tu proyecto y compra ORIVEXY Verify
-   (pago único por versión). Descarga el ZIP. Dentro hay dos carpetas: <code>orivexy_validator</code> (el validador) y <code>orivexy_validator_account</code>
-   (el complemento para cuentas bancarias y pagos salientes, que se instala solo si usas Facturación).</li>
+   (pago único por versión). Descarga el ZIP. Dentro hay una sola carpeta: <code>orivexy_payments</code> (tickets, validador, doble firma, ficheros SEPA y comprobaciones de Contabilidad).</li>
 <li><strong>Añade el módulo al repositorio.</strong> En el repositorio de GitHub de tu proyecto, crea una rama de pruebas
-   y copia las dos carpetas, <code>orivexy_validator</code> y <code>orivexy_validator_account</code>, en la raíz de la rama, junto a tus otros módulos.
+   y copia la carpeta <code>orivexy_payments</code> en la raíz de la rama, junto a tus otros módulos.
    No hay que instalar librerías: todo va dentro del módulo.</li>
 <li><strong>Sube la rama</strong> a GitHub.
    <code>bash
    git checkout -b orivexy-staging
-   cp -r ~/Descargas/orivexy_validator ~/Descargas/orivexy_validator_account .
-   git add orivexy_validator orivexy_validator_account &amp;&amp; git commit -m "ORIVEXY Verify" &amp;&amp; git push -u origin orivexy-staging</code>
-   Sin terminal: en GitHub, <em>Add file › Upload files</em> para las dos carpetas.</li>
+   cp -r ~/Descargas/orivexy_payments .
+   git add orivexy_payments &amp;&amp; git commit -m "ORIVEXY Verify" &amp;&amp; git push -u origin orivexy-staging</code>
+   Sin terminal: en GitHub, <em>Add file › Upload files</em> para la carpeta.</li>
 <li><strong>Construye en Staging.</strong> En Odoo.sh, pestaña <em>Branches</em>: la rama aparece sola. Arrástrala a <em>Staging</em>
    y espera a que el build esté en verde.</li>
 <li><strong>Entra</strong> con <em>Connect</em> en la base de datos de pruebas.</li>
 <li><strong>Activa el modo desarrollador:</strong> <em>Ajustes</em> › al final de la página › <em>Activar modo de desarrollador</em>.</li>
 <li><strong>Actualiza la lista:</strong> <em>Aplicaciones</em> › <em>Actualizar lista de aplicaciones</em> › <em>Actualizar</em>.</li>
-<li><strong>Instala:</strong> busca «ORIVEXY» y pulsa <em>Activar</em> en ORIVEXY Verify. Al terminar, aparece en el menú. Si tienes Facturación,
-   el complemento <code>orivexy_validator_account</code> se instala solo; si instalas Facturación más tarde, se instalará entonces.</li>
+<li><strong>Instala:</strong> busca «ORIVEXY» y pulsa <em>Activar</em> en ORIVEXY Verify. Al terminar, aparece en el menú (instala también Facturación).</li>
 <li><strong>Producción.</strong> Cuando todo esté bien en Staging, fusiona la rama en la de producción y repite los
     pasos 6 a 8 en la base de datos de producción (Odoo.sh no instala módulos nuevos por su cuenta).</li>
 </ol>
@@ -227,15 +225,15 @@ resultado («Coincide exactamente», «No coincide con el titular del certificad
 <p>Un IBAN repetido en la misma remesa se marca con «⚠ IBAN repetido N veces» (posible pago doble).</p>
 <p><strong>Límites:</strong> ORIVEXY compara tu remesa con el certificado que tú aportas. No consulta al banco, no
 demuestra que una cuenta exista ni que el certificado sea auténtico. El validador no bloquea pagos: te dice cuáles revisar.
-Si usas Facturación, el complemento <code>orivexy_validator_account</code> puede impedir confirmar pagos a cuentas no verificadas;
+Con Facturación, el módulo puede impedir confirmar pagos a cuentas no verificadas;
 viene desactivado y se activa por empresa.</p>
 <hr />
 <h2>5. Actualizar a una versión nueva</h2>
 <ol>
 <li>Descarga el ZIP nuevo desde Odoo Apps (tu compra incluye las actualizaciones de esa versión de Odoo).</li>
-<li>Sustituye las carpetas <code>orivexy_validator</code> y <code>orivexy_validator_account</code> del repositorio por las nuevas.</li>
+<li>Sustituye la carpeta <code>orivexy_payments</code> del repositorio por la nueva.</li>
 <li>Haz push del cambio a una rama de pruebas y construye en Staging.</li>
-<li><em>Aplicaciones</em> › busca ORIVEXY › menú ⋮ › <strong>Actualizar</strong> en ORIVEXY Verify y, si está instalado, también en el complemento de cuentas y pagos. Comprueba una validación.</li>
+<li><em>Aplicaciones</em> › busca ORIVEXY › menú ⋮ › <strong>Actualizar</strong> en ORIVEXY Verify. Comprueba una validación.</li>
 <li>Fusiona en producción y actualiza también allí.</li>
 </ol>
 <p>Las validaciones anteriores se conservan. Para rellenar los campos nuevos de una validación antigua, pulsa <em>Revalidar</em>.</p>
@@ -262,7 +260,7 @@ validaciones guardadas</strong>: exporta antes lo que quieras conservar. Despué
 </tr>
 <tr>
 <td>«No se ha encontrado el motor de validación»</td>
-<td>La carpeta se copió incompleta: vuelve a copiar <code>orivexy_validator</code> entera (incluida <code>vendor/</code>).</td>
+<td>La carpeta se copió incompleta: vuelve a copiar <code>orivexy_payments</code> entera (incluida <code>vendor/</code>).</td>
 </tr>
 <tr>
 <td>Un certificado no da resultados</td>
@@ -287,7 +285,7 @@ No, la complementa: ORIVEXY revisa toda la remesa antes de enviarla y deja const
 <p><strong>¿Mis datos salen de mi Odoo?</strong> No. Todo se procesa en tu servidor; el módulo no hace llamadas externas.</p>
 <p><strong>¿Hay cuotas?</strong> No. Son 449,99 €, pago único por versión de Odoo en Odoo Apps. Sin suscripciones.</p>
 <p><strong>¿Funciona con varias empresas?</strong> Sí. Cada validación pertenece a una empresa y los permisos lo respetan.</p>
-<p><strong>¿Puedo probarlo antes?</strong> Sí: hay una demo en el navegador con datos ficticios en <a href="https://orivexy.github.io/demo/">https://orivexy.github.io/demo/</a>.</p>
+<p><strong>¿Puedo probarlo antes?</strong> La web enseña el módulo funcionando con datos ficticios: <a href="https://orivexy.github.io/es/">orivexy.github.io/es</a>.</p>
 <p><strong>¿Qué pasa si un nombre está escrito distinto?</strong> Tildes, mayúsculas, puntuación y «S.L.» frente a «SL» no
 cuentan. El orden de las palabras solo se ignora si son exactamente las mismas. Un apellido distinto o que
 falta se marca, y los casos dudosos van a revisión manual.</p>
