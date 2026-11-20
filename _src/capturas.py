@@ -16,7 +16,7 @@ CORTES = {
     "autorizado": ("ticket_autorizado", (0, 60, 1440, 520), 1600),
     "certificados": ("certificados", (0, 60, 1440, 378), 1600),
     "actividad": ("actividad", (0, 60, 1440, 560), 1600),
-    "panel": ("panel", (90, 40, 1350, 460), 1400),
+    "panel": ("panel", (90, 40, 1350, 520), 1400),
     "visor": ("visor_certificado", None, 1100),
     "subir": ("subir_certificado", None, 1100),
     "semaforo": ("semaforo_incidencia", None, 1400),
