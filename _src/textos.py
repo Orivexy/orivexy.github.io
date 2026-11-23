@@ -89,7 +89,7 @@ EN = {
     },
     # Section 5: the ticket
     "price_title": "ORIVEXY Verify for Odoo",
-    "price_lines": ["Odoo 15, 16, 17, 18, 19 or 20", "Community or Enterprise, Odoo.sh or your own server",
+    "price_lines": ["Odoo 15, 16, 17, 18, 19 or 20", "Only for Odoo.sh",
                     "One folder to copy, nothing else to install", "No subscription and no expiry"],
     "price_num": "€449.99", "price_per": "once per Odoo version",
     # Section 6: questions
@@ -117,10 +117,12 @@ EN = {
          "bank and keeps the record. It does not prove that a certificate is authentic or that an account is "
          "active."),
         ("Which Odoo versions?",
-         "Odoo 15, 16, 17, 18, 19 and 20, Community or Enterprise, on Odoo.sh or your own server. Not Odoo Online: "
-         "it does not accept custom modules."),
+         "Odoo 15, 16, 17, 18, 19 and 20, only on Odoo.sh. Not Odoo Online: it does not accept custom modules."),
         ("Does any data leave my Odoo?",
-         "No. Everything runs inside your database and the module makes no external calls."),
+         "No. Everything stays in your Odoo.sh: tickets, messages, signatures and results in its database, and "
+         "invoices and certificates in that database's own file folders. The validator runs inside your Odoo and the module makes no "
+         "external calls: nothing is sent to ORIVEXY or anyone else. Access follows your Odoo roles and every action "
+         "is logged."),
     ],
     # Section 7: first step, already open
     "cta_title": ["Start with", "one certificate"],
@@ -213,7 +215,7 @@ ES = {
                  "No se ha encontrado ningún IBAN en el documento."],
     },
     "price_title": "ORIVEXY Verify para Odoo",
-    "price_lines": ["Odoo 15, 16, 17, 18, 19 o 20", "Community o Enterprise, Odoo.sh o tu propio servidor",
+    "price_lines": ["Odoo 15, 16, 17, 18, 19 o 20", "Solo para Odoo.sh",
                     "Una carpeta que copiar, nada más que instalar", "Sin suscripción y sin caducidad"],
     "price_num": "449,99 €", "price_per": "una vez por versión de Odoo",
     "faq_title": "Preguntas",
@@ -240,10 +242,12 @@ ES = {
          "No. Compara tus documentos con los certificados que has subido, genera el fichero SEPA que tú envías al "
          "banco y guarda el registro. No demuestra que un certificado sea auténtico ni que una cuenta esté activa."),
         ("¿Con qué versiones de Odoo funciona?",
-         "Odoo 15, 16, 17, 18, 19 y 20, Community o Enterprise, en Odoo.sh o en tu propio servidor. No en Odoo "
-         "Online: no admite módulos propios."),
+         "Odoo 15, 16, 17, 18, 19 y 20, solo en Odoo.sh. No en Odoo Online: no admite módulos propios."),
         ("¿Sale algún dato de mi Odoo?",
-         "No. Todo funciona dentro de tu base de datos y el módulo no hace llamadas externas."),
+         "No. Todo queda en tu Odoo.sh: tickets, mensajes, firmas y resultados en su base de datos, y facturas y "
+         "certificados en las carpetas de archivos de esa misma base de datos. El validador funciona dentro de tu Odoo y el módulo no hace "
+         "llamadas externas: no se envía nada a ORIVEXY ni a nadie. El acceso sigue los roles de tu Odoo y cada "
+         "acción queda registrada."),
     ],
     "cta_title": ["Empieza por", "un certificado"],
     "cta_p": "Compra el módulo en Odoo Apps, copia su carpeta en tu rama de Odoo.sh y sube los certificados de tus "
@@ -335,7 +339,7 @@ CA = {
                  "No s'ha trobat cap IBAN al document."],
     },
     "price_title": "ORIVEXY Verify per a Odoo",
-    "price_lines": ["Odoo 15, 16, 17, 18, 19 o 20", "Community o Enterprise, Odoo.sh o el teu servidor",
+    "price_lines": ["Odoo 15, 16, 17, 18, 19 o 20", "Només per a Odoo.sh",
                     "Una carpeta per copiar, res més per instal·lar", "Sense subscripció i sense caducitat"],
     "price_num": "449,99 €", "price_per": "una vegada per versió d'Odoo",
     "faq_title": "Preguntes",
@@ -362,10 +366,12 @@ CA = {
          "No. Compara els teus documents amb els certificats que has pujat, genera el fitxer SEPA que tu envies al "
          "banc i guarda el registre. No demostra que un certificat sigui autèntic ni que un compte estigui actiu."),
         ("Amb quines versions d'Odoo funciona?",
-         "Odoo 15, 16, 17, 18, 19 i 20, Community o Enterprise, a Odoo.sh o al teu servidor. No a Odoo Online: no "
-         "admet mòduls propis."),
+         "Odoo 15, 16, 17, 18, 19 i 20, només a Odoo.sh. No a Odoo Online: no admet mòduls propis."),
         ("Surt cap dada del meu Odoo?",
-         "No. Tot funciona dins de la teva base de dades i el mòdul no fa crides externes."),
+         "No. Tot queda al teu Odoo.sh: tiquets, missatges, signatures i resultats a la seva base de dades, i "
+         "factures i certificats a les carpetes d'arxius d'aquesta mateixa base de dades. El validador funciona dins del teu Odoo i el mòdul no fa "
+         "crides externes: no s'envia res a ORIVEXY ni a ningú. L'accés segueix els rols del teu Odoo i cada acció "
+         "queda registrada."),
     ],
     "cta_title": ["Comença per", "un certificat"],
     "cta_p": "Compra el mòdul a Odoo Apps, copia la seva carpeta a la teva branca d'Odoo.sh i puja els certificats "
