@@ -217,6 +217,8 @@ button, input, textarea { font: inherit; color: inherit; }
 /* 5 · the ticket */
 .ch--price { background: var(--amber); display: grid; justify-items: center; align-content: center; gap: 56px; padding: 120px var(--m); min-height: 80svh; }
 .price__pic { width: min(64vw, 1000px); }
+.price__cover { display: block; width: min(64vw, 1000px); border-radius: 16px; overflow: hidden; box-shadow: 0 24px 60px rgba(15, 39, 71, .22); }
+.price__cover img { display: block; width: 100%; height: auto; }
 .price__pic img { width: 100%; }
 .ticket { position: relative; width: min(64vw, 1000px); aspect-ratio: 2.3; display: grid; grid-template-columns: 7fr 3fr;
   background: var(--ink); color: var(--paper); }
@@ -376,7 +378,7 @@ details[open] .plus::after { transform: rotate(0deg); }
   .ticket__notch--b { right: -14px; top: calc(100% - 210px); bottom: auto; margin-left: 0; }
   .ch--faq { grid-template-columns: 1fr; padding: 72px var(--m); row-gap: 28px; }
   .faq__side, .faq__list { grid-column: 1; position: static; padding-right: 0; }
-  .price__pic { width: 100%; }
+  .price__pic, .price__cover { width: 100%; }
   .faq__list summary { font-size: 18px; min-height: 64px; padding: 16px 20px; }
   .faq__list details p { font-size: 16px; padding: 0 20px 20px; }
   .ch--cta { grid-template-columns: 1fr; padding: 72px var(--m) 56px; row-gap: 40px; }

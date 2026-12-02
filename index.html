@@ -21,7 +21,7 @@
 <link rel="icon" href="img/web-simbolo.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/stack-sans-text-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/stack-sans-headline-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/web.css?v=e193337f">
+<link rel="stylesheet" href="assets/web.css?v=b7638f5f">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ORIVEXY Verify", "applicationCategory": "BusinessApplication", "operatingSystem": "Odoo 15–20 (Odoo.sh, Community, Enterprise)", "description": "Odoo module for supplier payments: each payment is a ticket, its IBAN is checked against the bank's ownership certificate, two people sign and only then the SEPA file is made. Odoo 15–20, Odoo.sh. €449.99, once.", "inLanguage": "en", "url": "https://orivexy.github.io/", "image": "https://orivexy.github.io/img/v2/en-validador.webp", "author": {"@type": "Person", "name": "Eric Muñiz Genebriera"}, "offers": {"@type": "Offer", "price": "449.99", "priceCurrency": "EUR", "url": "https://apps.odoo.com/apps/modules/18.0/orivexy_payments", "availability": "https://schema.org/InStock"}}</script>
 </head>
@@ -138,6 +138,7 @@ Talleres Brisa SL</textarea>
     <span class="ticket__notch ticket__notch--a" aria-hidden="true"></span>
     <span class="ticket__notch ticket__notch--b" aria-hidden="true"></span>
   </div>
+  <a class="price__cover" href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments"><img src="img/cover.gif" width="1200" height="600" loading="lazy" decoding="async" alt="ORIVEXY Verify · Buy on Odoo Apps"></a>
   <figure class="price__pic"><img src="img/v2/archivo-chequera.webp" width="1600" height="494" loading="lazy" decoding="async" alt="A 19th-century chequebook of the Bank of New Zealand, open on its stubs"><figcaption>Bank of New Zealand chequebook, 19th century.</figcaption></figure>
 </section>
 <section class="ch ch--faq" aria-labelledby="faq-t">
@@ -170,6 +171,6 @@ Talleres Brisa SL</textarea>
   <div class="foot__meta"><p><a href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments">Odoo Apps</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p><p>© 2026 ORIVEXY · Pictures: <a href="https://commons.wikimedia.org/wiki/File:ChequeRockeEyton.jpg">cheque, Ludlow Old Bank</a> (public domain) and <a href="https://commons.wikimedia.org/wiki/File:Chequebook_(AM_793743-1).jpg">chequebook, Bank of New Zealand</a> (CC BY 4.0), via Wikimedia Commons</p><p>Spain · 2026</p></div>
 </footer>
 <script type="application/json" id="i18n">{"ctl": {"email": ["It does not match.", "IBAN does not match", "The email asks you to pay ES04 7031 0203 4350 0060 0073; Talleres Brisa's certificate says ES37 7031 0202 0910 0020 0042. The ticket turns red and nobody can sign it."], "invoice": ["It matches.", "IBAN matches", "The account on the invoice is the one in Suministros Nimbo's bank certificate, in the same holder's name. The ticket can go to signatures."], "shot": ["A person checks it.", "Manual review", "The account in the screenshot matches, but a picture is never proof on its own: somebody looks at it before the first signature."], "new": ["No certificate yet.", "No certificate", "Distribuciones Ocaso has no bank certificate in Odoo. Nothing is marked correct until one is uploaded."]}, "how": [["Ticket", "First, one ticket per payment", "The requester attaches the bank file, a screenshot of the transfer or the invoice. Without a document there are no signatures."], ["Validator", "Then, the document meets the certificate", "Its IBAN is compared with the certificate of the same company and supplier, character by character. A different account shows in red."], ["First signature", "Then, a first signature", "A named first signer approves this exact version of the payment. If anything changes, the signature stops counting."], ["Signed", "Last, another person signs", "The second signature is never the first signer's. Only then is the SEPA file for the bank made, from what was approved."]], "io": {"match": ["The account of the document is the one in the certificate.", "IBAN matches", "The IBAN and the holder are in the certificate."], "mismatch": ["The account of the document is NOT the one in the certificate. Do not pay it.", "IBAN does not match", "The IBAN is not in any certificate of the supplier."], "invalid": ["The account of the document is NOT the one in the certificate. Do not pay it.", "IBAN does not match", "The IBAN is not valid (check digits)."], "none": ["The account could not be read in the document.", "Data not readable", "No IBAN was found in the document."]}, "cert": "ES3770310202091000200042"}</script>
-<script src="assets/web.js?v=e193337f" defer></script>
+<script src="assets/web.js?v=b7638f5f" defer></script>
 </body>
 </html>

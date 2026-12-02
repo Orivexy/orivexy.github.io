@@ -172,6 +172,7 @@ def page(L):
     <span class="ticket__notch ticket__notch--a" aria-hidden="true"></span>
     <span class="ticket__notch ticket__notch--b" aria-hidden="true"></span>
   </div>
+  <a class="price__cover" href="{apps}"><img src="{b}img/cover.gif" width="1200" height="600" loading="lazy" decoding="async" alt="ORIVEXY Verify · {e(L['action'])}"></a>
   <figure class="price__pic"><img src="{b}img/v2/archivo-chequera.webp" width="1600" height="494" loading="lazy" decoding="async" alt="{e(L['book_alt'])}"><figcaption>{e(L['book_cap'])}</figcaption></figure>
 </section>"""
 
