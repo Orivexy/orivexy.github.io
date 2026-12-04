@@ -17,8 +17,8 @@ SITE = "https://orivexy.github.io/"
 VER = hashlib.sha1((ROOT / "assets" / "web.css").read_bytes() + (ROOT / "assets" / "web.js").read_bytes()).hexdigest()[:8]
 SIZES = {  # width, height of the WebP pictures (img/v2), the same in both languages
     "tablero": (1600, 933), "validador": (1600, 822), "firma-pendiente": (1600, 511), "autorizado": (1600, 511),
-    "certificados": (1600, 353), "actividad": (1600, 556), "panel": (1400, 467), "visor": (1100, 822),
-    "subir": (1100, 404), "semaforo": (1400, 110), "tarjeta": (1400, 250), "firmas": (1400, 402),
+    "certificados": (1600, 467), "actividad": (1600, 556), "panel": (1400, 533), "visor": (1100, 822),
+    "subir": (1100, 296), "semaforo": (1400, 127), "tarjeta": (1400, 436), "firmas": (1400, 573),
 }
 BOARD_SPANS = {  # tile shape on the 12-column board (columns, rows)
     "certificados": (6, 4), "subir": (3, 4), "semaforo": (6, 2), "visor": (3, 4),

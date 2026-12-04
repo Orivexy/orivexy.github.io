@@ -217,7 +217,7 @@ button, input, textarea { font: inherit; color: inherit; }
 /* 5 · the ticket */
 .ch--price { background: var(--amber); display: grid; justify-items: center; align-content: center; gap: 56px; padding: 120px var(--m); min-height: 80svh; }
 .price__pic { width: min(64vw, 1000px); }
-.price__cover { display: block; width: min(64vw, 1000px); border-radius: 16px; overflow: hidden; box-shadow: 0 24px 60px rgba(15, 39, 71, .22); }
+.price__cover { display: block; width: min(64vw, 1000px); border-radius: 16px; overflow: hidden; }
 .price__cover img { display: block; width: 100%; height: auto; }
 .price__pic img { width: 100%; }
 .ticket { position: relative; width: min(64vw, 1000px); aspect-ratio: 2.3; display: grid; grid-template-columns: 7fr 3fr;
