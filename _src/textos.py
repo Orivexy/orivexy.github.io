@@ -112,7 +112,7 @@ EN = {
          "It is never marked correct. The ticket says “No certificate” or “Data not readable” and why, and a "
          "person decides."),
         ("Does it read screenshots and scans?",
-         "Yes, with the OCR inside the module, also on Odoo.sh. A picture is never taken as valid on its own: even "
+         "Yes: scanned documents need OCR (Tesseract) on the server, and a screenshot asks for its holder, IBAN and amount when it is uploaded. A picture is never taken as valid on its own: even "
          "when the account matches, it goes to manual review. Every IBAN is checked by country, length and ISO "
          "13616 check digits."),
         ("Does it contact the bank or send money?",
@@ -250,7 +250,7 @@ ES = {
          "Nunca se marca como correcto. El ticket dice «Sin certificado» o «Datos no legibles» y por qué, y decide "
          "una persona."),
         ("¿Lee capturas de pantalla y escaneados?",
-         "Sí, con el OCR que va dentro del módulo, también en Odoo.sh. Una imagen nunca se da por válida sola: "
+         "Sí: los escaneados necesitan OCR (Tesseract) en el servidor, y una captura pide su titular, IBAN e importe al subirla. Una imagen nunca se da por válida sola: "
          "aunque la cuenta coincida, pasa a revisión manual. Cada IBAN se valida por país, longitud y dígitos de "
          "control ISO 13616."),
         ("¿Consulta al banco o mueve dinero?",
@@ -387,7 +387,7 @@ CA = {
          "Mai no es marca com a correcte. El tiquet diu «Sense certificat» o «Dades no llegibles» i per què, i "
          "decideix una persona."),
         ("Llegeix captures de pantalla i escanejats?",
-         "Sí, amb l'OCR que va dins del mòdul, també a Odoo.sh. Una imatge mai no es dona per vàlida sola: encara "
+         "Sí: els escanejats necessiten OCR (Tesseract) al servidor, i una captura demana el seu titular, IBAN i import en pujar-la. Una imatge mai no es dona per vàlida sola: encara "
          "que el compte coincideixi, passa a revisió manual. Cada IBAN es valida per país, longitud i dígits de "
          "control ISO 13616."),
         ("Consulta el banc o mou diners?",
