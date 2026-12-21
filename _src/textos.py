@@ -56,8 +56,7 @@ EN = {
          "A named first signer approves this exact version of the payment. If anything changes, the signature "
          "stops counting.", "firma-pendiente", "A ticket waiting for its second signature"),
         ("Signed", "Last, another person signs",
-         "The second signature is never the first signer's. Personal (payroll) tickets then add the Payroll receipt "
-         "step. The approved transfers export to a pain.001 file checked against the ISO 20022 schema.", "autorizado", "A ticket authorised with two signatures"),
+         "The second signature is never the first signer's. The approved transfers export to a pain.001 file checked against the ISO 20022 schema.", "autorizado", "A ticket authorised with two signatures"),
     ],
     # Section 3: close-ups on a board
     "board_title": "Inside your Odoo",
@@ -67,7 +66,7 @@ EN = {
         ("semaforo", "Six results", "Match, no match, no certificate, unreadable, manual review and not an invoice."),
         ("visor", "See the file", "The bank's PDF, with its holder and IBAN."),
         ("firmas", "Two signatures", "Never the same person twice."),
-        ("tablero", "Ticket board", "New, 1st and 2nd signature, payroll receipt, finished."),
+        ("tablero", "Ticket board", "New, 1st and 2nd signature, finished."),
         ("panel", "Main panel", "Pending, first and second signature, completed."),
         ("actividad", "Activity", "Every uploaded document, with who and when."),
     ],
@@ -123,12 +122,12 @@ EN = {
          "Odoo 15, 16, 17, 18, 19 and 20, self-hosted or on Odoo.sh. Not Odoo Online: it does not accept custom "
          "modules. The price, €449.99 once, is per Odoo version."),
         ("Can payment requests arrive by email?",
-         "Yes, from Gmail or Outlook, and no password is stored: you forward the mailbox to the address shown in "
-         "Configuration. Each email becomes a ticket with its attachments, and a subject like “Payments - Holder - "
-         "Amount” fills it in. The confirmation code Gmail sends for the forwarding appears in Configuration."),
+         "Yes, as Odoo receives tickets by email: write to the alias of Odoo, or connect the company Gmail, Outlook "
+         "or any mailbox from the gear of ORIVEXY Verify. Each email becomes a ticket with its attachments, and a "
+         "subject like “Payments - Holder - Amount” fills it in."),
         ("Payments or Personal tickets?",
-         "Every ticket is one of the two. Personal tickets, for payroll, add the Payroll receipt step after the two "
-         "signatures. In both, the Total is the sum of the ticket's documents."),
+         "Every ticket is one of the two, with the same steps and the same two signatures. In both, the Total is "
+         "the sum of the ticket's documents."),
         ("Does any data leave my Odoo?",
          "No. Everything stays in your Odoo: tickets, messages, signatures and results in its database, and "
          "invoices and certificates in that database's own file folders. The validator runs inside your Odoo and the module makes no "
@@ -196,8 +195,7 @@ ES = {
          "Un primer firmante con nombre aprueba esta versión exacta del pago. Si algo cambia, la firma deja de "
          "valer.", "firma-pendiente", "Un ticket pendiente de la segunda firma"),
         ("Firmado", "Por último, firma otra persona",
-         "La segunda firma nunca es de quien firmó primero. Los tickets Personal (nóminas) añaden después la fase "
-         "Comprobante de nóminas. Las transferencias aprobadas se exportan a un fichero pain.001 validado contra el "
+         "La segunda firma nunca es de quien firmó primero. Las transferencias aprobadas se exportan a un fichero pain.001 validado contra el "
          "esquema ISO 20022.", "autorizado", "Un ticket autorizado con dos firmas"),
     ],
     "board_title": "Dentro de tu Odoo",
@@ -207,7 +205,7 @@ ES = {
         ("semaforo", "Seis resultados", "Coincide, no coincide, sin certificado, no legible, revisión manual y no es factura."),
         ("visor", "Ver el archivo", "El PDF del banco, con su titular e IBAN."),
         ("firmas", "Dos firmas", "Nunca la misma persona dos veces."),
-        ("tablero", "Tablero de tickets", "Nuevo, 1.ª y 2.ª firma, comprobante de nóminas, finalizado."),
+        ("tablero", "Tablero de tickets", "Nuevo, 1.ª y 2.ª firma, finalizado."),
         ("panel", "Panel principal", "Pendientes, primera y segunda firma, finalizados."),
         ("actividad", "Actividad", "Cada documento subido, con quién y cuándo."),
     ],
@@ -260,12 +258,12 @@ ES = {
          "Odoo 15, 16, 17, 18, 19 y 20, autoalojado o en Odoo.sh. No en Odoo Online: no admite módulos propios. "
          "El precio, 449,99 € una vez, es por versión de Odoo."),
         ("¿Pueden llegar las solicitudes por correo?",
-         "Sí, desde Gmail u Outlook, sin guardar contraseñas: reenvías el buzón a la dirección que aparece en "
-         "Configuración. Cada correo se convierte en un ticket con sus adjuntos, y un asunto como «Pagos - Titular - "
-         "Importe» lo rellena. El código de confirmación que envía Gmail para el reenvío aparece en Configuración."),
+         "Sí, como recibe Odoo los tickets por correo: escribe al alias de Odoo o conecta el Gmail, Outlook o "
+         "cualquier buzón de la empresa desde el engranaje de ORIVEXY Verify. Cada correo se convierte en un ticket "
+         "con sus adjuntos, y un asunto como «Pagos - Titular - Importe» lo rellena."),
         ("¿Tickets de Pagos o Personal?",
-         "Cada ticket es de uno de los dos tipos. Los Personal, para nóminas, añaden la fase Comprobante de nóminas "
-         "tras las dos firmas. En los dos, el Importe total es la suma de los documentos del ticket."),
+         "Cada ticket es de uno de los dos tipos, con los mismos pasos y las mismas dos firmas. En los dos, el "
+         "Importe total es la suma de los documentos del ticket."),
         ("¿Sale algún dato de mi Odoo?",
          "No. Todo queda en tu Odoo: tickets, mensajes, firmas y resultados en su base de datos, y facturas y "
          "certificados en las carpetas de archivos de esa misma base de datos. El validador funciona dentro de tu Odoo y el módulo no hace "
@@ -332,8 +330,7 @@ CA = {
          "Un primer signant amb nom aprova aquesta versió exacta del pagament. Si alguna cosa canvia, la signatura "
          "deixa de valer.", "firma-pendiente", "Un tiquet pendent de la segona signatura"),
         ("Signat", "Finalment, signa una altra persona",
-         "La segona signatura mai no és de qui ha signat primer. Els tiquets Personal (nòmines) hi afegeixen la fase "
-         "Comprovant de nòmines. Les transferències aprovades s'exporten a un fitxer pain.001 validat contra "
+         "La segona signatura mai no és de qui ha signat primer. Les transferències aprovades s'exporten a un fitxer pain.001 validat contra "
          "l'esquema ISO 20022.", "autorizado", "Un tiquet autoritzat amb dues signatures"),
     ],
     "board_title": "Dins del teu Odoo",
@@ -343,7 +340,7 @@ CA = {
         ("semaforo", "Sis resultats", "Coincideix, no coincideix, sense certificat, no llegible, revisió manual i no és factura."),
         ("visor", "Veure el fitxer", "El PDF del banc, amb el titular i l'IBAN."),
         ("firmas", "Dues signatures", "Mai la mateixa persona dues vegades."),
-        ("tablero", "Tauler de tiquets", "Nou, 1a i 2a signatura, comprovant de nòmines, finalitzat."),
+        ("tablero", "Tauler de tiquets", "Nou, 1a i 2a signatura, finalitzat."),
         ("panel", "Panell principal", "Pendents, primera i segona signatura, finalitzats."),
         ("actividad", "Activitat", "Cada document pujat, amb qui i quan."),
     ],
@@ -397,13 +394,12 @@ CA = {
          "Odoo 15, 16, 17, 18, 19 i 20, autoallotjat o a Odoo.sh. No a Odoo Online: no admet mòduls propis. El "
          "preu, 449,99 € una vegada, és per versió d'Odoo."),
         ("Poden arribar les sol·licituds per correu?",
-         "Sí, des de Gmail o Outlook, sense desar contrasenyes: reenvies la bústia a l'adreça que surt a "
-         "Configuració. Cada correu es converteix en un tiquet amb els seus adjunts, i un assumpte com «Pagos - "
-         "Titular - Importe» l'emplena. El codi de confirmació que envia Gmail per al reenviament surt a "
-         "Configuració."),
+         "Sí, com rep Odoo els tiquets per correu: escriu a l'àlies d'Odoo o connecta el Gmail, l'Outlook o "
+         "qualsevol bústia de l'empresa des de l'engranatge d'ORIVEXY Verify. Cada correu es converteix en un "
+         "tiquet amb els seus adjunts, i un assumpte com «Pagos - Titular - Importe» l'emplena."),
         ("Tiquets de Pagaments o Personal?",
-         "Cada tiquet és d'un dels dos tipus. Els Personal, per a nòmines, afegeixen la fase Comprovant de "
-         "nòmines després de les dues signatures. En tots dos, l'Import total és la suma dels documents del tiquet."),
+         "Cada tiquet és d'un dels dos tipus, amb els mateixos passos i les mateixes dues signatures. En tots dos, "
+         "l'Import total és la suma dels documents del tiquet."),
         ("Surt cap dada del meu Odoo?",
          "No. Tot queda al teu Odoo: tiquets, missatges, signatures i resultats a la seva base de dades, i "
          "factures i certificats a les carpetes d'arxius d'aquesta mateixa base de dades. El validador funciona dins del teu Odoo i el mòdul no fa "
