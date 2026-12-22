@@ -18,7 +18,7 @@ EN = {
     "lang": "en", "path": "", "base": "", "og_locale": "en_GB", "img": "en",
     "title": "ORIVEXY Verify · Check every supplier payment in Odoo before you pay",
     "desc": "Odoo module for supplier payments: each payment is a ticket, its IBAN is checked against the bank's "
-            "ownership certificate, two people sign and only then the SEPA file is made. Odoo 15–20, self-hosted or "
+            "ownership certificate, two people sign and only then the SEPA file is made. Odoo 16–20, self-hosted or "
             "Odoo.sh. €449.99, once per Odoo version.",
     "action": "Buy on Odoo Apps",
     "hero": ["PAY THE", "RIGHT PERSON"],
@@ -89,7 +89,7 @@ EN = {
     },
     # Section 5: the ticket
     "price_title": "ORIVEXY Verify for Odoo",
-    "price_lines": ["Version 0.1 · Odoo 15, 16, 17, 18, 19 or 20", "Self-hosted or Odoo.sh",
+    "price_lines": ["Version 0.1 · Odoo 16, 17, 18, 19 or 20", "Self-hosted or Odoo.sh",
                     "One folder to copy, nothing else to buy", "No subscription and no expiry"],
     "price_num": "€449.99", "price_per": "once per Odoo version",
     # Section 6: questions
@@ -119,7 +119,7 @@ EN = {
          "pain.001 file (checked against the ISO 20022 schema) that you send to the bank, and keeps the record. It does not prove that a certificate is authentic or that an account is "
          "active."),
         ("Which Odoo versions?",
-         "Odoo 15, 16, 17, 18, 19 and 20, self-hosted or on Odoo.sh. Not Odoo Online: it does not accept custom "
+         "Odoo 16, 17, 18, 19 and 20, self-hosted or on Odoo.sh. Not Odoo Online: it does not accept custom "
          "modules. The price, €449.99 once, is per Odoo version."),
         ("Can payment requests arrive by email?",
          "Yes, as Odoo receives tickets by email: write to the alias of Odoo, or connect the company Gmail, Outlook "
@@ -159,7 +159,7 @@ ES = {
     "lang": "es", "path": "es/", "base": "../", "og_locale": "es_ES", "img": "es",
     "title": "ORIVEXY Verify · Comprueba cada pago a proveedores en Odoo antes de pagar",
     "desc": "Módulo de Odoo para pagos a proveedores: cada pago es un ticket, su IBAN se compara con el certificado "
-            "de titularidad del banco, firman dos personas y solo entonces se genera el fichero SEPA. Odoo 15–20, "
+            "de titularidad del banco, firman dos personas y solo entonces se genera el fichero SEPA. Odoo 16–20, "
             "autoalojado u Odoo.sh. 449,99 €, una vez por versión de Odoo.",
     "action": "Comprar en Odoo Apps",
     "hero": ["PAGA A QUIEN", "TOCA"],
@@ -226,7 +226,7 @@ ES = {
                  "No se ha encontrado ningún IBAN en el documento."],
     },
     "price_title": "ORIVEXY Verify para Odoo",
-    "price_lines": ["Versión 0.1 · Odoo 15, 16, 17, 18, 19 o 20", "Autoalojado u Odoo.sh",
+    "price_lines": ["Versión 0.1 · Odoo 16, 17, 18, 19 o 20", "Autoalojado u Odoo.sh",
                     "Una carpeta que copiar, nada más que comprar", "Sin suscripción y sin caducidad"],
     "price_num": "449,99 €", "price_per": "una vez por versión de Odoo",
     "faq_title": "Preguntas",
@@ -255,7 +255,7 @@ ES = {
          "No. Compara tus documentos con los certificados que has subido, exporta las transferencias aprobadas a un "
          "fichero pain.001 (validado contra el esquema ISO 20022) que tú envías al banco y guarda el registro. No demuestra que un certificado sea auténtico ni que una cuenta esté activa."),
         ("¿Con qué versiones de Odoo funciona?",
-         "Odoo 15, 16, 17, 18, 19 y 20, autoalojado o en Odoo.sh. No en Odoo Online: no admite módulos propios. "
+         "Odoo 16, 17, 18, 19 y 20, autoalojado o en Odoo.sh. No en Odoo Online: no admite módulos propios. "
          "El precio, 449,99 € una vez, es por versión de Odoo."),
         ("¿Pueden llegar las solicitudes por correo?",
          "Sí, como recibe Odoo los tickets por correo: escribe al alias de Odoo o conecta el Gmail, Outlook o "
@@ -295,7 +295,7 @@ CA = {
     "title": "ORIVEXY Verify · Comprova cada pagament a proveïdors a Odoo abans de pagar",
     "desc": "Mòdul d'Odoo per a pagaments a proveïdors: cada pagament és un tiquet, el seu IBAN es compara amb el "
             "certificat de titularitat del banc, signen dues persones i només llavors es genera el fitxer SEPA. "
-            "Odoo 15–20, autoallotjat o Odoo.sh. 449,99 €, una vegada per versió d'Odoo.",
+            "Odoo 16–20, autoallotjat o Odoo.sh. 449,99 €, una vegada per versió d'Odoo.",
     "action": "Comprar a Odoo Apps",
     "hero": ["PAGA A QUI", "TOCA"],
     "hero_sub": "ORIVEXY Verify és un mòdul d'Odoo que compara cada pagament a proveïdors amb el certificat de "
@@ -361,7 +361,7 @@ CA = {
                  "No s'ha trobat cap IBAN al document."],
     },
     "price_title": "ORIVEXY Verify per a Odoo",
-    "price_lines": ["Versió 0.1 · Odoo 15, 16, 17, 18, 19 o 20", "Autoallotjat o Odoo.sh",
+    "price_lines": ["Versió 0.1 · Odoo 16, 17, 18, 19 o 20", "Autoallotjat o Odoo.sh",
                     "Una carpeta per copiar, res més per comprar", "Sense subscripció i sense caducitat"],
     "price_num": "449,99 €", "price_per": "una vegada per versió d'Odoo",
     "faq_title": "Preguntes",
@@ -391,7 +391,7 @@ CA = {
          "No. Compara els teus documents amb els certificats que has pujat, exporta les transferències aprovades a "
          "un fitxer pain.001 (validat contra l'esquema ISO 20022) que tu envies al banc i guarda el registre. No demostra que un certificat sigui autèntic ni que un compte estigui actiu."),
         ("Amb quines versions d'Odoo funciona?",
-         "Odoo 15, 16, 17, 18, 19 i 20, autoallotjat o a Odoo.sh. No a Odoo Online: no admet mòduls propis. El "
+         "Odoo 16, 17, 18, 19 i 20, autoallotjat o a Odoo.sh. No a Odoo Online: no admet mòduls propis. El "
          "preu, 449,99 € una vegada, és per versió d'Odoo."),
         ("Poden arribar les sol·licituds per correu?",
          "Sí, com rep Odoo els tiquets per correu: escriu a l'àlies d'Odoo o connecta el Gmail, l'Outlook o "

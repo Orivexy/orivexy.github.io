@@ -58,7 +58,7 @@ def page(L):
     alternates = "".join(f'<link rel="alternate" hreflang="{c}" href="{SITE}{p}">\n' for c, _t, p in langs)
     ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ORIVEXY Verify",
           "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Odoo 15–20 (Odoo.sh, Community, Enterprise)", "description": L["desc"],
+          "operatingSystem": "Odoo 16–20 (Odoo.sh, Community, Enterprise)", "description": L["desc"],
           "inLanguage": L["lang"], "url": url, "image": SITE + f"img/v2/{L['img']}-validador.webp",
           "author": {"@type": "Person", "name": "Eric Muñiz Genebriera"},
           "offers": {"@type": "Offer", "price": "449.99", "priceCurrency": "EUR", "url": apps,
@@ -172,7 +172,7 @@ def page(L):
     <span class="ticket__notch ticket__notch--a" aria-hidden="true"></span>
     <span class="ticket__notch ticket__notch--b" aria-hidden="true"></span>
   </div>
-  <a class="price__cover" href="{apps}"><img src="{b}img/cover.gif" width="1200" height="600" loading="lazy" decoding="async" alt="ORIVEXY Verify · {e(L['action'])}"></a>
+  <a class="price__cover" href="{apps}"><img src="{b}img/orivexy_verify_promo.gif?v=4" width="960" height="540" loading="lazy" decoding="async" alt="ORIVEXY Verify · {e(L['action'])}"></a>
   <figure class="price__pic"><img src="{b}img/v2/archivo-chequera.webp" width="1600" height="494" loading="lazy" decoding="async" alt="{e(L['book_alt'])}"><figcaption>{e(L['book_cap'])}</figcaption></figure>
 </section>"""
 
