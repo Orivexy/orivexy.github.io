@@ -4,16 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ORIVEXY Verify · Check every supplier payment in Odoo before you pay</title>
-<meta name="description" content="Odoo module for supplier payments: each payment is a ticket, its IBAN is checked against the bank&#x27;s ownership certificate, two people sign and only then the SEPA file is made. Odoo 16–20, self-hosted or Odoo.sh. €449.99, once per Odoo version.">
+<meta name="description" content="Odoo module that checks every supplier&#x27;s IBAN against the bank certificate, with two signatures before the SEPA file. Odoo 16–20. €449.99 one-time.">
 <link rel="canonical" href="https://orivexy.github.io/">
 <link rel="alternate" hreflang="es" href="https://orivexy.github.io/es/">
 <link rel="alternate" hreflang="ca" href="https://orivexy.github.io/ca/">
 <link rel="alternate" hreflang="en" href="https://orivexy.github.io/">
 <link rel="alternate" hreflang="x-default" href="https://orivexy.github.io/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="ORIVEXY Verify">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="ORIVEXY Verify · Check every supplier payment in Odoo before you pay">
-<meta property="og:description" content="Odoo module for supplier payments: each payment is a ticket, its IBAN is checked against the bank&#x27;s ownership certificate, two people sign and only then the SEPA file is made. Odoo 16–20, self-hosted or Odoo.sh. €449.99, once per Odoo version.">
+<meta property="og:description" content="Odoo module that checks every supplier&#x27;s IBAN against the bank certificate, with two signatures before the SEPA file. Odoo 16–20. €449.99 one-time.">
 <meta property="og:image" content="https://orivexy.github.io/img/v2/og-en.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="https://orivexy.github.io/">
@@ -22,14 +23,14 @@
 <link rel="icon" href="img/web-simbolo.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/stack-sans-text-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/stack-sans-headline-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/web.css?v=b721b939">
+<link rel="stylesheet" href="assets/web.css?v=55353ab7">
 <script>document.documentElement.classList.add('js')</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ORIVEXY Verify", "applicationCategory": "BusinessApplication", "operatingSystem": "Odoo 16–20 (Odoo.sh, Community, Enterprise)", "description": "Odoo module for supplier payments: each payment is a ticket, its IBAN is checked against the bank's ownership certificate, two people sign and only then the SEPA file is made. Odoo 16–20, self-hosted or Odoo.sh. €449.99, once per Odoo version.", "inLanguage": "en", "url": "https://orivexy.github.io/", "image": "https://orivexy.github.io/img/v2/en-validador.webp", "author": {"@type": "Person", "name": "Eric Muñiz Genebriera"}, "offers": {"@type": "Offer", "price": "449.99", "priceCurrency": "EUR", "url": "https://apps.odoo.com/apps/modules/18.0/orivexy_payments", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ORIVEXY Verify", "applicationCategory": "BusinessApplication", "operatingSystem": "Odoo 16–20 (Odoo.sh, Community, Enterprise)", "description": "Odoo module that checks every supplier's IBAN against the bank certificate, with two signatures before the SEPA file. Odoo 16–20. €449.99 one-time.", "inLanguage": "en", "url": "https://orivexy.github.io/", "image": "https://orivexy.github.io/img/v2/en-validador.webp", "author": {"@type": "Person", "name": "Eric Muñiz Genebriera"}, "offers": {"@type": "Offer", "price": "449.99", "priceCurrency": "EUR", "url": "https://apps.odoo.com/apps/modules/18.0/orivexy_payments", "availability": "https://schema.org/InStock"}}</script>
 </head>
 <body>
 <header class="bar">
   <a class="bar__brand" href="./"><img src="img/web-simbolo.svg" width="28" height="28" alt="">ORIVEXY<span class="bar__v"> Verify</span></a>
-  <nav class="bar__nav" aria-label="ORIVEXY Verify"><span class="bar__langs"><a href="es/" lang="es" hreflang="es">ES</a><a href="ca/" lang="ca" hreflang="ca">CA</a><a href="./" lang="en" hreflang="en" aria-current="page">EN</a></span><a class="button button--small" href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments" aria-label="Buy on Odoo Apps"><span class="wide">Buy on Odoo Apps</span><span class="narrow" aria-hidden="true">Buy now</span></a></nav>
+  <nav class="bar__nav" aria-label="ORIVEXY Verify"><span class="bar__langs"><a href="es/" lang="es" hreflang="es">ES</a><a href="ca/" lang="ca" hreflang="ca">CA</a><a href="./" lang="en" hreflang="en" aria-current="page">EN</a></span><a class="button button--small" href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments"><span class="wide">Buy on Odoo Apps</span><span class="narrow">Buy now</span></a></nav>
 </header>
 <main>
 <section class="hero" aria-labelledby="t">
@@ -60,7 +61,7 @@
     <h2 class="h-sec" id="how-t" data-how-clause aria-live="polite">First, one ticket per payment</h2>
     <p class="body" data-how-p>A Payments or a Personal ticket, by hand or from an email. The requester attaches the bank file, a screenshot or the invoice; its Total is the sum of the documents. Without a document there are no signatures.</p>
   </div>
-  <div class="how__right" data-ui><figure class="stage__pic is-on" data-stage-pic="0"><img class="" src="img/v2/en-tablero.webp" width="1600" height="933" alt="The ticket board in Odoo, with fictitious payments" fetchpriority="high"></figure><figure class="stage__pic" data-stage-pic="1"><img class="" src="img/v2/en-validador.webp" width="1600" height="822" alt="The validator tab of a ticket: the account does not match the certificate" loading="lazy" decoding="async"></figure><figure class="stage__pic" data-stage-pic="2"><img class="" src="img/v2/en-firma-pendiente.webp" width="1600" height="511" alt="A ticket waiting for its second signature" loading="lazy" decoding="async"></figure><figure class="stage__pic" data-stage-pic="3"><img class="" src="img/v2/en-autorizado.webp" width="1600" height="511" alt="A ticket authorised with two signatures" loading="lazy" decoding="async"></figure></div>
+  <div class="how__right" data-ui><figure class="stage__pic is-on" data-stage-pic="0"><img class="" src="img/v2/en-tablero.webp" srcset="img/v2/en-tablero-800.webp 800w, img/v2/en-tablero.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="933" alt="The ticket board in Odoo, with fictitious payments" fetchpriority="high"></figure><figure class="stage__pic" data-stage-pic="1"><img class="" src="img/v2/en-validador.webp" srcset="img/v2/en-validador-800.webp 800w, img/v2/en-validador.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="822" alt="The validator tab of a ticket: the account does not match the certificate" loading="lazy" decoding="async"></figure><figure class="stage__pic" data-stage-pic="2"><img class="" src="img/v2/en-firma-pendiente.webp" srcset="img/v2/en-firma-pendiente-800.webp 800w, img/v2/en-firma-pendiente.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="511" alt="A ticket waiting for its second signature" loading="lazy" decoding="async"></figure><figure class="stage__pic" data-stage-pic="3"><img class="" src="img/v2/en-autorizado.webp" srcset="img/v2/en-autorizado-800.webp 800w, img/v2/en-autorizado.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="511" alt="A ticket authorised with two signatures" loading="lazy" decoding="async"></figure></div>
   <div class="how__rail">
     <label class="sr-only" for="how-range">The four steps of a payment</label>
     <input id="how-range" type="range" min="0" max="3" step="1" value="0" data-how-range
@@ -72,22 +73,22 @@
   <h2 class="h-sec board__h" id="board-t">Inside your Odoo</h2>
   <figure class="tile tile--amber" style="--c:6" data-reveal>
       <figcaption><strong>Six results</strong><span>Match, no match, no certificate, unreadable, manual review and not an invoice.</span></figcaption>
-      <a class="tile__pic" data-ui href="img/v2/en-tarjeta.webp"><img class="" src="img/v2/en-tarjeta.webp" width="1400" height="436" alt="Six results" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="img/v2/en-tarjeta.webp"><img class="" src="img/v2/en-tarjeta.webp" srcset="img/v2/en-tarjeta-800.webp 800w, img/v2/en-tarjeta.webp 1400w" sizes="(max-width: 900px) 100vw, 60vw" width="1400" height="436" alt="Six results" loading="lazy" decoding="async"></a>
     </figure><figure class="tile tile--light" style="--c:6" data-reveal>
       <figcaption><strong>Two signatures</strong><span>Never the same person twice.</span></figcaption>
-      <a class="tile__pic" data-ui href="img/v2/en-firmas.webp"><img class="" src="img/v2/en-firmas.webp" width="1400" height="573" alt="Two signatures" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="img/v2/en-firmas.webp"><img class="" src="img/v2/en-firmas.webp" srcset="img/v2/en-firmas-800.webp 800w, img/v2/en-firmas.webp 1400w" sizes="(max-width: 900px) 100vw, 60vw" width="1400" height="573" alt="Two signatures" loading="lazy" decoding="async"></a>
     </figure><figure class="tile tile--navy" style="--c:7" data-reveal>
       <figcaption><strong>Ticket board</strong><span>New, 1st and 2nd signature, finished.</span></figcaption>
-      <a class="tile__pic" data-ui href="img/v2/en-tablero.webp"><img class="" src="img/v2/en-tablero.webp" width="1600" height="933" alt="Ticket board" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="img/v2/en-tablero.webp"><img class="" src="img/v2/en-tablero.webp" srcset="img/v2/en-tablero-800.webp 800w, img/v2/en-tablero.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="933" alt="Ticket board" loading="lazy" decoding="async"></a>
     </figure><figure class="tile tile--deep" style="--c:5" data-reveal>
       <figcaption><strong>The certificate</strong><span>The bank&#x27;s PDF, with its holder and IBAN.</span></figcaption>
-      <a class="tile__pic" data-ui href="img/v2/en-visor.webp"><img class="" src="img/v2/en-visor.webp" width="1100" height="822" alt="The certificate" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="img/v2/en-visor.webp"><img class="" src="img/v2/en-visor.webp" srcset="img/v2/en-visor-800.webp 800w, img/v2/en-visor.webp 1100w" sizes="(max-width: 900px) 100vw, 60vw" width="1100" height="822" alt="The certificate" loading="lazy" decoding="async"></a>
     </figure><figure class="tile tile--light" style="--c:6" data-reveal>
       <figcaption><strong>Certificates</strong><span>For suppliers, customers and employees. An Excel with several holders gives each one a certificate.</span></figcaption>
-      <a class="tile__pic" data-ui href="img/v2/en-certificados.webp"><img class="" src="img/v2/en-certificados.webp" width="1600" height="467" alt="Certificates" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="img/v2/en-certificados.webp"><img class="" src="img/v2/en-certificados.webp" srcset="img/v2/en-certificados-800.webp 800w, img/v2/en-certificados.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="467" alt="Certificates" loading="lazy" decoding="async"></a>
     </figure><figure class="tile tile--navy" style="--c:6" data-reveal>
       <figcaption><strong>Activity</strong><span>Every uploaded document, with who and when.</span></figcaption>
-      <a class="tile__pic" data-ui href="img/v2/en-actividad.webp"><img class="" src="img/v2/en-actividad.webp" width="1600" height="556" alt="Activity" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="img/v2/en-actividad.webp"><img class="" src="img/v2/en-actividad.webp" srcset="img/v2/en-actividad-800.webp 800w, img/v2/en-actividad.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="556" alt="Activity" loading="lazy" decoding="async"></a>
     </figure>
 </section>
 <section class="ch ch--io" aria-labelledby="io-t" data-io>
@@ -138,7 +139,7 @@ Talleres Brisa SL</textarea>
     <span class="ticket__notch ticket__notch--a" aria-hidden="true"></span>
     <span class="ticket__notch ticket__notch--b" aria-hidden="true"></span>
   </div>
-  <ul class="price__notes"><li><strong>Installation</strong><span>A step-by-step guide with video, in Spanish, with subtitles in English and Catalan.</span><a href="https://orivexy.github.io/odoo-sh/">Open the guide</a></li><li><strong>Support</strong><span>By email. The person who answers is the one who wrote the module.</span><a href="mailto:ericmunizgeneb@gmail.com?subject=ORIVEXY%20Verify%20demo">Write to me</a></li><li><strong>Refunds</strong><span>Odoo Apps handles the sale and the refunds, under its own policy.</span><a href="https://apps.odoo.com/apps/sales-conditions#refund-policy">Read the policy</a></li></ul>
+  <ul class="price__notes"><li><strong>Installation</strong><span>A step-by-step guide for Odoo.sh and your own server, with video.</span><a href="https://orivexy.github.io/odoo-sh/en/">Open the guide</a></li><li><strong>Support</strong><span>By email. The person who answers is the one who wrote the module.</span><a href="mailto:ericmunizgeneb@gmail.com?subject=ORIVEXY%20Verify%20demo">Write to me</a></li><li><strong>Refunds</strong><span>Odoo Apps handles the sale and the refunds, under its own policy.</span><a href="https://apps.odoo.com/apps/sales-conditions#refund-policy">Read the policy</a></li></ul>
   <video class="price__video" src="img/v2/en-promo.mp4" poster="img/v2/en-promo.webp" width="1280" height="720"
     muted loop playsinline controls preload="none" data-autoplay aria-label="ORIVEXY Verify in a few seconds: a changed account, the check against the certificate and the two signatures. Fictitious data."></video>
 </section>
@@ -172,10 +173,10 @@ Talleres Brisa SL</textarea>
 <footer class="foot" aria-label="ORIVEXY Verify">
   <div class="foot__top"><div class="foot__notes"><p>ORIVEXY Verify · Eric Muñiz Genebriera, independent developer, Spain.</p><p>Every person, company and IBAN on this page is fictitious.</p></div><a class="foot__up" href="#t">Back to top</a></div>
   <a class="foot__mail" href="mailto:ericmunizgeneb@gmail.com" aria-label="Write to ORIVEXY: ericmunizgeneb@gmail.com"><span>ericmunizgeneb</span><span>@gmail.com</span></a>
-  <nav class="foot__links" aria-label="Write to ORIVEXY"><a href="https://orivexy.github.io/odoo-sh/">Installation guide</a><a href="https://www.linkedin.com/in/ericmuniz/">LinkedIn</a><a href="https://github.com/Orivexy">GitHub</a><a href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments">Odoo Apps</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+  <nav class="foot__links" aria-label="Write to ORIVEXY"><a href="https://orivexy.github.io/odoo-sh/en/">Installation guide</a><a href="https://www.linkedin.com/in/ericmuniz/">LinkedIn</a><a href="https://github.com/Orivexy">GitHub</a><a href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments">Odoo Apps</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
   <div class="foot__meta"><p>© 2026 ORIVEXY</p><p>Spain · 2026</p></div>
 </footer>
 <script type="application/json" id="i18n">{"ctl": {"email": ["It does not match.", "IBAN does not match", "The email asks you to pay ES04 7031 0203 4350 0060 0073; Talleres Brisa's certificate says ES37 7031 0202 0910 0020 0042. The ticket turns red and nobody can sign it."], "invoice": ["It matches.", "IBAN matches", "The account on the invoice is the one in Suministros Nimbo's bank certificate, in the same holder's name. The ticket can go to signatures."], "shot": ["A person checks it.", "Manual review", "The account in the screenshot matches, but a picture is never proof on its own: somebody looks at it before the first signature."], "new": ["No certificate yet.", "No certificate", "Distribuciones Ocaso has no bank certificate in Odoo. Nothing is marked correct until one is uploaded."]}, "how": [["Ticket", "First, one ticket per payment", "A Payments or a Personal ticket, by hand or from an email. The requester attaches the bank file, a screenshot or the invoice; its Total is the sum of the documents. Without a document there are no signatures."], ["Validator", "Then, the document meets the certificate", "Its IBAN is compared with the certificate of the same company and supplier, character by character. A different account shows in red."], ["First signature", "Then, a first signature", "A named first signer approves this exact version of the payment. If anything changes, the signature stops counting."], ["Signed", "Last, another person signs", "The second signature is never the first signer's. The approved transfers export to a pain.001 file checked against the ISO 20022 schema."]], "io": {"match": ["The account of the document is the one in the certificate.", "IBAN matches", "The IBAN and the holder are in the certificate."], "mismatch": ["The account of the document is NOT the one in the certificate. Do not pay it.", "IBAN does not match", "The IBAN is not in any certificate of the supplier."], "invalid": ["The account of the document is NOT the one in the certificate. Do not pay it.", "IBAN does not match", "The IBAN is not valid (check digits)."], "none": ["The account could not be read in the document.", "Data not readable", "No IBAN was found in the document."]}, "cert": "ES3770310202091000200042"}</script>
-<script src="assets/web.js?v=b721b939" defer></script>
+<script src="assets/web.js?v=55353ab7" defer></script>
 </body>
 </html>

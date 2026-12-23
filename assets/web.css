@@ -77,7 +77,7 @@ button, input, textarea { font: inherit; color: inherit; }
 .button .narrow { display: none; }
 
 /* ------------------------------------------------------------------ bar */
-.bar { position: absolute; z-index: 5; inset: 0 0 auto 0; display: flex; justify-content: space-between;
+.bar { background: var(--paper); position: absolute; z-index: 5; inset: 0 0 auto 0; display: flex; justify-content: space-between;
   align-items: center; padding: 24px var(--m); }
 .bar__brand { display: inline-flex; gap: 10px; align-items: center; font-weight: 500; text-decoration: none; }
 .bar__nav { display: flex; align-items: center; gap: 22px; }

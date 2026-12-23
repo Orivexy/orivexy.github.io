@@ -6,11 +6,14 @@ of the validator's own results (match, no match, no certificate, manual review).
 import hashlib
 import html
 import json
+import subprocess
 import sys
+from datetime import date
 from urllib.parse import quote
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import guia  # noqa: E402
 from textos import APPS, IB, LANGS, LINKS, MAIL  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -41,7 +44,9 @@ def e(s):
 
 def pic(L, name, alt, cls="", lazy=True):
     w, h = SIZES[name]
-    return (f'<img class="{cls}" src="{L["base"]}img/v2/{L["img"]}-{name}.webp" width="{w}" height="{h}" alt="{e(alt)}"'
+    src = f'{L["base"]}img/v2/{L["img"]}-{name}'
+    return (f'<img class="{cls}" src="{src}.webp" srcset="{src}-800.webp 800w, {src}.webp {w}w" '
+            f'sizes="(max-width: 900px) 100vw, 60vw" width="{w}" height="{h}" alt="{e(alt)}"'
             f'{" loading=\"lazy\" decoding=\"async\"" if lazy else " fetchpriority=\"high\""}>')
 
 
@@ -252,6 +257,7 @@ def page(L):
 <link rel="canonical" href="{url}">
 {alternates}<link rel="alternate" hreflang="x-default" href="{SITE}">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="ORIVEXY Verify">
 <meta property="og:locale" content="{L['og_locale']}">
 <meta property="og:title" content="{e(L['title'])}">
 <meta property="og:description" content="{e(L['desc'])}">
@@ -270,7 +276,7 @@ def page(L):
 <body>
 <header class="bar">
   <a class="bar__brand" href="{b or './'}"><img src="{b}img/web-simbolo.svg" width="28" height="28" alt="">ORIVEXY<span class="bar__v"> Verify</span></a>
-  <nav class="bar__nav" aria-label="ORIVEXY Verify"><span class="bar__langs">{lang_links}</span><a class="button button--small" href="{apps}" aria-label="{e(L['action'])}"><span class="wide">{e(L['action'])}</span><span class="narrow" aria-hidden="true">{e(L['action_short'])}</span></a></nav>
+  <nav class="bar__nav" aria-label="ORIVEXY Verify"><span class="bar__langs">{lang_links}</span><a class="button button--small" href="{apps}"><span class="wide">{e(L['action'])}</span><span class="narrow">{e(L['action_short'])}</span></a></nav>
 </header>
 <main>
 {hero}
@@ -291,12 +297,59 @@ def page(L):
 """
 
 
+def not_found():
+    """404.html: absolute addresses, because GitHub Pages serves it at any path."""
+    css = f"/assets/web.css?v={VER}"
+    rows = "".join(f'<p lang="{c}"><strong>{t}</strong><br><a href="/{p}">{a}</a></p>' for c, t, p, a in (
+        ("en", "This page does not exist.", "", "Go to ORIVEXY Verify"),
+        ("es", "Esta página no existe.", "es/", "Ir a ORIVEXY Verify"),
+        ("ca", "Aquesta pàgina no existeix.", "ca/", "Anar a ORIVEXY Verify")))
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · ORIVEXY Verify</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/web-simbolo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{css}">
+<style>main{{max-width:640px;margin:0 auto;padding:18vh 24px 80px;font-size:20px;line-height:1.5}}main p{{margin:0 0 28px}}main a{{color:var(--deep)}}</style>
+</head>
+<body>
+<main>
+<h1 style="font-size:clamp(36px,6vw,64px);line-height:1.05;margin:0 0 40px">404</h1>
+{rows}
+</main>
+</body>
+</html>
+"""
+
+
+def sitemap():
+    """Dates are those of the last commit of each page (today when it has changes)."""
+    groups = [[("en", ""), ("es", "es/"), ("ca", "ca/")], [("es", "odoo-sh/"), ("en", "odoo-sh/en/")],
+              [(None, "privacy.html")], [(None, "terms.html")]]
+    out = []
+    for group in groups:
+        alts = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{SITE}{p}"/>' for c, p in group if c)
+        for _c, p in group:
+            f = p if p.endswith(".html") else p + "index.html"
+            run = lambda *a: subprocess.run(["git", *a, "--", f], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+            day = date.today().isoformat() if run("status", "--porcelain") else run("log", "-1", "--format=%cs")
+            out.append(f"  <url><loc>{SITE}{p}</loc><lastmod>{day}</lastmod>{alts}</url>")
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(out) + "\n</urlset>\n")
+
+
 def main():
     for L in LANGS:
         dest = ROOT / L["path"] / "index.html"
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(page(L), encoding="utf-8", newline="\n")
         print("ok", dest.relative_to(ROOT))
+    guia.build()
+    (ROOT / "404.html").write_text(not_found(), encoding="utf-8", newline="\n")
+    (ROOT / "sitemap.xml").write_text(sitemap(), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

@@ -9,7 +9,7 @@ checks every supplier payment against the bank's ownership certificate before tw
 |---|---|
 | Buy the module | [Odoo Apps · €449.99 one-time](https://apps.odoo.com/apps/modules/18.0/orivexy_payments) (Odoo 16 to 20) |
 | Website | [English](https://orivexy.github.io/) · [Español](https://orivexy.github.io/es/) · [Català](https://orivexy.github.io/ca/) |
-| Install on Odoo.sh | [Step-by-step guide (ES)](https://orivexy.github.io/odoo-sh/) |
+| Installation | [Step-by-step guide](https://orivexy.github.io/odoo-sh/en/) · [En español](https://orivexy.github.io/odoo-sh/) |
 | Legal | [Privacy](https://orivexy.github.io/privacy.html) · [Terms](https://orivexy.github.io/terms.html) |
 
 This repository holds only the website. The module itself is sold on Odoo Apps and is not distributed here.
@@ -17,7 +17,7 @@ This repository holds only the website. The module itself is sold on Odoo Apps a
 ## How the site is built
 
 - `_src/textos.py` — every text, in English, Spanish and Catalan.
-- `_src/build.py` — writes `index.html`, `es/index.html` and `ca/index.html` from those texts.
+- `_src/build.py` — writes the three home pages from those texts, the installation guide (`_src/guia.py`), `404.html` and `sitemap.xml`.
 - `_src/capturas.py` — crops the real module screenshots into `img/v2/`.
 - `_src/video_web.js`, `_src/og.html` — the product video of each language (`img/v2/*-promo.mp4`) and the sharing pictures.
 - `assets/web.css`, `assets/web.js` — styles and the three live parts (document switch, four steps, email check).

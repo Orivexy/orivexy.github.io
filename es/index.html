@@ -4,16 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ORIVEXY Verify · Comprueba cada pago a proveedores en Odoo antes de pagar</title>
-<meta name="description" content="Módulo de Odoo para pagos a proveedores: cada pago es un ticket, su IBAN se compara con el certificado de titularidad del banco, firman dos personas y solo entonces se genera el fichero SEPA. Odoo 16–20, servidor propio u Odoo.sh. 449,99 €, una vez por versión de Odoo.">
+<meta name="description" content="Módulo de Odoo que compara el IBAN de cada proveedor con su certificado del banco y pide dos firmas antes del SEPA. Odoo 16–20. 449,99 €, pago único.">
 <link rel="canonical" href="https://orivexy.github.io/es/">
 <link rel="alternate" hreflang="es" href="https://orivexy.github.io/es/">
 <link rel="alternate" hreflang="ca" href="https://orivexy.github.io/ca/">
 <link rel="alternate" hreflang="en" href="https://orivexy.github.io/">
 <link rel="alternate" hreflang="x-default" href="https://orivexy.github.io/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="ORIVEXY Verify">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="ORIVEXY Verify · Comprueba cada pago a proveedores en Odoo antes de pagar">
-<meta property="og:description" content="Módulo de Odoo para pagos a proveedores: cada pago es un ticket, su IBAN se compara con el certificado de titularidad del banco, firman dos personas y solo entonces se genera el fichero SEPA. Odoo 16–20, servidor propio u Odoo.sh. 449,99 €, una vez por versión de Odoo.">
+<meta property="og:description" content="Módulo de Odoo que compara el IBAN de cada proveedor con su certificado del banco y pide dos firmas antes del SEPA. Odoo 16–20. 449,99 €, pago único.">
 <meta property="og:image" content="https://orivexy.github.io/img/v2/og-es.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="https://orivexy.github.io/es/">
@@ -22,14 +23,14 @@
 <link rel="icon" href="../img/web-simbolo.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/stack-sans-text-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/stack-sans-headline-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/web.css?v=b721b939">
+<link rel="stylesheet" href="../assets/web.css?v=55353ab7">
 <script>document.documentElement.classList.add('js')</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ORIVEXY Verify", "applicationCategory": "BusinessApplication", "operatingSystem": "Odoo 16–20 (Odoo.sh, Community, Enterprise)", "description": "Módulo de Odoo para pagos a proveedores: cada pago es un ticket, su IBAN se compara con el certificado de titularidad del banco, firman dos personas y solo entonces se genera el fichero SEPA. Odoo 16–20, servidor propio u Odoo.sh. 449,99 €, una vez por versión de Odoo.", "inLanguage": "es", "url": "https://orivexy.github.io/es/", "image": "https://orivexy.github.io/img/v2/es-validador.webp", "author": {"@type": "Person", "name": "Eric Muñiz Genebriera"}, "offers": {"@type": "Offer", "price": "449.99", "priceCurrency": "EUR", "url": "https://apps.odoo.com/apps/modules/18.0/orivexy_payments", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ORIVEXY Verify", "applicationCategory": "BusinessApplication", "operatingSystem": "Odoo 16–20 (Odoo.sh, Community, Enterprise)", "description": "Módulo de Odoo que compara el IBAN de cada proveedor con su certificado del banco y pide dos firmas antes del SEPA. Odoo 16–20. 449,99 €, pago único.", "inLanguage": "es", "url": "https://orivexy.github.io/es/", "image": "https://orivexy.github.io/img/v2/es-validador.webp", "author": {"@type": "Person", "name": "Eric Muñiz Genebriera"}, "offers": {"@type": "Offer", "price": "449.99", "priceCurrency": "EUR", "url": "https://apps.odoo.com/apps/modules/18.0/orivexy_payments", "availability": "https://schema.org/InStock"}}</script>
 </head>
 <body>
 <header class="bar">
   <a class="bar__brand" href="../"><img src="../img/web-simbolo.svg" width="28" height="28" alt="">ORIVEXY<span class="bar__v"> Verify</span></a>
-  <nav class="bar__nav" aria-label="ORIVEXY Verify"><span class="bar__langs"><a href="../es/" lang="es" hreflang="es" aria-current="page">ES</a><a href="../ca/" lang="ca" hreflang="ca">CA</a><a href=".././" lang="en" hreflang="en">EN</a></span><a class="button button--small" href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments" aria-label="Comprar en Odoo Apps"><span class="wide">Comprar en Odoo Apps</span><span class="narrow" aria-hidden="true">Comprar</span></a></nav>
+  <nav class="bar__nav" aria-label="ORIVEXY Verify"><span class="bar__langs"><a href="../es/" lang="es" hreflang="es" aria-current="page">ES</a><a href="../ca/" lang="ca" hreflang="ca">CA</a><a href=".././" lang="en" hreflang="en">EN</a></span><a class="button button--small" href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments"><span class="wide">Comprar en Odoo Apps</span><span class="narrow">Comprar</span></a></nav>
 </header>
 <main>
 <section class="hero" aria-labelledby="t">
@@ -60,7 +61,7 @@
     <h2 class="h-sec" id="how-t" data-how-clause aria-live="polite">Primero, un ticket por pago</h2>
     <p class="body" data-how-p>Un ticket de Pagos o Personal, a mano o desde un correo. Quien lo pide adjunta el fichero del banco, una captura o la factura; su Importe total es la suma de los documentos. Sin documento no hay firmas.</p>
   </div>
-  <div class="how__right" data-ui><figure class="stage__pic is-on" data-stage-pic="0"><img class="" src="../img/v2/es-tablero.webp" width="1600" height="933" alt="El tablero de tickets en Odoo, con pagos ficticios" fetchpriority="high"></figure><figure class="stage__pic" data-stage-pic="1"><img class="" src="../img/v2/es-validador.webp" width="1600" height="822" alt="La pestaña Validador de un ticket: la cuenta no coincide con el certificado" loading="lazy" decoding="async"></figure><figure class="stage__pic" data-stage-pic="2"><img class="" src="../img/v2/es-firma-pendiente.webp" width="1600" height="511" alt="Un ticket pendiente de la segunda firma" loading="lazy" decoding="async"></figure><figure class="stage__pic" data-stage-pic="3"><img class="" src="../img/v2/es-autorizado.webp" width="1600" height="511" alt="Un ticket autorizado con dos firmas" loading="lazy" decoding="async"></figure></div>
+  <div class="how__right" data-ui><figure class="stage__pic is-on" data-stage-pic="0"><img class="" src="../img/v2/es-tablero.webp" srcset="../img/v2/es-tablero-800.webp 800w, ../img/v2/es-tablero.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="933" alt="El tablero de tickets en Odoo, con pagos ficticios" fetchpriority="high"></figure><figure class="stage__pic" data-stage-pic="1"><img class="" src="../img/v2/es-validador.webp" srcset="../img/v2/es-validador-800.webp 800w, ../img/v2/es-validador.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="822" alt="La pestaña Validador de un ticket: la cuenta no coincide con el certificado" loading="lazy" decoding="async"></figure><figure class="stage__pic" data-stage-pic="2"><img class="" src="../img/v2/es-firma-pendiente.webp" srcset="../img/v2/es-firma-pendiente-800.webp 800w, ../img/v2/es-firma-pendiente.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="511" alt="Un ticket pendiente de la segunda firma" loading="lazy" decoding="async"></figure><figure class="stage__pic" data-stage-pic="3"><img class="" src="../img/v2/es-autorizado.webp" srcset="../img/v2/es-autorizado-800.webp 800w, ../img/v2/es-autorizado.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="511" alt="Un ticket autorizado con dos firmas" loading="lazy" decoding="async"></figure></div>
   <div class="how__rail">
     <label class="sr-only" for="how-range">Los cuatro pasos de un pago</label>
     <input id="how-range" type="range" min="0" max="3" step="1" value="0" data-how-range
@@ -72,22 +73,22 @@
   <h2 class="h-sec board__h" id="board-t">Dentro de tu Odoo</h2>
   <figure class="tile tile--amber" style="--c:6" data-reveal>
       <figcaption><strong>Seis resultados</strong><span>Coincide, no coincide, sin certificado, no legible, revisión manual y no es factura.</span></figcaption>
-      <a class="tile__pic" data-ui href="../img/v2/es-tarjeta.webp"><img class="" src="../img/v2/es-tarjeta.webp" width="1400" height="436" alt="Seis resultados" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="../img/v2/es-tarjeta.webp"><img class="" src="../img/v2/es-tarjeta.webp" srcset="../img/v2/es-tarjeta-800.webp 800w, ../img/v2/es-tarjeta.webp 1400w" sizes="(max-width: 900px) 100vw, 60vw" width="1400" height="436" alt="Seis resultados" loading="lazy" decoding="async"></a>
     </figure><figure class="tile tile--light" style="--c:6" data-reveal>
       <figcaption><strong>Dos firmas</strong><span>Nunca la misma persona dos veces.</span></figcaption>
-      <a class="tile__pic" data-ui href="../img/v2/es-firmas.webp"><img class="" src="../img/v2/es-firmas.webp" width="1400" height="573" alt="Dos firmas" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="../img/v2/es-firmas.webp"><img class="" src="../img/v2/es-firmas.webp" srcset="../img/v2/es-firmas-800.webp 800w, ../img/v2/es-firmas.webp 1400w" sizes="(max-width: 900px) 100vw, 60vw" width="1400" height="573" alt="Dos firmas" loading="lazy" decoding="async"></a>
     </figure><figure class="tile tile--navy" style="--c:7" data-reveal>
       <figcaption><strong>Tablero de tickets</strong><span>Nuevo, 1.ª y 2.ª firma, finalizado.</span></figcaption>
-      <a class="tile__pic" data-ui href="../img/v2/es-tablero.webp"><img class="" src="../img/v2/es-tablero.webp" width="1600" height="933" alt="Tablero de tickets" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="../img/v2/es-tablero.webp"><img class="" src="../img/v2/es-tablero.webp" srcset="../img/v2/es-tablero-800.webp 800w, ../img/v2/es-tablero.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="933" alt="Tablero de tickets" loading="lazy" decoding="async"></a>
     </figure><figure class="tile tile--deep" style="--c:5" data-reveal>
       <figcaption><strong>El certificado</strong><span>El PDF del banco, con su titular e IBAN.</span></figcaption>
-      <a class="tile__pic" data-ui href="../img/v2/es-visor.webp"><img class="" src="../img/v2/es-visor.webp" width="1100" height="822" alt="El certificado" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="../img/v2/es-visor.webp"><img class="" src="../img/v2/es-visor.webp" srcset="../img/v2/es-visor-800.webp 800w, ../img/v2/es-visor.webp 1100w" sizes="(max-width: 900px) 100vw, 60vw" width="1100" height="822" alt="El certificado" loading="lazy" decoding="async"></a>
     </figure><figure class="tile tile--light" style="--c:6" data-reveal>
       <figcaption><strong>Certificados</strong><span>De proveedores, clientes y trabajadores. Un Excel con varios titulares da un certificado a cada uno.</span></figcaption>
-      <a class="tile__pic" data-ui href="../img/v2/es-certificados.webp"><img class="" src="../img/v2/es-certificados.webp" width="1600" height="467" alt="Certificados" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="../img/v2/es-certificados.webp"><img class="" src="../img/v2/es-certificados.webp" srcset="../img/v2/es-certificados-800.webp 800w, ../img/v2/es-certificados.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="467" alt="Certificados" loading="lazy" decoding="async"></a>
     </figure><figure class="tile tile--navy" style="--c:6" data-reveal>
       <figcaption><strong>Actividad</strong><span>Cada documento subido, con quién y cuándo.</span></figcaption>
-      <a class="tile__pic" data-ui href="../img/v2/es-actividad.webp"><img class="" src="../img/v2/es-actividad.webp" width="1600" height="556" alt="Actividad" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="../img/v2/es-actividad.webp"><img class="" src="../img/v2/es-actividad.webp" srcset="../img/v2/es-actividad-800.webp 800w, ../img/v2/es-actividad.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="556" alt="Actividad" loading="lazy" decoding="async"></a>
     </figure>
 </section>
 <section class="ch ch--io" aria-labelledby="io-t" data-io>
@@ -176,6 +177,6 @@ Talleres Brisa SL</textarea>
   <div class="foot__meta"><p>© 2026 ORIVEXY</p><p>España · 2026</p></div>
 </footer>
 <script type="application/json" id="i18n">{"ctl": {"email": ["No coincide.", "IBAN no coincidente", "El correo pide pagar a ES04 7031 0203 4350 0060 0073; el certificado de Talleres Brisa dice ES37 7031 0202 0910 0020 0042. El ticket se pone en rojo y nadie lo puede firmar."], "invoice": ["Coincide.", "IBAN coincidente", "La cuenta de la factura es la del certificado bancario de Suministros Nimbo, a nombre del mismo titular. El ticket puede pasar a firmas."], "shot": ["Lo mira una persona.", "Revisión manual", "La cuenta de la captura coincide, pero una imagen nunca es prueba por sí sola: alguien la revisa antes de la primera firma."], "new": ["Aún sin certificado.", "Sin certificado", "Distribuciones Ocaso no tiene certificado bancario en Odoo. Nada se da por correcto hasta que se sube."]}, "how": [["Ticket", "Primero, un ticket por pago", "Un ticket de Pagos o Personal, a mano o desde un correo. Quien lo pide adjunta el fichero del banco, una captura o la factura; su Importe total es la suma de los documentos. Sin documento no hay firmas."], ["Validador", "Después, documento contra certificado", "Su IBAN se compara con el certificado de la misma empresa y proveedor, carácter a carácter. Una cuenta distinta sale en rojo."], ["Primera firma", "Luego, una primera firma", "Un primer firmante con nombre aprueba esta versión exacta del pago. Si algo cambia, la firma deja de valer."], ["Firmado", "Por último, firma otra persona", "La segunda firma nunca es de quien firmó primero. Las transferencias aprobadas se exportan a un fichero pain.001 validado contra el esquema ISO 20022."]], "io": {"match": ["La cuenta del documento es la del certificado.", "IBAN coincidente", "El IBAN y el titular están en el certificado."], "mismatch": ["La cuenta del documento NO es la del certificado. No la pagues.", "IBAN no coincidente", "El IBAN no está en ningún certificado del proveedor."], "invalid": ["La cuenta del documento NO es la del certificado. No la pagues.", "IBAN no coincidente", "El IBAN no es válido (dígitos de control)."], "none": ["No se ha podido leer la cuenta en el documento.", "Datos no legibles", "No se ha encontrado ningún IBAN en el documento."]}, "cert": "ES3770310202091000200042"}</script>
-<script src="../assets/web.js?v=b721b939" defer></script>
+<script src="../assets/web.js?v=55353ab7" defer></script>
 </body>
 </html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install ORIVEXY Verify in Odoo · Video and guide</title>
+<meta name="description" content="Step-by-step guide to install ORIVEXY Verify on Odoo.sh or your own server: module, roles, bank certificates and a first payment with two signatures.">
+<link rel="canonical" href="https://orivexy.github.io/odoo-sh/en/">
+<link rel="alternate" hreflang="es" href="https://orivexy.github.io/odoo-sh/">
+<link rel="alternate" hreflang="en" href="https://orivexy.github.io/odoo-sh/en/">
+<link rel="alternate" hreflang="x-default" href="https://orivexy.github.io/odoo-sh/en/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Install ORIVEXY Verify in Odoo · Video and guide">
+<meta property="og:description" content="Step-by-step guide to install ORIVEXY Verify on Odoo.sh or your own server: module, roles, bank certificates and a first payment with two signatures.">
+<meta property="og:image" content="https://orivexy.github.io/odoo-sh/miniatura.jpg">
+<meta property="og:url" content="https://orivexy.github.io/odoo-sh/en/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f2747">
+<link rel="icon" href="../../img/web-simbolo.svg" type="image/svg+xml">
+<style>
+:root { --fondo:#F6F8FB; --texto:#0F1E3D; --suave:#526378; --borde:#D5DDE7; --marino:#0F2747; --verde:#0E7C86; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:"Segoe UI",Inter,system-ui,sans-serif; background:var(--fondo); color:var(--texto); line-height:1.6; }
+header { background:linear-gradient(160deg,#0F2747,#0B1426); color:#E8EEF6; padding:28px 16px 64px; }
+.ancho { max-width:1080px; margin:0 auto; padding:0 16px; }
+.marca { display:flex; align-items:center; gap:12px; font-weight:600; color:#E8EEF6; text-decoration:none; }
+.marca img { width:36px; height:36px; border-radius:8px; }
+h1 { font-size:clamp(2rem,4.5vw,3.2rem); line-height:1.08; letter-spacing:-0.02em; margin:40px 0 12px; }
+header p { color:#A9C1DA; font-size:1.15rem; margin:0; max-width:720px; }
+.video { margin-top:-40px; background:#000; border-radius:16px; overflow:hidden; box-shadow:0 24px 60px rgba(15,39,71,.25); }
+video { display:block; width:100%; height:auto; }
+.aviso { margin:18px 0 0; padding:12px 16px; border-radius:10px; background:#E3F1F2; color:var(--texto); font-size:15px; }
+.descargas { display:flex; flex-wrap:wrap; align-items:center; gap:14px 10px; margin:18px 0 0; }
+.capitulos { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:18px 0 0; font-size:15px; }
+.capitulos button { font:inherit; cursor:pointer; color:var(--verde); text-decoration:none; border:1px solid var(--borde); border-radius:999px; padding:6px 12px; background:#fff; }
+.descargas a { color:var(--verde); font-weight:600; text-decoration:none; border:1px solid var(--borde); border-radius:999px; padding:8px 16px; background:#fff; }
+main { padding:40px 0 80px; }
+#guia h1 { color:var(--marino); font-size:2rem; margin-top:48px; }
+#guia h2 { margin-top:2.2em; font-size:1.5rem; color:var(--marino); }
+#guia h3 { margin-top:1.6em; }
+table { border-collapse:collapse; width:100%; display:block; overflow-x:auto; }
+th, td { border-bottom:1px solid var(--borde); padding:10px 12px; text-align:left; vertical-align:top; }
+code { background:#E9EEF5; padding:1px 6px; border-radius:6px; font-size:.92em; }
+pre { background:#0B1426; color:#D6E2F0; padding:16px; border-radius:12px; overflow-x:auto; }
+pre code { background:none; padding:0; }
+a { color:var(--verde); }
+footer { border-top:1px solid var(--borde); padding:24px 0 48px; color:var(--suave); font-size:.95rem; }
+.top { display:flex; justify-content:space-between; align-items:center; gap:16px; }
+.idioma { color:#E8EEF6; }
+.descargas span a { border:0; padding:8px 4px; background:none; text-decoration:underline; }
+.descargas .comprar { background:var(--marino); color:#fff; border-color:var(--marino); }
+main { max-width:860px; }
+#guia li { margin:.5em 0; }
+#guia tbody th { font-weight:600; }
+a:focus-visible, button:focus-visible { outline:3px solid #0EA5A0; outline-offset:2px; }
+.marca img { background:#fff; padding:5px; }
+</style>
+</head>
+<body>
+<header><div class="ancho">
+  <div class="top"><a class="marca" href="../../"><img src="../../img/web-simbolo.svg" width="36" height="36" alt=""> ORIVEXY Verify</a>
+  <a class="idioma" href="../" lang="es" hreflang="es">Leer en español</a></div>
+  <h1>Install ORIVEXY Verify</h1>
+  <p>On Odoo.sh or your own server, from the download to the first signed payment. With video.</p>
+</div></header>
+<div class="ancho">
+  <div class="video"><video controls preload="none" width="1280" height="720" poster="../miniatura.jpg">
+    <source src="../odoo-sh-installation.mp4" type="video/mp4"><track kind="subtitles" srclang="es" label="Español" src="../odoo-sh-installation.vtt"><track kind="subtitles" srclang="ca" label="Català" src="../odoo-sh-installation.ca.vtt"><track kind="subtitles" srclang="en" label="English" src="../odoo-sh-installation.en.vtt" default>
+  </video></div>
+  <p class="aviso"><strong>About the video:</strong> it is in Spanish, with English subtitles, and was recorded with an earlier version on Odoo 18. The installation steps are the same; the screens have changed, so follow the written guide to use the module.</p>
+  <div class="capitulos"><b>Chapters:</b><button type="button" data-t="0">00:00 · 1. Introduction</button><button type="button" data-t="51">00:51 · 2. Preparation</button><button type="button" data-t="139">02:19 · 3. Installation</button><button type="button" data-t="211">03:31 · 4. Configuration</button><button type="button" data-t="263">04:23 · 5. Demonstration</button><button type="button" data-t="412">06:52 · 6. Check</button></div>
+  <div class="descargas"><a class="comprar" href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments">Buy on Odoo Apps</a><a href="../odoo-sh-installation.mp4" download>Download the video (MP4)</a>
+    <span>Subtitles: <a href="../odoo-sh-installation.srt" download lang="es">Español</a> <a href="../odoo-sh-installation.ca.srt" download lang="ca">Català</a> <a href="../odoo-sh-installation.en.srt" download lang="en">English</a></span></div>
+</div>
+<main class="ancho" id="guia">
+<h2 id="s1">1. Before you start</h2>
+<table><tbody>
+<tr><th scope="row">Odoo</th><td>16, 17, 18, 19 or 20, on Odoo.sh or self-hosted. Community is enough: it installs Odoo Invoicing, which is free.</td></tr>
+<tr><th scope="row">Not for</th><td>Odoo Online (odoo.com): it does not accept custom modules.</td></tr>
+<tr><th scope="row">Libraries</th><td>Nothing to install: they are inside the module.</td></tr>
+<tr><th scope="row">Scanned documents</th><td>They need Tesseract (OCR) on the server. Without it, use the PDF with text, or type the data of the image when you upload it.</td></tr>
+</tbody></table>
+<p>Always try it first in a test database. The module is tested on Odoo Community 16 to 20 in an environment that
+imitates Odoo.sh; not yet in a real Odoo.sh project.</p>
+
+<h2 id="s2">2. Install on Odoo.sh</h2>
+<ol>
+<li>Buy ORIVEXY Verify on <a href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments">Odoo Apps</a>, in the Odoo version of your project, and download the ZIP. It holds one folder: <code>orivexy_payments</code>.</li>
+<li>Create a test branch in the GitHub repository of your project and copy the folder to its root.
+<pre><code>git checkout -b orivexy-staging
+cp -r ~/Downloads/orivexy_payments .
+git add orivexy_payments
+git commit -m "ORIVEXY Verify"
+git push -u origin orivexy-staging</code></pre></li>
+<li>In Odoo.sh, <em>Branches</em> tab, drag the branch to <em>Staging</em> and wait for a green build.</li>
+<li>Press <em>Connect</em> and turn on developer mode in <em>Settings</em>.</li>
+<li><em>Apps</em> › <em>Update Apps List</em>, search “ORIVEXY” and press <em>Activate</em>.</li>
+<li>When everything works, merge the branch into production and repeat steps 4 and 5 there: Odoo.sh does not install new modules by itself.</li>
+</ol>
+
+<h2 id="s3">3. Install on your own server</h2>
+<ol>
+<li>Copy the folder <code>orivexy_payments</code> to a path of your <code>addons_path</code>.</li>
+<li>Restart Odoo.</li>
+<li>In developer mode: <em>Apps</em> › <em>Update Apps List</em>, search “ORIVEXY” and press <em>Activate</em>.</li>
+</ol>
+
+<h2 id="s4">4. First settings</h2>
+<h3>Who does what</h3>
+<p>Give the roles in <em>ORIVEXY Verify › Users and permissions</em>. One person can have several.</p>
+<table><thead><tr><th>Role</th><th>What it is for</th></tr></thead><tbody>
+<tr><td>Accountant</td><td>Works with the tickets and the transfers.</td></tr>
+<tr><td>Validator</td><td>Reviews the doubtful cases and validates or rejects.</td></tr>
+<tr><td>First and second signer</td><td>Authorise the payment. The same person never signs twice.</td></tr>
+<tr><td>Auditor</td><td>Read-only. Never signs.</td></tr>
+<tr><td>Administrator</td><td>Manages the users and sees everything.</td></tr>
+</tbody></table>
+<h3>The bank certificates</h3>
+<p>In <em>ORIVEXY Verify › Certificates</em>, upload the bank ownership certificate of each supplier, in PDF or Excel.
+Every payment is compared with it: without one, the answer will be “no certificate”.</p>
+<h3>Requests by email (optional)</h3>
+<p>In <em>Configuration › Requests by e-mail</em> you can use the alias of Odoo or connect a Gmail, Outlook or IMAP
+mailbox. Each email becomes a ticket with its attachments.</p>
+
+<h2 id="s5">5. Your first payment</h2>
+<ol>
+<li>Create a ticket and add the invoice: PDF, image, Word, Excel, CSV, TXT, JSON or SEPA XML, up to 25 MB per file.</li>
+<li>Press <strong>Validate</strong>. The account of the invoice is compared with the certificate of that supplier.</li>
+<li>If it matches, the first signer presses <strong>Sign</strong> and the second one finds it in <em>Pending my signature</em>.</li>
+<li>With both signatures, generate the SEPA file (pain.001) and upload it to your bank.</li>
+</ol>
+<p>If anything changes after a signature, that signature is voided and asked for again.</p>
+<table><thead><tr><th>Answer</th><th>What it means</th><th>What to do</th></tr></thead><tbody>
+<tr><td><strong>Matches</strong></td><td>The account is the one in the supplier's certificate</td><td>Ask for the signatures</td></tr>
+<tr><td><strong>Does not match</strong></td><td>The account is in no certificate of that supplier</td><td>Do not pay: call the supplier</td></tr>
+<tr><td><strong>No certificate</strong></td><td>The supplier has no certificate yet</td><td>Upload it and validate again</td></tr>
+<tr><td><strong>Not readable</strong></td><td>No IBAN was found in the document</td><td>Upload a clearer file</td></tr>
+<tr><td><strong>Manual review</strong></td><td>It cannot be decided automatically</td><td>A validator checks it</td></tr>
+<tr><td><strong>Not an invoice</strong></td><td>It is a contract, a quote or a delivery note</td><td>Add the invoice</td></tr>
+</tbody></table>
+
+<h2 id="s6">6. Update</h2>
+<ol>
+<li>Download the new ZIP from Odoo Apps and replace the whole <code>orivexy_payments</code> folder.</li>
+<li>Push to the test branch, or restart Odoo on your own server.</li>
+<li><em>Apps</em> › ORIVEXY Verify › ⋮ menu › <strong>Upgrade</strong>. Check it and repeat in production.</li>
+</ol>
+
+<h2 id="s7">7. Uninstall</h2>
+<p>From <em>Apps</em> › ORIVEXY Verify › ⋮ menu › <strong>Uninstall</strong>. The data of the module is deleted: back up
+the database first. Odoo's Calendar and Activities menus, hidden while it is installed, come back.</p>
+
+<h2 id="s8">8. If something fails</h2>
+<table><thead><tr><th>Problem</th><th>Solution</th></tr></thead><tbody>
+<tr><td>It is not in <em>Apps</em></td><td>Check that the folder is in the root of the branch or in <code>addons_path</code>, and press <em>Update Apps List</em>.</td></tr>
+<tr><td>The build fails</td><td>Open the logs. Usually the folder is incomplete: copy all of it, <code>vendor</code> included.</td></tr>
+<tr><td>A user cannot see ORIVEXY Verify or a ticket</td><td>Check their roles and that they have access to that company.</td></tr>
+<tr><td>A scanned document is not read</td><td>Tesseract is missing on the server. Use the PDF with text.</td></tr>
+</tbody></table>
+
+<h2 id="s9">9. Your data and the limits</h2>
+<p>Tickets, invoices, certificates and signatures stay in your Odoo, and nothing is sent to ORIVEXY. If you connect a
+mailbox, your Odoo connects to that mail provider.</p>
+<p>ORIVEXY Verify compares your payments with the certificates you upload. It does not query the bank or prove that a
+certificate is authentic, and its signature is an authorisation record, not a qualified electronic signature.</p>
+
+<h2 id="s10">10. Help</h2>
+<p>Write to <a href="mailto:ericmunizgeneb@gmail.com?subject=Help%20with%20ORIVEXY%20Verify">ericmunizgeneb@gmail.com</a> with your Odoo version and a
+screenshot of the error. The person who answers is the one who wrote the module. Do not send real certificates or invoices.</p>
+</main>
+<footer class="ancho">ORIVEXY Verify · <a href="../../privacy.html">Privacy</a> · <a href="../../terms.html">Terms</a></footer>
+<script>
+document.querySelectorAll('[data-t]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var v = document.querySelector('video'), t = +b.dataset.t;
+    if (v.readyState) v.currentTime = t;
+    else v.addEventListener('loadedmetadata', function () { v.currentTime = t; }, { once: true });
+    v.play();
+    v.scrollIntoView({ block: 'center' });
+  });
+});
+</script>
+</body>
+</html>

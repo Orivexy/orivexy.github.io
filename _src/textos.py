@@ -4,7 +4,7 @@ cannot belong to a real account. They are the same accounts the screenshots in i
 
 MAIL = "ericmunizgeneb@gmail.com"
 APPS = "https://apps.odoo.com/apps/modules/{v}/orivexy_payments"
-LINKS = {"GUIDE": "https://orivexy.github.io/odoo-sh/", "LINKEDIN": "https://www.linkedin.com/in/ericmuniz/", "GITHUB": "https://github.com/Orivexy",
+LINKS = {"GUIDE": "https://orivexy.github.io/odoo-sh/", "GUIDE_EN": "https://orivexy.github.io/odoo-sh/en/", "LINKEDIN": "https://www.linkedin.com/in/ericmuniz/", "GITHUB": "https://github.com/Orivexy",
          "REFUND": "https://apps.odoo.com/apps/sales-conditions#refund-policy"}
 
 IB = {
@@ -16,9 +16,7 @@ EN = {
     "action_short": "Buy now",
     "lang": "en", "path": "", "base": "", "og_locale": "en_GB", "img": "en",
     "title": "ORIVEXY Verify · Check every supplier payment in Odoo before you pay",
-    "desc": "Odoo module for supplier payments: each payment is a ticket, its IBAN is checked against the bank's "
-            "ownership certificate, two people sign and only then the SEPA file is made. Odoo 16–20, self-hosted or "
-            "Odoo.sh. €449.99, once per Odoo version.",
+    "desc": "Odoo module that checks every supplier's IBAN against the bank certificate, with two signatures before the SEPA file. Odoo 16–20. €449.99 one-time.",
     "action": "Buy on Odoo Apps",
     "hero": ["PAY THE", "RIGHT PERSON"],
     "hero_key": "Check every supplier's IBAN in Odoo before you pay.",
@@ -89,7 +87,7 @@ EN = {
     "price_title": "ORIVEXY Verify for Odoo",
     "price_lines": ["Odoo 16, 17, 18, 19 or 20", "Self-hosted or Odoo.sh", "One folder to copy, nothing else to buy", "No subscription and no expiry"],
     "price_notes": [
-        ("Installation", "A step-by-step guide with video, in Spanish, with subtitles in English and Catalan.", "GUIDE", "Open the guide"),
+        ("Installation", "A step-by-step guide for Odoo.sh and your own server, with video.", "GUIDE_EN", "Open the guide"),
         ("Support", "By email. The person who answers is the one who wrote the module.", "DEMO", "Write to me"),
         ("Refunds", "Odoo Apps handles the sale and the refunds, under its own policy.", "REFUND", "Read the policy"),
     ],
@@ -133,7 +131,7 @@ EN = {
                    "Every person, company and IBAN on this page is fictitious."],
     "foot_top": "Back to top",
     "foot_links": [
-        ("GUIDE", "Installation guide"),
+        ("GUIDE_EN", "Installation guide"),
         ("LINKEDIN", "LinkedIn"),
         ("GITHUB", "GitHub"),
         ("APPS", "Odoo Apps"),
@@ -148,9 +146,7 @@ ES = {
     "action_short": "Comprar",
     "lang": "es", "path": "es/", "base": "../", "og_locale": "es_ES", "img": "es",
     "title": "ORIVEXY Verify · Comprueba cada pago a proveedores en Odoo antes de pagar",
-    "desc": "Módulo de Odoo para pagos a proveedores: cada pago es un ticket, su IBAN se compara con el certificado "
-            "de titularidad del banco, firman dos personas y solo entonces se genera el fichero SEPA. Odoo 16–20, "
-            "servidor propio u Odoo.sh. 449,99 €, una vez por versión de Odoo.",
+    "desc": "Módulo de Odoo que compara el IBAN de cada proveedor con su certificado del banco y pide dos firmas antes del SEPA. Odoo 16–20. 449,99 €, pago único.",
     "action": "Comprar en Odoo Apps",
     "hero": ["PAGA A QUIEN", "TOCA"],
     "hero_key": "Comprueba el IBAN de cada proveedor en Odoo antes de pagar.",
@@ -272,9 +268,7 @@ CA = {
     "action_short": "Comprar",
     "lang": "ca", "path": "ca/", "base": "../", "og_locale": "ca_ES", "img": "es",
     "title": "ORIVEXY Verify · Comprova cada pagament a proveïdors a Odoo abans de pagar",
-    "desc": "Mòdul d'Odoo per a pagaments a proveïdors: cada pagament és un tiquet, el seu IBAN es compara amb el "
-            "certificat de titularitat del banc, signen dues persones i només llavors es genera el fitxer SEPA. "
-            "Odoo 16–20, servidor propi o Odoo.sh. 449,99 €, una vegada per versió d'Odoo.",
+    "desc": "Mòdul d'Odoo que compara l'IBAN de cada proveïdor amb el seu certificat del banc i demana dues signatures abans del SEPA. Odoo 16–20. 449,99 €.",
     "action": "Comprar a Odoo Apps",
     "hero": ["PAGA A QUI", "TOCA"],
     "hero_key": "Comprova l'IBAN de cada proveïdor a Odoo abans de pagar.",

@@ -1,11 +1,23 @@
-<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Instalar ORIVEXY Verify en Odoo.sh · Vídeo y guía</title>
-<meta name="description" content="Vídeo tutorial y guía paso a paso para instalar ORIVEXY Verify en Odoo.sh: repositorio, rama, build, instalación, permisos y primera validación.">
-<meta property="og:title" content="Instalar ORIVEXY Verify en Odoo.sh">
-<meta property="og:image" content="https://orivexy.github.io/odoo-sh/miniatura.jpg">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instalar ORIVEXY Verify en Odoo · Vídeo y guía</title>
+<meta name="description" content="Guía paso a paso para instalar ORIVEXY Verify en Odoo.sh o en tu servidor: módulo, permisos, certificados y primer pago con dos firmas.">
 <link rel="canonical" href="https://orivexy.github.io/odoo-sh/">
-<link rel="icon" href="../img/web-simbolo.svg">
+<link rel="alternate" hreflang="es" href="https://orivexy.github.io/odoo-sh/">
+<link rel="alternate" hreflang="en" href="https://orivexy.github.io/odoo-sh/en/">
+<link rel="alternate" hreflang="x-default" href="https://orivexy.github.io/odoo-sh/en/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Instalar ORIVEXY Verify en Odoo · Vídeo y guía">
+<meta property="og:description" content="Guía paso a paso para instalar ORIVEXY Verify en Odoo.sh o en tu servidor: módulo, permisos, certificados y primer pago con dos firmas.">
+<meta property="og:image" content="https://orivexy.github.io/odoo-sh/miniatura.jpg">
+<meta property="og:url" content="https://orivexy.github.io/odoo-sh/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f2747">
+<link rel="icon" href="../img/web-simbolo.svg" type="image/svg+xml">
 <style>
 :root { --fondo:#F6F8FB; --texto:#0F1E3D; --suave:#526378; --borde:#D5DDE7; --marino:#0F2747; --verde:#0E7C86; }
 * { box-sizing:border-box; }
@@ -19,9 +31,9 @@ header p { color:#A9C1DA; font-size:1.15rem; margin:0; max-width:720px; }
 .video { margin-top:-40px; background:#000; border-radius:16px; overflow:hidden; box-shadow:0 24px 60px rgba(15,39,71,.25); }
 video { display:block; width:100%; height:auto; }
 .aviso { margin:18px 0 0; padding:12px 16px; border-radius:10px; background:#E3F1F2; color:var(--texto); font-size:15px; }
-.descargas { display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 0; }
+.descargas { display:flex; flex-wrap:wrap; align-items:center; gap:14px 10px; margin:18px 0 0; }
 .capitulos { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:18px 0 0; font-size:15px; }
-.capitulos a { color:var(--verde); text-decoration:none; border:1px solid var(--borde); border-radius:999px; padding:6px 12px; background:#fff; }
+.capitulos button { font:inherit; cursor:pointer; color:var(--verde); text-decoration:none; border:1px solid var(--borde); border-radius:999px; padding:6px 12px; background:#fff; }
 .descargas a { color:var(--verde); font-weight:600; text-decoration:none; border:1px solid var(--borde); border-radius:999px; padding:8px 16px; background:#fff; }
 main { padding:40px 0 80px; }
 #guia h1 { color:var(--marino); font-size:2rem; margin-top:48px; }
@@ -34,264 +46,141 @@ pre { background:#0B1426; color:#D6E2F0; padding:16px; border-radius:12px; overf
 pre code { background:none; padding:0; }
 a { color:var(--verde); }
 footer { border-top:1px solid var(--borde); padding:24px 0 48px; color:var(--suave); font-size:.95rem; }
-</style></head><body>
+.top { display:flex; justify-content:space-between; align-items:center; gap:16px; }
+.idioma { color:#E8EEF6; }
+.descargas span a { border:0; padding:8px 4px; background:none; text-decoration:underline; }
+.descargas .comprar { background:var(--marino); color:#fff; border-color:var(--marino); }
+main { max-width:860px; }
+#guia li { margin:.5em 0; }
+#guia tbody th { font-weight:600; }
+a:focus-visible, button:focus-visible { outline:3px solid #0EA5A0; outline-offset:2px; }
+.marca img { background:#fff; padding:5px; }
+</style>
+</head>
+<body>
 <header><div class="ancho">
-  <a class="marca" href="../"><img src="../img/web-simbolo.svg" alt=""> ORIVEXY Verify</a>
-  <h1>Instalar ORIVEXY Verify en Odoo.sh</h1>
-  <p>Vídeo tutorial completo, de la descarga en Odoo Apps a la primera validación. Debajo tienes la misma guía por escrito.</p>
+  <div class="top"><a class="marca" href="../es/"><img src="../img/web-simbolo.svg" width="36" height="36" alt=""> ORIVEXY Verify</a>
+  <a class="idioma" href="en/" lang="en" hreflang="en">Read in English</a></div>
+  <h1>Instalar ORIVEXY Verify</h1>
+  <p>En Odoo.sh o en tu propio servidor, de la descarga al primer pago firmado. Con vídeo.</p>
 </div></header>
 <div class="ancho">
-  <div class="video"><video controls preload="metadata" poster="miniatura.jpg">
-    <source src="odoo-sh-installation.mp4" type="video/mp4">
-    <track kind="subtitles" srclang="es" label="Español" src="odoo-sh-installation.vtt" default>
-    <track kind="subtitles" srclang="ca" label="Català" src="odoo-sh-installation.ca.vtt">
-    <track kind="subtitles" srclang="en" label="English" src="odoo-sh-installation.en.vtt">
+  <div class="video"><video controls preload="none" width="1280" height="720" poster="miniatura.jpg">
+    <source src="odoo-sh-installation.mp4" type="video/mp4"><track kind="subtitles" srclang="es" label="Español" src="odoo-sh-installation.vtt" default><track kind="subtitles" srclang="ca" label="Català" src="odoo-sh-installation.ca.vtt"><track kind="subtitles" srclang="en" label="English" src="odoo-sh-installation.en.vtt">
   </video></div>
-  <p class="aviso"><strong>Qué enseña el vídeo:</strong> está grabado con una versión anterior en Odoo 18. Desde la 0.1 de Odoo Apps todo va en un solo módulo, <code>orivexy_payments</code>, con los tickets, el validador dentro de cada ticket y la doble firma; los pasos de instalación son los mismos.</p>
-  <div class="capitulos"><b>Capítulos:</b> <a href="#" onclick="var v=document.querySelector('video');v.currentTime=0;v.play();return false">00:00 · 1. Introducción</a><a href="#" onclick="var v=document.querySelector('video');v.currentTime=51;v.play();return false">00:51 · 2. Preparación</a><a href="#" onclick="var v=document.querySelector('video');v.currentTime=139;v.play();return false">02:19 · 3. Instalación</a><a href="#" onclick="var v=document.querySelector('video');v.currentTime=211;v.play();return false">03:31 · 4. Configuración</a><a href="#" onclick="var v=document.querySelector('video');v.currentTime=263;v.play();return false">04:23 · 5. Demostración</a><a href="#" onclick="var v=document.querySelector('video');v.currentTime=412;v.play();return false">06:52 · 6. Comprobación</a></div>
-  <div class="descargas">
-    <a href="odoo-sh-installation.mp4" download>Descargar el vídeo (MP4)</a>
-    Subtítulos: <a href="odoo-sh-installation.srt" download>Español</a> · <a href="odoo-sh-installation.ca.srt" download>Català</a> · <a href="odoo-sh-installation.en.srt" download>English</a>
-    <a href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments" target="_blank" rel="noopener">ORIVEXY Verify en Odoo Apps</a>
-  </div>
+  <p class="aviso"><strong>Qué enseña el vídeo:</strong> está grabado con una versión anterior en Odoo 18. Los pasos de instalación son los mismos; las pantallas han cambiado, así que para el uso sigue la guía escrita.</p>
+  <div class="capitulos"><b>Capítulos:</b><button type="button" data-t="0">00:00 · 1. Introducción</button><button type="button" data-t="51">00:51 · 2. Preparación</button><button type="button" data-t="139">02:19 · 3. Instalación</button><button type="button" data-t="211">03:31 · 4. Configuración</button><button type="button" data-t="263">04:23 · 5. Demostración</button><button type="button" data-t="412">06:52 · 6. Comprobación</button></div>
+  <div class="descargas"><a class="comprar" href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments">Comprar en Odoo Apps</a><a href="odoo-sh-installation.mp4" download>Descargar el vídeo (MP4)</a>
+    <span>Subtítulos: <a href="odoo-sh-installation.srt" download lang="es">Español</a> <a href="odoo-sh-installation.ca.srt" download lang="ca">Català</a> <a href="odoo-sh-installation.en.srt" download lang="en">English</a></span></div>
 </div>
-<main class="ancho" id="guia"><h1>ORIVEXY Verify para Odoo · Manual del cliente</h1>
-<p>Versión del módulo: <strong>0.1</strong> · Odoo 16, 17, 18, 19 y 20 (Community y Enterprise, en Odoo.sh) · 449,99 € pago único por versión de Odoo en Odoo Apps.
-Probado en Odoo Community 16–20 en un entorno que imita Odoo.sh; aún sin probar en un proyecto real de Odoo.sh.
-Vídeo de instalación en Odoo.sh: esta página</p>
-<p>ORIVEXY Verify comprueba, <strong>antes de pagar</strong>, que cada IBAN de una remesa pertenece a quien dice ser.
-Lo cruza con el certificado de titularidad que te da el banco y te dice qué pagos son correctos,
-cuáles van a otra persona y qué cuentas no aparecen en el certificado. Todo se hace dentro de tu
-Odoo: ningún dato bancario sale de tu servidor.</p>
-<hr />
-<h2>1. Requisitos técnicos</h2>
-<table>
-<thead>
-<tr>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Odoo</td>
-<td>16, 17, 18, 19 o 20 · Community o Enterprise · solo en Odoo.sh</td>
-</tr>
-<tr>
-<td>No vale para</td>
-<td>Odoo Online (odoo.com): no admite módulos propios</td>
-</tr>
-<tr>
-<td>Librerías</td>
-<td>Incluidas dentro del módulo (<code>vendor/lib</code>): PDFium, <code>defusedxml</code>, <code>openpyxl</code>, <code>et_xmlfile</code> y <code>xlrd</code>. No hay nada que instalar con pip.</td>
-</tr>
-<tr>
-<td>PDF escaneados</td>
-<td>No se leen: usa el PDF con texto del banco o el XML SEPA</td>
-</tr>
-<tr>
-<td>Navegador</td>
-<td>El mismo que uses para Odoo</td>
-</tr>
-</tbody>
-</table>
-<p>Todo va en el módulo: la red neuronal que compara nombres funciona en Python puro, sin dependencias externas.</p>
-<p><strong>Ficheros admitidos</strong></p>
-<ul>
-<li>Certificado del banco y remesa a comprobar: PDF, XML (también SEPA pain.001 y pain.008), XLSX, DOCX, CSV, TXT, JSON, ZIP, JPG, JPEG, PNG o WEBP. Los DOC y XLS antiguos se aceptan solo para avisarte de que los guardes como DOCX, XLSX o PDF.</li>
-<li>Las imágenes y los PDF escaneados necesitan OCR en el servidor; si no lo hay, usa el PDF con texto del banco o el XML SEPA.</li>
-<li>Tamaño máximo: 16 MB el fichero a comprobar y 64 MB cada certificado (PDF hasta 300 páginas).</li>
-<li>Las remesas de más de 2.000 filas se validan en segundo plano.</li>
-</ul>
-<hr />
-<h2>2. Instalación</h2>
-<h3>2.1 En Odoo.sh (paso a paso)</h3>
+<main class="ancho" id="guia">
+<h2 id="s1">1. Antes de empezar</h2>
+<table><tbody>
+<tr><th scope="row">Odoo</th><td>16, 17, 18, 19 o 20, en Odoo.sh o en servidor propio. Vale Community: instala Facturación, que es gratuita.</td></tr>
+<tr><th scope="row">No vale para</th><td>Odoo Online (odoo.com): no admite módulos propios.</td></tr>
+<tr><th scope="row">Librerías</th><td>Ninguna que instalar: van dentro del módulo.</td></tr>
+<tr><th scope="row">Documentos escaneados</th><td>Necesitan Tesseract (OCR) en el servidor. Sin él, usa el PDF con texto o escribe los datos de la imagen al subirla.</td></tr>
+</tbody></table>
+<p>Pruébalo siempre primero en una base de datos de pruebas. El módulo está probado en Odoo Community 16 a 20 en un
+entorno que imita Odoo.sh; aún no en un proyecto real de Odoo.sh.</p>
+
+<h2 id="s2">2. Instalación en Odoo.sh</h2>
 <ol>
-<li><strong>Compra y descarga.</strong> En Odoo Apps, elige la versión de Odoo de tu proyecto y compra ORIVEXY Verify
-   (pago único por versión). Descarga el ZIP. Dentro hay una sola carpeta: <code>orivexy_payments</code> (tickets, validador, doble firma, ficheros SEPA y comprobaciones de Contabilidad).</li>
-<li><strong>Añade el módulo al repositorio.</strong> En el repositorio de GitHub de tu proyecto, crea una rama de pruebas
-   y copia la carpeta <code>orivexy_payments</code> en la raíz de la rama, junto a tus otros módulos.
-   No hay que instalar librerías: todo va dentro del módulo.</li>
-<li><strong>Sube la rama</strong> a GitHub.
-   <code>bash
-   git checkout -b orivexy-staging
-   cp -r ~/Descargas/orivexy_payments .
-   git add orivexy_payments &amp;&amp; git commit -m "ORIVEXY Verify" &amp;&amp; git push -u origin orivexy-staging</code>
-   Sin terminal: en GitHub, <em>Add file › Upload files</em> para la carpeta.</li>
-<li><strong>Construye en Staging.</strong> En Odoo.sh, pestaña <em>Branches</em>: la rama aparece sola. Arrástrala a <em>Staging</em>
-   y espera a que el build esté en verde.</li>
-<li><strong>Entra</strong> con <em>Connect</em> en la base de datos de pruebas.</li>
-<li><strong>Activa el modo desarrollador:</strong> <em>Ajustes</em> › al final de la página › <em>Activar modo de desarrollador</em>.</li>
-<li><strong>Actualiza la lista:</strong> <em>Aplicaciones</em> › <em>Actualizar lista de aplicaciones</em> › <em>Actualizar</em>.</li>
-<li><strong>Instala:</strong> busca «ORIVEXY» y pulsa <em>Activar</em> en ORIVEXY Verify. Al terminar, aparece en el menú (instala también Facturación).</li>
-<li><strong>Producción.</strong> Cuando todo esté bien en Staging, fusiona la rama en la de producción y repite los
-    pasos 6 a 8 en la base de datos de producción (Odoo.sh no instala módulos nuevos por su cuenta).</li>
+<li>Compra ORIVEXY Verify en <a href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments">Odoo Apps</a>, en la versión de Odoo de tu proyecto, y descarga el ZIP. Dentro hay una carpeta: <code>orivexy_payments</code>.</li>
+<li>Crea una rama de pruebas en el repositorio de GitHub de tu proyecto y copia la carpeta en la raíz.
+<pre><code>git checkout -b orivexy-staging
+cp -r ~/Descargas/orivexy_payments .
+git add orivexy_payments
+git commit -m "ORIVEXY Verify"
+git push -u origin orivexy-staging</code></pre></li>
+<li>En Odoo.sh, pestaña <em>Branches</em>, arrastra la rama a <em>Staging</em> y espera a que el build esté en verde.</li>
+<li>Entra con <em>Connect</em> y activa el modo desarrollador en <em>Ajustes</em>.</li>
+<li><em>Aplicaciones</em> › <em>Actualizar lista de aplicaciones</em>, busca «ORIVEXY» y pulsa <em>Activar</em>.</li>
+<li>Cuando todo esté bien, fusiona la rama en producción y repite allí los pasos 4 y 5: Odoo.sh no instala módulos nuevos por su cuenta.</li>
 </ol>
-<p>Recomendación: hazlo siempre primero en una rama de staging.</p>
-<h3>2.2 Probarlo</h3>
-<p>Menú <em>Validación</em> › <strong>Probar con datos de ejemplo</strong>: lanza una validación con ficheros ficticios
-y muestra los resultados en un clic.</p>
-<hr />
-<h2>3. Configuración inicial</h2>
-<p>ORIVEXY Verify funciona en cuanto se instala. No hay que activar licencias ni configurar
-integraciones: no se conecta a ningún servicio externo.</p>
-<h3>3.1 Usuarios y permisos</h3>
-<table>
-<thead>
-<tr>
-<th>Perfil</th>
-<th>Qué puede hacer</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Usuario interno</td>
-<td>Crea validaciones y ve <strong>solo las suyas</strong>.</td>
-</tr>
-<tr>
-<td><strong>ORIVEXY Verify: Responsable</strong></td>
-<td>Ve, revisa y borra las validaciones de <strong>todos</strong> los usuarios de sus empresas, sin ser administrador de Odoo.</td>
-</tr>
-<tr>
-<td>Administrador de Odoo</td>
-<td>Es responsable automáticamente.</td>
-</tr>
-</tbody>
-</table>
-<p><strong>Nombrar a un responsable:</strong> <em>Ajustes</em> › <em>Usuarios y compañías</em> › <em>Usuarios</em> › abre su ficha ›
-pestaña <em>Permisos de acceso</em> › marca <strong>ORIVEXY Verify: Responsable</strong> › <em>Guardar</em>.
-La casilla aparece en el apartado <em>Otros</em> con el modo desarrollador activo.</p>
-<h3>3.2 Empresas</h3>
-<p>Cada validación se guarda en la empresa activa al crearla. Cada usuario solo ve las validaciones de
-las empresas a las que tiene acceso (también el responsable).</p>
-<h3>3.3 Ajuste opcional: umbral de revisión manual</h3>
-<p>Por defecto, un parecido de nombres por debajo del 50 % no se aprueba nunca solo. Para cambiarlo:
-<em>Ajustes</em> › <em>Técnico</em> › <em>Parámetros del sistema</em> › clave <code>orivexy_validator.review_min_confidence</code>,
-valor entre 0 y 1 (por ejemplo <code>0.7</code>).</p>
-<h3>3.4 Idioma</h3>
-<p>El módulo está en castellano, catalán e inglés y sigue el idioma de cada usuario. Las notas de cada
-resultado («Coincide exactamente», «No coincide con el titular del certificado»…) salen en castellano.</p>
-<hr />
-<h2>4. Guía de uso</h2>
+
+<h2 id="s3">3. Instalación en tu servidor</h2>
 <ol>
-<li>Abre <strong>Validación</strong> › <em>Validaciones</em> › <strong>Nuevo</strong>.</li>
-<li>En <strong>Certificado</strong>, sube el certificado de titularidad del banco: PDF, XML (también SEPA pain.001 y pain.008), XLSX, DOCX, CSV, TXT, JSON, ZIP, JPG, JPEG, PNG o WEBP.</li>
-<li>En <strong>Fichero a comprobar</strong>, sube tu remesa (mismos formatos; hasta 16 MB).</li>
-<li>Pulsa <strong>VALIDAR</strong>. Tienes un resultado por pago; las remesas de más de 2.000 filas se validan en segundo plano y la validación muestra su avance.</li>
-<li>Arriba, los contadores: filas, correctos, titular KO, IBAN KO, IBAN no válido y pendientes de revisión.</li>
-<li><strong>Ver discrepancias</strong> muestra solo lo que necesita atención.</li>
-<li>Para revisar una fila: ábrela › <strong>Empezar revisión</strong> › escribe en <em>Nota de revisión</em> qué has
-   comprobado › <strong>Resolver</strong> o <strong>Descartar</strong>. La nota es obligatoria y queda registrada con tu usuario y la fecha.</li>
-<li><strong>Imprimir informe</strong> genera un PDF con los IBAN enmascarados. <strong>Exportar CSV / Excel</strong> descarga los resultados.</li>
-<li><strong>Revalidar</strong> vuelve a comprobar con los mismos ficheros (descarta las revisiones anteriores y lo avisa).</li>
+<li>Copia la carpeta <code>orivexy_payments</code> en una ruta de <code>addons_path</code>.</li>
+<li>Reinicia Odoo.</li>
+<li>Con el modo desarrollador activo: <em>Aplicaciones</em> › <em>Actualizar lista de aplicaciones</em>, busca «ORIVEXY» y pulsa <em>Activar</em>.</li>
 </ol>
-<h3>Cómo leer cada resultado</h3>
-<table>
-<thead>
-<tr>
-<th>Resultado</th>
-<th>Qué significa</th>
-<th>Qué hacer</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>CORRECTO</strong></td>
-<td>El IBAN está en el certificado y el titular coincide</td>
-<td>Nada</td>
-</tr>
-<tr>
-<td><strong>TITULAR INCORRECTO</strong></td>
-<td>El IBAN existe, pero es de otra persona</td>
-<td>Retén el pago y confírmalo con el proveedor</td>
-</tr>
-<tr>
-<td><strong>REVISIÓN MANUAL</strong></td>
-<td>Nombres parecidos, no concluyentes</td>
-<td>Decide tú, con una nota</td>
-</tr>
-<tr>
-<td><strong>IBAN NO ENCONTRADO</strong></td>
-<td>No está en ningún certificado subido</td>
-<td>Sube su certificado o confirma el IBAN</td>
-</tr>
-<tr>
-<td><strong>IBAN NO VÁLIDO</strong></td>
-<td>Los dígitos de control fallan</td>
-<td>Corrige el número</td>
-</tr>
-</tbody>
-</table>
-<p>Un IBAN repetido en la misma remesa se marca con «⚠ IBAN repetido N veces» (posible pago doble).</p>
-<p><strong>Límites:</strong> ORIVEXY compara tu remesa con el certificado que tú aportas. No consulta al banco, no
-demuestra que una cuenta exista ni que el certificado sea auténtico. El validador no bloquea pagos: te dice cuáles revisar.
-Con Facturación, el módulo puede impedir confirmar pagos a cuentas no verificadas;
-viene desactivado y se activa por empresa.</p>
-<hr />
-<h2>5. Actualizar a una versión nueva</h2>
+
+<h2 id="s4">4. Primera configuración</h2>
+<h3>Quién hace qué</h3>
+<p>Los permisos se dan en <em>ORIVEXY Verify › Usuarios y permisos</em>. Una persona puede tener varios.</p>
+<table><thead><tr><th>Permiso</th><th>Para qué</th></tr></thead><tbody>
+<tr><td>Contable</td><td>Trabaja con los tickets y las transferencias.</td></tr>
+<tr><td>Validador</td><td>Revisa los casos dudosos y valida o rechaza.</td></tr>
+<tr><td>Primer y segundo firmante</td><td>Autorizan el pago. Nunca firma dos veces la misma persona.</td></tr>
+<tr><td>Auditor</td><td>Consulta. No firma.</td></tr>
+<tr><td>Administrador</td><td>Gestiona los usuarios y lo ve todo.</td></tr>
+</tbody></table>
+<h3>Los certificados del banco</h3>
+<p>En <em>ORIVEXY Verify › Certificados</em>, sube el certificado de titularidad de cada proveedor, en PDF o Excel. Es
+el documento con el que se compara cada pago: sin él, el resultado será «sin certificado».</p>
+<h3>Solicitudes por correo (opcional)</h3>
+<p>En <em>Configuración › Solicitudes por correo</em> puedes usar el alias de Odoo o conectar un buzón de Gmail,
+Outlook o IMAP. Cada correo se convierte en un ticket con sus adjuntos.</p>
+
+<h2 id="s5">5. Tu primer pago</h2>
 <ol>
-<li>Descarga el ZIP nuevo desde Odoo Apps (tu compra incluye las actualizaciones de esa versión de Odoo).</li>
-<li>Sustituye la carpeta <code>orivexy_payments</code> del repositorio por la nueva.</li>
-<li>Haz push del cambio a una rama de pruebas y construye en Staging.</li>
-<li><em>Aplicaciones</em> › busca ORIVEXY › menú ⋮ › <strong>Actualizar</strong> en ORIVEXY Verify. Comprueba una validación.</li>
-<li>Fusiona en producción y actualiza también allí.</li>
+<li>Crea un ticket y añade la factura: PDF, imagen, Word, Excel, CSV, TXT, JSON o XML SEPA, hasta 25 MB por archivo.</li>
+<li>Pulsa <strong>Validar</strong>. La cuenta de la factura se compara con el certificado de ese proveedor.</li>
+<li>Si coincide, el primer firmante pulsa <strong>Firmar</strong> y el segundo lo encuentra en <em>Pendientes de mi firma</em>.</li>
+<li>Con las dos firmas, genera el fichero SEPA (pain.001) y súbelo a tu banco.</li>
 </ol>
-<p>Las validaciones anteriores se conservan. Para rellenar los campos nuevos de una validación antigua, pulsa <em>Revalidar</em>.</p>
-<h2>6. Desinstalar</h2>
-<p><em>Aplicaciones</em> › ORIVEXY Verify › menú ⋮ › <strong>Desinstalar</strong>. Se borran sus menús, permisos y <strong>todas las
-validaciones guardadas</strong>: exporta antes lo que quieras conservar. Después puedes quitar la carpeta del repositorio.</p>
-<hr />
-<h2>7. Solución de problemas</h2>
-<table>
-<thead>
-<tr>
-<th>Problema</th>
-<th>Solución</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>No aparece en <em>Aplicaciones</em></td>
-<td>La carpeta debe estar en la raíz de la rama; el build, en verde; y pulsa <em>Actualizar lista de aplicaciones</em> (modo desarrollador).</td>
-</tr>
-<tr>
-<td>El build de Odoo.sh falla</td>
-<td>Abre los logs del build. Lo habitual es que la carpeta no esté en la raíz de la rama o esté incompleta.</td>
-</tr>
-<tr>
-<td>«No se ha encontrado el motor de validación»</td>
-<td>La carpeta se copió incompleta: vuelve a copiar <code>orivexy_payments</code> entera (incluida <code>vendor/</code>).</td>
-</tr>
-<tr>
-<td>Un certificado no da resultados</td>
-<td>Es un PDF escaneado (imagen), que no se lee: usa el PDF con texto del banco o el XML SEPA.</td>
-</tr>
-<tr>
-<td>«Este tipo de fichero no se admite»</td>
-<td>Revisa la extensión: PDF, XML (también SEPA pain.001 y pain.008), XLSX, DOCX, CSV, TXT, JSON, ZIP, JPG, JPEG, PNG o WEBP.</td>
-</tr>
-<tr>
-<td>«El documento es demasiado grande»</td>
-<td>Máximo 16 MB el fichero a comprobar y 64 MB cada certificado. Divide la remesa.</td>
-</tr>
-<tr>
-<td>Un responsable no ve las validaciones de otros</td>
-<td>Marca <em>ORIVEXY Verify: Responsable</em> en su ficha y comprueba que tiene acceso a esa empresa.</td>
-</tr></tbody>
-</table>
-<h2>8. Preguntas frecuentes</h2>
-<p><strong>¿Sustituye a la verificación del beneficiario (VoP) de mi banco?</strong>
-No, la complementa: ORIVEXY revisa toda la remesa antes de enviarla y deja constancia; la del banco se hace al pagar.</p>
-<p><strong>¿Mis datos salen de mi Odoo?</strong> No. Todo se procesa en tu servidor; el módulo no hace llamadas externas.</p>
-<p><strong>¿Hay cuotas?</strong> No. Son 449,99 €, pago único por versión de Odoo en Odoo Apps. Sin suscripciones.</p>
-<p><strong>¿Funciona con varias empresas?</strong> Sí. Cada validación pertenece a una empresa y los permisos lo respetan.</p>
-<p><strong>¿Puedo probarlo antes?</strong> La web enseña el módulo funcionando con datos ficticios: <a href="https://orivexy.github.io/es/">orivexy.github.io/es</a>.</p>
-<p><strong>¿Qué pasa si un nombre está escrito distinto?</strong> Tildes, mayúsculas, puntuación y «S.L.» frente a «SL» no
-cuentan. El orden de las palabras solo se ignora si son exactamente las mismas. Un apellido distinto o que
-falta se marca, y los casos dudosos van a revisión manual.</p>
-<h2>9. Soporte</h2>
-<p>Escríbenos desde la página del módulo en Odoo Apps (<em>You bought this module and need support?</em>) o a
-ericmunizgeneb@gmail.com, indicando la versión de Odoo y, si puedes, una captura del error.
-No envíes certificados ni remesas reales: con un ejemplo con datos inventados es suficiente.</p></main>
+<p>Si algo cambia después de una firma, la firma se anula y se pide otra vez.</p>
+<table><thead><tr><th>Respuesta</th><th>Qué significa</th><th>Qué hacer</th></tr></thead><tbody>
+<tr><td><strong>Coincide</strong></td><td>La cuenta es la del certificado del proveedor</td><td>Pide las firmas</td></tr>
+<tr><td><strong>No coincide</strong></td><td>La cuenta no está en ningún certificado de ese proveedor</td><td>No pagues: llama al proveedor</td></tr>
+<tr><td><strong>Sin certificado</strong></td><td>El proveedor aún no tiene certificado</td><td>Súbelo y valida otra vez</td></tr>
+<tr><td><strong>No se puede leer</strong></td><td>No se ha encontrado un IBAN en el documento</td><td>Sube un archivo más claro</td></tr>
+<tr><td><strong>Revisión manual</strong></td><td>No se puede decidir de forma automática</td><td>Lo revisa un validador</td></tr>
+<tr><td><strong>No es una factura</strong></td><td>Es un contrato, un presupuesto o un albarán</td><td>Añade la factura</td></tr>
+</tbody></table>
+
+<h2 id="s6">6. Actualizar</h2>
+<ol>
+<li>Descarga el ZIP nuevo de Odoo Apps y sustituye la carpeta <code>orivexy_payments</code> entera.</li>
+<li>Haz push a la rama de pruebas, o reinicia Odoo si es tu servidor.</li>
+<li><em>Aplicaciones</em> › ORIVEXY Verify › menú ⋮ › <strong>Actualizar</strong>. Compruébalo y repite en producción.</li>
+</ol>
+
+<h2 id="s7">7. Desinstalar</h2>
+<p>Desde <em>Aplicaciones</em> › ORIVEXY Verify › menú ⋮ › <strong>Desinstalar</strong>. Se borran los datos del módulo:
+haz antes una copia de la base de datos. Los menús Calendario y Actividades de Odoo, ocultos mientras está instalado,
+vuelven a aparecer.</p>
+
+<h2 id="s8">8. Si algo falla</h2>
+<table><thead><tr><th>Problema</th><th>Solución</th></tr></thead><tbody>
+<tr><td>No aparece en <em>Aplicaciones</em></td><td>Comprueba que la carpeta está en la raíz de la rama o en <code>addons_path</code>, y pulsa <em>Actualizar lista de aplicaciones</em>.</td></tr>
+<tr><td>El build falla</td><td>Abre los logs. Lo habitual es que la carpeta esté incompleta: cópiala entera, incluida <code>vendor</code>.</td></tr>
+<tr><td>Un usuario no ve ORIVEXY Verify o un ticket</td><td>Revisa sus permisos y que tenga acceso a esa empresa.</td></tr>
+<tr><td>Un documento escaneado no se lee</td><td>Falta Tesseract en el servidor. Usa el PDF con texto.</td></tr>
+</tbody></table>
+
+<h2 id="s9">9. Tus datos y los límites</h2>
+<p>Los tickets, las facturas, los certificados y las firmas se quedan en tu Odoo, y no se envía nada a ORIVEXY. Si
+conectas un buzón, tu Odoo se conecta a ese proveedor de correo.</p>
+<p>ORIVEXY Verify compara tus pagos con los certificados que subes. No consulta al banco ni demuestra que un certificado
+sea auténtico, y su firma es un registro de autorización, no una firma electrónica cualificada.</p>
+
+<h2 id="s10">10. Ayuda</h2>
+<p>Escribe a <a href="mailto:ericmunizgeneb@gmail.com?subject=Ayuda%20con%20ORIVEXY%20Verify">ericmunizgeneb@gmail.com</a> con tu versión de Odoo y una
+captura del error. Te responde quien ha hecho el módulo. No envíes certificados ni facturas reales.</p>
+</main>
 <footer class="ancho">ORIVEXY Verify · <a href="../privacy.html">Privacidad</a> · <a href="../terms.html">Condiciones</a></footer>
-</body></html>
+<script>
+document.querySelectorAll('[data-t]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var v = document.querySelector('video'), t = +b.dataset.t;
+    if (v.readyState) v.currentTime = t;
+    else v.addEventListener('loadedmetadata', function () { v.currentTime = t; }, { once: true });
+    v.play();
+    v.scrollIntoView({ block: 'center' });
+  });
+});
+</script>
+</body>
+</html>

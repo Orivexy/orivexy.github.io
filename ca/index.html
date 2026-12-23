@@ -4,16 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ORIVEXY Verify · Comprova cada pagament a proveïdors a Odoo abans de pagar</title>
-<meta name="description" content="Mòdul d&#x27;Odoo per a pagaments a proveïdors: cada pagament és un tiquet, el seu IBAN es compara amb el certificat de titularitat del banc, signen dues persones i només llavors es genera el fitxer SEPA. Odoo 16–20, servidor propi o Odoo.sh. 449,99 €, una vegada per versió d&#x27;Odoo.">
+<meta name="description" content="Mòdul d&#x27;Odoo que compara l&#x27;IBAN de cada proveïdor amb el seu certificat del banc i demana dues signatures abans del SEPA. Odoo 16–20. 449,99 €.">
 <link rel="canonical" href="https://orivexy.github.io/ca/">
 <link rel="alternate" hreflang="es" href="https://orivexy.github.io/es/">
 <link rel="alternate" hreflang="ca" href="https://orivexy.github.io/ca/">
 <link rel="alternate" hreflang="en" href="https://orivexy.github.io/">
 <link rel="alternate" hreflang="x-default" href="https://orivexy.github.io/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="ORIVEXY Verify">
 <meta property="og:locale" content="ca_ES">
 <meta property="og:title" content="ORIVEXY Verify · Comprova cada pagament a proveïdors a Odoo abans de pagar">
-<meta property="og:description" content="Mòdul d&#x27;Odoo per a pagaments a proveïdors: cada pagament és un tiquet, el seu IBAN es compara amb el certificat de titularitat del banc, signen dues persones i només llavors es genera el fitxer SEPA. Odoo 16–20, servidor propi o Odoo.sh. 449,99 €, una vegada per versió d&#x27;Odoo.">
+<meta property="og:description" content="Mòdul d&#x27;Odoo que compara l&#x27;IBAN de cada proveïdor amb el seu certificat del banc i demana dues signatures abans del SEPA. Odoo 16–20. 449,99 €.">
 <meta property="og:image" content="https://orivexy.github.io/img/v2/og-ca.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="https://orivexy.github.io/ca/">
@@ -22,14 +23,14 @@
 <link rel="icon" href="../img/web-simbolo.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/stack-sans-text-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/stack-sans-headline-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/web.css?v=b721b939">
+<link rel="stylesheet" href="../assets/web.css?v=55353ab7">
 <script>document.documentElement.classList.add('js')</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ORIVEXY Verify", "applicationCategory": "BusinessApplication", "operatingSystem": "Odoo 16–20 (Odoo.sh, Community, Enterprise)", "description": "Mòdul d'Odoo per a pagaments a proveïdors: cada pagament és un tiquet, el seu IBAN es compara amb el certificat de titularitat del banc, signen dues persones i només llavors es genera el fitxer SEPA. Odoo 16–20, servidor propi o Odoo.sh. 449,99 €, una vegada per versió d'Odoo.", "inLanguage": "ca", "url": "https://orivexy.github.io/ca/", "image": "https://orivexy.github.io/img/v2/es-validador.webp", "author": {"@type": "Person", "name": "Eric Muñiz Genebriera"}, "offers": {"@type": "Offer", "price": "449.99", "priceCurrency": "EUR", "url": "https://apps.odoo.com/apps/modules/18.0/orivexy_payments", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ORIVEXY Verify", "applicationCategory": "BusinessApplication", "operatingSystem": "Odoo 16–20 (Odoo.sh, Community, Enterprise)", "description": "Mòdul d'Odoo que compara l'IBAN de cada proveïdor amb el seu certificat del banc i demana dues signatures abans del SEPA. Odoo 16–20. 449,99 €.", "inLanguage": "ca", "url": "https://orivexy.github.io/ca/", "image": "https://orivexy.github.io/img/v2/es-validador.webp", "author": {"@type": "Person", "name": "Eric Muñiz Genebriera"}, "offers": {"@type": "Offer", "price": "449.99", "priceCurrency": "EUR", "url": "https://apps.odoo.com/apps/modules/18.0/orivexy_payments", "availability": "https://schema.org/InStock"}}</script>
 </head>
 <body>
 <header class="bar">
   <a class="bar__brand" href="../"><img src="../img/web-simbolo.svg" width="28" height="28" alt="">ORIVEXY<span class="bar__v"> Verify</span></a>
-  <nav class="bar__nav" aria-label="ORIVEXY Verify"><span class="bar__langs"><a href="../es/" lang="es" hreflang="es">ES</a><a href="../ca/" lang="ca" hreflang="ca" aria-current="page">CA</a><a href=".././" lang="en" hreflang="en">EN</a></span><a class="button button--small" href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments" aria-label="Comprar a Odoo Apps"><span class="wide">Comprar a Odoo Apps</span><span class="narrow" aria-hidden="true">Comprar</span></a></nav>
+  <nav class="bar__nav" aria-label="ORIVEXY Verify"><span class="bar__langs"><a href="../es/" lang="es" hreflang="es">ES</a><a href="../ca/" lang="ca" hreflang="ca" aria-current="page">CA</a><a href=".././" lang="en" hreflang="en">EN</a></span><a class="button button--small" href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments"><span class="wide">Comprar a Odoo Apps</span><span class="narrow">Comprar</span></a></nav>
 </header>
 <main>
 <section class="hero" aria-labelledby="t">
@@ -60,7 +61,7 @@
     <h2 class="h-sec" id="how-t" data-how-clause aria-live="polite">Primer, un tiquet per pagament</h2>
     <p class="body" data-how-p>Un tiquet de Pagaments o Personal, a mà o des d&#x27;un correu. Qui el demana adjunta el fitxer del banc, una captura o la factura; el seu Import total és la suma dels documents. Sense document no hi ha signatures.</p>
   </div>
-  <div class="how__right" data-ui><figure class="stage__pic is-on" data-stage-pic="0"><img class="" src="../img/v2/es-tablero.webp" width="1600" height="933" alt="El tauler de tiquets a Odoo, amb pagaments ficticis" fetchpriority="high"></figure><figure class="stage__pic" data-stage-pic="1"><img class="" src="../img/v2/es-validador.webp" width="1600" height="822" alt="La pestanya Validador d&#x27;un tiquet: el compte no coincideix amb el certificat" loading="lazy" decoding="async"></figure><figure class="stage__pic" data-stage-pic="2"><img class="" src="../img/v2/es-firma-pendiente.webp" width="1600" height="511" alt="Un tiquet pendent de la segona signatura" loading="lazy" decoding="async"></figure><figure class="stage__pic" data-stage-pic="3"><img class="" src="../img/v2/es-autorizado.webp" width="1600" height="511" alt="Un tiquet autoritzat amb dues signatures" loading="lazy" decoding="async"></figure></div>
+  <div class="how__right" data-ui><figure class="stage__pic is-on" data-stage-pic="0"><img class="" src="../img/v2/es-tablero.webp" srcset="../img/v2/es-tablero-800.webp 800w, ../img/v2/es-tablero.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="933" alt="El tauler de tiquets a Odoo, amb pagaments ficticis" fetchpriority="high"></figure><figure class="stage__pic" data-stage-pic="1"><img class="" src="../img/v2/es-validador.webp" srcset="../img/v2/es-validador-800.webp 800w, ../img/v2/es-validador.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="822" alt="La pestanya Validador d&#x27;un tiquet: el compte no coincideix amb el certificat" loading="lazy" decoding="async"></figure><figure class="stage__pic" data-stage-pic="2"><img class="" src="../img/v2/es-firma-pendiente.webp" srcset="../img/v2/es-firma-pendiente-800.webp 800w, ../img/v2/es-firma-pendiente.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="511" alt="Un tiquet pendent de la segona signatura" loading="lazy" decoding="async"></figure><figure class="stage__pic" data-stage-pic="3"><img class="" src="../img/v2/es-autorizado.webp" srcset="../img/v2/es-autorizado-800.webp 800w, ../img/v2/es-autorizado.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="511" alt="Un tiquet autoritzat amb dues signatures" loading="lazy" decoding="async"></figure></div>
   <div class="how__rail">
     <label class="sr-only" for="how-range">Els quatre passos d&#x27;un pagament</label>
     <input id="how-range" type="range" min="0" max="3" step="1" value="0" data-how-range
@@ -72,22 +73,22 @@
   <h2 class="h-sec board__h" id="board-t">Dins del teu Odoo</h2>
   <figure class="tile tile--amber" style="--c:6" data-reveal>
       <figcaption><strong>Sis resultats</strong><span>Coincideix, no coincideix, sense certificat, no llegible, revisió manual i no és factura.</span></figcaption>
-      <a class="tile__pic" data-ui href="../img/v2/es-tarjeta.webp"><img class="" src="../img/v2/es-tarjeta.webp" width="1400" height="436" alt="Sis resultats" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="../img/v2/es-tarjeta.webp"><img class="" src="../img/v2/es-tarjeta.webp" srcset="../img/v2/es-tarjeta-800.webp 800w, ../img/v2/es-tarjeta.webp 1400w" sizes="(max-width: 900px) 100vw, 60vw" width="1400" height="436" alt="Sis resultats" loading="lazy" decoding="async"></a>
     </figure><figure class="tile tile--light" style="--c:6" data-reveal>
       <figcaption><strong>Dues signatures</strong><span>Mai la mateixa persona dues vegades.</span></figcaption>
-      <a class="tile__pic" data-ui href="../img/v2/es-firmas.webp"><img class="" src="../img/v2/es-firmas.webp" width="1400" height="573" alt="Dues signatures" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="../img/v2/es-firmas.webp"><img class="" src="../img/v2/es-firmas.webp" srcset="../img/v2/es-firmas-800.webp 800w, ../img/v2/es-firmas.webp 1400w" sizes="(max-width: 900px) 100vw, 60vw" width="1400" height="573" alt="Dues signatures" loading="lazy" decoding="async"></a>
     </figure><figure class="tile tile--navy" style="--c:7" data-reveal>
       <figcaption><strong>Tauler de tiquets</strong><span>Nou, 1a i 2a signatura, finalitzat.</span></figcaption>
-      <a class="tile__pic" data-ui href="../img/v2/es-tablero.webp"><img class="" src="../img/v2/es-tablero.webp" width="1600" height="933" alt="Tauler de tiquets" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="../img/v2/es-tablero.webp"><img class="" src="../img/v2/es-tablero.webp" srcset="../img/v2/es-tablero-800.webp 800w, ../img/v2/es-tablero.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="933" alt="Tauler de tiquets" loading="lazy" decoding="async"></a>
     </figure><figure class="tile tile--deep" style="--c:5" data-reveal>
       <figcaption><strong>El certificat</strong><span>El PDF del banc, amb el titular i l&#x27;IBAN.</span></figcaption>
-      <a class="tile__pic" data-ui href="../img/v2/es-visor.webp"><img class="" src="../img/v2/es-visor.webp" width="1100" height="822" alt="El certificat" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="../img/v2/es-visor.webp"><img class="" src="../img/v2/es-visor.webp" srcset="../img/v2/es-visor-800.webp 800w, ../img/v2/es-visor.webp 1100w" sizes="(max-width: 900px) 100vw, 60vw" width="1100" height="822" alt="El certificat" loading="lazy" decoding="async"></a>
     </figure><figure class="tile tile--light" style="--c:6" data-reveal>
       <figcaption><strong>Certificats</strong><span>De proveïdors, clients i treballadors. Un Excel amb diversos titulars dona un certificat a cadascun.</span></figcaption>
-      <a class="tile__pic" data-ui href="../img/v2/es-certificados.webp"><img class="" src="../img/v2/es-certificados.webp" width="1600" height="467" alt="Certificats" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="../img/v2/es-certificados.webp"><img class="" src="../img/v2/es-certificados.webp" srcset="../img/v2/es-certificados-800.webp 800w, ../img/v2/es-certificados.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="467" alt="Certificats" loading="lazy" decoding="async"></a>
     </figure><figure class="tile tile--navy" style="--c:6" data-reveal>
       <figcaption><strong>Activitat</strong><span>Cada document pujat, amb qui i quan.</span></figcaption>
-      <a class="tile__pic" data-ui href="../img/v2/es-actividad.webp"><img class="" src="../img/v2/es-actividad.webp" width="1600" height="556" alt="Activitat" loading="lazy" decoding="async"></a>
+      <a class="tile__pic" data-ui href="../img/v2/es-actividad.webp"><img class="" src="../img/v2/es-actividad.webp" srcset="../img/v2/es-actividad-800.webp 800w, ../img/v2/es-actividad.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="556" alt="Activitat" loading="lazy" decoding="async"></a>
     </figure>
 </section>
 <section class="ch ch--io" aria-labelledby="io-t" data-io>
@@ -176,6 +177,6 @@ Talleres Brisa SL</textarea>
   <div class="foot__meta"><p>© 2026 ORIVEXY</p><p>Espanya · 2026</p></div>
 </footer>
 <script type="application/json" id="i18n">{"ctl": {"email": ["No coincideix.", "IBAN no coincident", "El correu demana pagar a ES04 7031 0203 4350 0060 0073; el certificat de Talleres Brisa diu ES37 7031 0202 0910 0020 0042. El tiquet es posa en vermell i ningú no el pot signar."], "invoice": ["Coincideix.", "IBAN coincident", "El compte de la factura és el del certificat bancari de Suministros Nimbo, a nom del mateix titular. El tiquet pot passar a signatures."], "shot": ["El mira una persona.", "Revisió manual", "El compte de la captura coincideix, però una imatge mai no és prova per si sola: algú la revisa abans de la primera signatura."], "new": ["Encara sense certificat.", "Sense certificat", "Distribuciones Ocaso no té certificat bancari a Odoo. Res no es dona per correcte fins que se'n puja un."]}, "how": [["Tiquet", "Primer, un tiquet per pagament", "Un tiquet de Pagaments o Personal, a mà o des d'un correu. Qui el demana adjunta el fitxer del banc, una captura o la factura; el seu Import total és la suma dels documents. Sense document no hi ha signatures."], ["Validador", "Després, document contra certificat", "El seu IBAN es compara amb el certificat de la mateixa empresa i proveïdor, caràcter a caràcter. Un compte diferent surt en vermell."], ["Primera signatura", "Llavors, una primera signatura", "Un primer signant amb nom aprova aquesta versió exacta del pagament. Si alguna cosa canvia, la signatura deixa de valer."], ["Signat", "Finalment, signa una altra persona", "La segona signatura mai no és de qui ha signat primer. Les transferències aprovades s'exporten a un fitxer pain.001 validat contra l'esquema ISO 20022."]], "io": {"match": ["El compte del document és el del certificat.", "IBAN coincident", "L'IBAN i el titular són al certificat."], "mismatch": ["El compte del document NO és el del certificat. No el paguis.", "IBAN no coincident", "L'IBAN no és a cap certificat del proveïdor."], "invalid": ["El compte del document NO és el del certificat. No el paguis.", "IBAN no coincident", "L'IBAN no és vàlid (dígits de control)."], "none": ["No s'ha pogut llegir el compte al document.", "Dades no llegibles", "No s'ha trobat cap IBAN al document."]}, "cert": "ES3770310202091000200042"}</script>
-<script src="../assets/web.js?v=b721b939" defer></script>
+<script src="../assets/web.js?v=55353ab7" defer></script>
 </body>
 </html>
