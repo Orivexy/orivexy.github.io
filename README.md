@@ -7,7 +7,7 @@ checks every supplier payment against the bank's ownership certificate before tw
 
 | | |
 |---|---|
-| Buy the module | [Odoo Apps · €449.99 one-time](https://apps.odoo.com/apps/modules/18.0/orivexy_payments) (Odoo 15 to 20) |
+| Buy the module | [Odoo Apps · €449.99 one-time](https://apps.odoo.com/apps/modules/18.0/orivexy_payments) (Odoo 16 to 20) |
 | Website | [English](https://orivexy.github.io/) · [Español](https://orivexy.github.io/es/) · [Català](https://orivexy.github.io/ca/) |
 | Install on Odoo.sh | [Step-by-step guide (ES)](https://orivexy.github.io/odoo-sh/) |
 | Legal | [Privacy](https://orivexy.github.io/privacy.html) · [Terms](https://orivexy.github.io/terms.html) |
@@ -19,6 +19,7 @@ This repository holds only the website. The module itself is sold on Odoo Apps a
 - `_src/textos.py` — every text, in English, Spanish and Catalan.
 - `_src/build.py` — writes `index.html`, `es/index.html` and `ca/index.html` from those texts.
 - `_src/capturas.py` — crops the real module screenshots into `img/v2/`.
+- `_src/video_web.js`, `_src/og.html` — the product video of each language (`img/v2/*-promo.mp4`) and the sharing pictures.
 - `assets/web.css`, `assets/web.js` — styles and the three live parts (document switch, four steps, email check).
 
 ```bash
@@ -26,6 +27,5 @@ python _src/build.py
 ```
 
 Every company, person and IBAN shown is fictitious (bank code 7031, which does not exist).
-Archive pictures are credited in `assets/credits.json` and in the page footer.
 
 Contact: ericmunizgeneb@gmail.com

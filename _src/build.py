@@ -7,10 +7,11 @@ import hashlib
 import html
 import json
 import sys
+from urllib.parse import quote
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from textos import APPS, IB, LANGS, MAIL  # noqa: E402
+from textos import APPS, IB, LANGS, LINKS, MAIL  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://orivexy.github.io/"
@@ -20,11 +21,8 @@ SIZES = {  # width, height of the WebP pictures (img/v2), the same in both langu
     "certificados": (1600, 467), "actividad": (1600, 556), "panel": (1400, 533), "visor": (1100, 822),
     "subir": (1100, 296), "semaforo": (1400, 127), "tarjeta": (1400, 436), "firmas": (1400, 573),
 }
-BOARD_SPANS = {  # tile shape on the 12-column board (columns, rows)
-    "certificados": (6, 4), "subir": (3, 4), "semaforo": (6, 2), "visor": (3, 4),
-    "firmas": (3, 2), "tablero": (3, 2), "panel": (6, 2), "actividad": (3, 2),
-}
-BOARD_FIELDS = ["light", "navy", "amber", "deep", "paper2", "light", "navy", "deep"]
+BOARD_SPANS = {"tarjeta": 6, "firmas": 6, "tablero": 7, "visor": 5, "certificados": 6, "actividad": 6}  # of 12 columns
+BOARD_FIELDS = ["amber", "light", "navy", "deep", "light", "navy"]
 
 
 def mod97_ok(iban):
@@ -51,6 +49,10 @@ def page(L):
     b = L["base"]
     apps = APPS.format(v="18.0")
     url = SITE + L["path"]
+    demo = f"mailto:{MAIL}?subject={quote(L['demo_subject'])}"
+
+    def href(h):
+        return {"APPS": apps, "DEMO": demo, **LINKS}.get(h) or b + h
     langs = [("es", "ES", "es/"), ("ca", "CA", "ca/"), ("en", "EN", "")]
     lang_links = "".join(
         f'<a href="{b}{p or "./"}" lang="{c}" hreflang="{c}"{" aria-current=\"page\"" if c == L["lang"] else ""}>{t}</a>'
@@ -65,12 +67,13 @@ def page(L):
                      "availability": "https://schema.org/InStock"}}
 
     # ---------------------------------------------------------------- hero (waterline)
-    lines = "".join(f'<span class="water__line"><span class="water__in">{e(x)}</span></span>' for x in L["hero"])
+    lines = " ".join(f'<span class="water__line"><span class="water__in">{e(x)}</span></span>' for x in L["hero"])
     hero = f"""<section class="hero" aria-labelledby="t">
   <div class="water water--top"><h1 class="water__h" id="t">{lines}</h1></div>
   <div class="water water--low" aria-hidden="true"><p class="water__h">{lines}</p></div>
   <div class="hero__low">
-    <p class="hero__sub">{e(L['hero_sub'])}</p>
+    <div class="hero__sub"><p class="hero__key">{e(L['hero_key'])}</p><p>{e(L['hero_sub'])}</p>
+      <p class="acts"><a class="button" href="{apps}">{e(L['action'])}</a><a class="button button--line" href="{demo}">{e(L['demo'])}</a></p></div>
     <figure class="hero__shot"><video class="hero__video" src="{b}img/v2/{L['img']}-validador.webm" poster="{b}img/v2/{L['img']}-validador.webp"
       width="1280" height="800" autoplay muted loop playsinline preload="metadata" aria-label="{e(L['hero_alt'])}"></video></figure>
   </div>
@@ -119,13 +122,13 @@ def page(L):
     # ---------------------------------------------------------------- 3 · close-ups on a board
     tiles = []
     for i, (img, name, line) in enumerate(L["board"]):
-        c, r = BOARD_SPANS[img]
-        tiles.append(f"""<figure class="tile tile--{BOARD_FIELDS[i]} tile--{img}" style="--c:{c};--r:{r}" data-reveal>
-      <div class="tile__pic" data-ui>{pic(L, img, name)}</div>
+        full = f'{b}img/v2/{L["img"]}-{img}.webp'
+        tiles.append(f"""<figure class="tile tile--{BOARD_FIELDS[i]}" style="--c:{BOARD_SPANS[img]}" data-reveal>
       <figcaption><strong>{e(name)}</strong><span>{e(line)}</span></figcaption>
+      <a class="tile__pic" data-ui href="{full}">{pic(L, img, name)}</a>
     </figure>""")
     board = f"""<section class="board" aria-labelledby="board-t">
-  <div class="tile tile--head"><h2 class="h-sec" id="board-t">{e(L['board_title'])}</h2></div>
+  <h2 class="h-sec board__h" id="board-t">{e(L['board_title'])}</h2>
   {''.join(tiles)}
 </section>"""
 
@@ -156,8 +159,19 @@ def page(L):
   <h2 class="io__head" id="io-t"><span>{e(L['io_head'][0])}</span> <span>{e(L['io_head'][1])}</span></h2>
 </section>"""
 
+    # ---------------------------------------------------------------- 4b · the bank's own check and the module
+    vh = L["vs_head"]
+    rows = "".join(f'<tr><th scope="row">{e(k)}</th><td data-h="{e(vh[1])}">{e(x)}</td><td data-h="{e(vh[2])}">{e(y)}</td></tr>'
+                   for k, x, y in L["vs"])
+    versus = f"""<section class="ch--vs" aria-labelledby="vs-t">
+  <div class="vs__top"><h2 class="h-sec" id="vs-t">{e(L['vs_title'])}</h2><p class="lead">{e(L['vs_p'])}</p></div>
+  <table class="vs"><thead><tr><td></td><th scope="col">{e(vh[1])}</th><th scope="col">{e(vh[2])}</th></tr></thead><tbody>{rows}</tbody></table>
+</section>"""
+
     # ---------------------------------------------------------------- 5 · the ticket
     lines_p = "".join(f"<li>{e(x)}</li>" for x in L["price_lines"])
+    price_notes = "".join(f'<li><strong>{e(t)}</strong><span>{e(x)}</span><a href="{href(h)}">{e(a)}</a></li>'
+                          for t, x, h, a in L["price_notes"])
     price = f"""<section class="ch ch--price" aria-labelledby="price-t">
   <div class="ticket">
     <div class="ticket__main">
@@ -172,8 +186,9 @@ def page(L):
     <span class="ticket__notch ticket__notch--a" aria-hidden="true"></span>
     <span class="ticket__notch ticket__notch--b" aria-hidden="true"></span>
   </div>
-  <a class="price__cover" href="{apps}"><img src="{b}img/orivexy_verify_promo.gif?v=4" width="960" height="540" loading="lazy" decoding="async" alt="ORIVEXY Verify · {e(L['action'])}"></a>
-  <figure class="price__pic"><img src="{b}img/v2/archivo-chequera.webp" width="1600" height="494" loading="lazy" decoding="async" alt="{e(L['book_alt'])}"><figcaption>{e(L['book_cap'])}</figcaption></figure>
+  <ul class="price__notes">{price_notes}</ul>
+  <video class="price__video" src="{b}img/v2/{L['lang']}-promo.mp4" poster="{b}img/v2/{L['lang']}-promo.webp" width="1280" height="720"
+    muted loop playsinline controls preload="none" data-autoplay aria-label="{e(L['video_alt'])}"></video>
 </section>"""
 
     # ---------------------------------------------------------------- 6 · questions
@@ -183,7 +198,9 @@ def page(L):
     faq = f"""<section class="ch ch--faq" aria-labelledby="faq-t">
   <div class="faq__side">
     <h2 class="h-sec" id="faq-t">{e(L['faq_title'])}</h2>
-    <figure class="faq__pic"><img src="{b}img/v2/archivo-cheque.webp" width="1400" height="581" loading="lazy" decoding="async" alt="{e(L['cheque_alt'])}"><figcaption>{e(L['cheque_cap'])}</figcaption></figure>
+    <div class="who"><img src="{b}img/v2/eric.webp" width="240" height="240" loading="lazy" decoding="async" alt="{e(L['who_alt'])}">
+      <h3>{e(L['who_title'])}</h3><p>{e(L['who'])}</p>
+      <p class="who__links"><a href="{LINKS['LINKEDIN']}">LinkedIn</a><a href="{demo}">{e(L['demo'])}</a></p></div>
   </div>
   <div class="faq__list">{faq_items}</div>
 </section>"""
@@ -197,6 +214,7 @@ def page(L):
   <div class="cta__text">
     <h2 class="h-sec" id="cta-t"><span>{e(L['cta_title'][0])}</span> <span>{e(L['cta_title'][1])}</span></h2>
     <p class="body">{e(L['cta_p'])}</p>
+    <p><a class="button button--ink" href="{demo}">{e(L['demo'])}</a></p>
   </div>
   <div class="dlg" data-ui role="group" aria-labelledby="dlg-t">
     <p class="dlg__title" id="dlg-t">{e(D['title'])}</p>
@@ -211,13 +229,14 @@ def page(L):
 </section>"""
 
     # ---------------------------------------------------------------- footer: contact as the headline
-    links = " · ".join(f'<a href="{apps if h == "APPS" else b + h}">{e(t)}</a>' for h, t in L["foot_links"])
+    links = "".join(f'<a href="{href(h)}">{e(t)}</a>' for h, t in L["foot_links"])
     notes = "".join(f"<p>{e(n)}</p>" for n in L["foot_notes"])
     user, dom = MAIL.split("@")
     foot = f"""<footer class="foot" aria-label="ORIVEXY Verify">
   <div class="foot__top"><div class="foot__notes">{notes}</div><a class="foot__up" href="#t">{e(L['foot_top'])}</a></div>
   <a class="foot__mail" href="mailto:{MAIL}" aria-label="{e(L['mail_label'])}: {MAIL}"><span>{user}</span><span>@{dom}</span></a>
-  <div class="foot__meta"><p>{links}</p><p>© 2026 ORIVEXY · {L['foot_credit']}</p><p>{e(L['foot_year'])}</p></div>
+  <nav class="foot__links" aria-label="{e(L['mail_label'])}">{links}</nav>
+  <div class="foot__meta"><p>© 2026 ORIVEXY</p><p>{e(L['foot_year'])}</p></div>
 </footer>"""
 
     i18n = {"ctl": {k: [h, v, p] for k, _l, h, v, p in L["ctl"]}, "how": [[n, c, p] for n, c, p, _i, _a in L["how"]],
@@ -236,7 +255,8 @@ def page(L):
 <meta property="og:locale" content="{L['og_locale']}">
 <meta property="og:title" content="{e(L['title'])}">
 <meta property="og:description" content="{e(L['desc'])}">
-<meta property="og:image" content="{SITE}img/v2/{L['img']}-validador.webp">
+<meta property="og:image" content="{SITE}img/v2/og-{L['lang']}.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="{url}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0f2747">
@@ -249,7 +269,7 @@ def page(L):
 </head>
 <body>
 <header class="bar">
-  <a class="bar__brand" href="{b or './'}"><img src="{b}img/web-simbolo.svg" width="28" height="28" alt="">ORIVEXY Verify</a>
+  <a class="bar__brand" href="{b or './'}"><img src="{b}img/web-simbolo.svg" width="28" height="28" alt="">ORIVEXY<span class="bar__v"> Verify</span></a>
   <nav class="bar__nav" aria-label="ORIVEXY Verify"><span class="bar__langs">{lang_links}</span><a class="button button--small" href="{apps}" aria-label="{e(L['action'])}"><span class="wide">{e(L['action'])}</span><span class="narrow" aria-hidden="true">{e(L['action_short'])}</span></a></nav>
 </header>
 <main>
@@ -258,6 +278,7 @@ def page(L):
 {how}
 {board}
 {io}
+{versus}
 {price}
 {faq}
 {cta}

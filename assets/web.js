@@ -84,6 +84,14 @@
     check();
   }
 
+  /* ---------------------------------------------------------- the product video plays only while it is on screen */
+  var film = document.querySelector('[data-autoplay]');
+  if (film && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    new IntersectionObserver(function (en) {
+      if (en[0].isIntersecting) { var p = film.play(); if (p) p.catch(function () {}); } else film.pause();
+    }, { threshold: .35 }).observe(film);
+  }
+
   /* ---------------------------------------------------------- entrances, below the first screen only */
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
     document.querySelectorAll('[data-reveal]').forEach(function (el) { el.classList.add('is-in'); });
