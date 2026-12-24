@@ -16,11 +16,11 @@ EN = {
     "action_short": "Buy now",
     "lang": "en", "path": "", "base": "", "og_locale": "en_GB", "img": "en",
     "title": "ORIVEXY Verify · Check every supplier payment in Odoo before you pay",
-    "desc": "Odoo module that checks every supplier's IBAN against the bank certificate, with two signatures before the SEPA file. Odoo 16–20. €449.99 one-time.",
+    "desc": "Odoo module that checks every supplier's IBAN against the bank certificate, with two signatures before you pay. Odoo 16–20. €449.99 one-time.",
     "action": "Buy on Odoo Apps",
     "hero": ["PAY THE", "RIGHT PERSON"],
     "hero_key": "Check every supplier's IBAN in Odoo before you pay.",
-    "hero_sub": "ORIVEXY Verify compares each payment with the certificate issued by the supplier's bank and needs two signatures before the SEPA file exists. €449.99, once per Odoo version.",
+    "hero_sub": "ORIVEXY Verify compares each payment with the certificate issued by the supplier's bank and needs two signatures before you pay. €449.99, once per Odoo version.",
     "demo": "Ask for a demo", "demo_subject": "ORIVEXY Verify demo",
     "hero_alt": "The validator inside an Odoo ticket: the account in the invoice is not the one in the bank "
                 "certificate. Fictitious data.",
@@ -54,7 +54,7 @@ EN = {
          "A named first signer approves this exact version of the payment. If anything changes, the signature "
          "stops counting.", "firma-pendiente", "A ticket waiting for its second signature"),
         ("Signed", "Last, another person signs",
-         "The second signature is never the first signer's. The approved transfers export to a pain.001 file checked against the ISO 20022 schema.", "autorizado", "A ticket authorised with two signatures"),
+         "The second signature is never the first signer's. With both, the ticket is authorised.", "autorizado", "A ticket authorised with two signatures"),
     ],
     # Section 3: close-ups on a board
     "board_title": "Inside your Odoo",
@@ -113,7 +113,7 @@ EN = {
         ("Which certificates does it use?", "The ones you upload for each supplier, customer or employee, in PDF or Excel. A new one never replaces an old one."),
         ("And if there is no certificate, or it cannot read the account?", "It is never marked correct. The ticket says why, and a person decides."),
         ("Does it read screenshots and scans?", "Yes. Scans need OCR (Tesseract) on the server. A picture always goes to manual review, even when the account matches."),
-        ("Does it contact the bank or send money?", "No. It exports the approved transfers to a SEPA file (pain.001) that you send to the bank. It does not prove that a certificate is authentic or that an account is active."),
+        ("Does it contact the bank or send money?", "No. You make the payment in your bank, once the ticket is authorised. It does not prove that a certificate is authentic or that an account is active."),
         ("Which Odoo versions?", "Odoo 16, 17, 18, 19 and 20, self-hosted or on Odoo.sh. Not Odoo Online, which does not accept custom modules."),
         ("Can payment requests arrive by email?", "Yes. You connect the company mailbox (Gmail, Outlook or another) and each email becomes a ticket with its attachments."),
         ("Does any data leave my Odoo?", "Nothing is sent to ORIVEXY. Tickets, invoices, certificates and signatures stay in your Odoo, and access follows your Odoo roles."),
@@ -146,11 +146,11 @@ ES = {
     "action_short": "Comprar",
     "lang": "es", "path": "es/", "base": "../", "og_locale": "es_ES", "img": "es",
     "title": "ORIVEXY Verify · Comprueba cada pago a proveedores en Odoo antes de pagar",
-    "desc": "Módulo de Odoo que compara el IBAN de cada proveedor con su certificado del banco y pide dos firmas antes del SEPA. Odoo 16–20. 449,99 €, pago único.",
+    "desc": "Módulo de Odoo que compara el IBAN de cada proveedor con su certificado del banco y pide dos firmas antes de pagar. Odoo 16–20. 449,99 €, pago único.",
     "action": "Comprar en Odoo Apps",
     "hero": ["PAGA A QUIEN", "TOCA"],
     "hero_key": "Comprueba el IBAN de cada proveedor en Odoo antes de pagar.",
-    "hero_sub": "ORIVEXY Verify compara cada pago con el certificado que emite el banco del proveedor y exige dos firmas antes de que exista el fichero SEPA. 449,99 €, una vez por versión de Odoo.",
+    "hero_sub": "ORIVEXY Verify compara cada pago con el certificado que emite el banco del proveedor y exige dos firmas antes de pagar. 449,99 €, una vez por versión de Odoo.",
     "demo": "Pedir una demo", "demo_subject": "Demo de ORIVEXY Verify",
     "hero_alt": "El validador dentro de un ticket de Odoo: la cuenta de la factura no es la del certificado del "
                 "banco. Datos ficticios.",
@@ -181,8 +181,7 @@ ES = {
          "Un primer firmante con nombre aprueba esta versión exacta del pago. Si algo cambia, la firma deja de "
          "valer.", "firma-pendiente", "Un ticket pendiente de la segunda firma"),
         ("Firmado", "Por último, firma otra persona",
-         "La segunda firma nunca es de quien firmó primero. Las transferencias aprobadas se exportan a un fichero pain.001 validado contra el "
-         "esquema ISO 20022.", "autorizado", "Un ticket autorizado con dos firmas"),
+         "La segunda firma nunca es de quien firmó primero. Con las dos, el ticket queda autorizado.", "autorizado", "Un ticket autorizado con dos firmas"),
     ],
     "board_title": "Dentro de tu Odoo",
     "board": [
@@ -237,7 +236,7 @@ ES = {
         ("¿Qué certificados usa?", "Los que subes de cada proveedor, cliente o trabajador, en PDF o Excel. Uno nuevo nunca sustituye a uno anterior."),
         ("¿Y si no hay certificado o no puede leer la cuenta?", "Nunca se marca como correcto. El ticket dice por qué y decide una persona."),
         ("¿Lee capturas de pantalla y escaneados?", "Sí. Los escaneados necesitan OCR (Tesseract) en el servidor. Una imagen pasa siempre a revisión manual, aunque la cuenta coincida."),
-        ("¿Consulta al banco o mueve dinero?", "No. Exporta las transferencias aprobadas a un fichero SEPA (pain.001) que tú envías al banco. No demuestra que un certificado sea auténtico ni que una cuenta esté activa."),
+        ("¿Consulta al banco o mueve dinero?", "No. El pago lo haces tú en tu banco, cuando el ticket está autorizado. No demuestra que un certificado sea auténtico ni que una cuenta esté activa."),
         ("¿Con qué versiones de Odoo funciona?", "Odoo 16, 17, 18, 19 y 20, en servidor propio o en Odoo.sh. No en Odoo Online, que no admite módulos propios."),
         ("¿Pueden llegar las solicitudes por correo?", "Sí. Conectas el buzón de la empresa (Gmail, Outlook u otro) y cada correo se convierte en un ticket con sus adjuntos."),
         ("¿Sale algún dato de mi Odoo?", "A ORIVEXY no se envía nada. Tickets, facturas, certificados y firmas se quedan en tu Odoo, y el acceso sigue los roles de tu Odoo."),
@@ -268,11 +267,11 @@ CA = {
     "action_short": "Comprar",
     "lang": "ca", "path": "ca/", "base": "../", "og_locale": "ca_ES", "img": "es",
     "title": "ORIVEXY Verify · Comprova cada pagament a proveïdors a Odoo abans de pagar",
-    "desc": "Mòdul d'Odoo que compara l'IBAN de cada proveïdor amb el seu certificat del banc i demana dues signatures abans del SEPA. Odoo 16–20. 449,99 €.",
+    "desc": "Mòdul d'Odoo que compara l'IBAN de cada proveïdor amb el seu certificat del banc i demana dues signatures abans de pagar. Odoo 16–20. 449,99 €.",
     "action": "Comprar a Odoo Apps",
     "hero": ["PAGA A QUI", "TOCA"],
     "hero_key": "Comprova l'IBAN de cada proveïdor a Odoo abans de pagar.",
-    "hero_sub": "ORIVEXY Verify compara cada pagament amb el certificat que emet el banc del proveïdor i exigeix dues signatures abans que existeixi el fitxer SEPA. 449,99 €, una vegada per versió d'Odoo.",
+    "hero_sub": "ORIVEXY Verify compara cada pagament amb el certificat que emet el banc del proveïdor i exigeix dues signatures abans de pagar. 449,99 €, una vegada per versió d'Odoo.",
     "demo": "Demanar una demo", "demo_subject": "Demo d'ORIVEXY Verify",
     "hero_alt": "El validador dins d'un tiquet d'Odoo: el compte de la factura no és el del certificat del banc. "
                 "Dades fictícies.",
@@ -303,8 +302,7 @@ CA = {
          "Un primer signant amb nom aprova aquesta versió exacta del pagament. Si alguna cosa canvia, la signatura "
          "deixa de valer.", "firma-pendiente", "Un tiquet pendent de la segona signatura"),
         ("Signat", "Finalment, signa una altra persona",
-         "La segona signatura mai no és de qui ha signat primer. Les transferències aprovades s'exporten a un fitxer pain.001 validat contra "
-         "l'esquema ISO 20022.", "autorizado", "Un tiquet autoritzat amb dues signatures"),
+         "La segona signatura mai no és de qui ha signat primer. Amb totes dues, el tiquet queda autoritzat.", "autorizado", "Un tiquet autoritzat amb dues signatures"),
     ],
     "board_title": "Dins del teu Odoo",
     "board": [
@@ -359,7 +357,7 @@ CA = {
         ("Quins certificats fa servir?", "Els que puges de cada proveïdor, client o treballador, en PDF o Excel. Un de nou mai no en substitueix un d'anterior."),
         ("I si no hi ha certificat o no pot llegir el compte?", "Mai no es marca com a correcte. El tiquet diu per què i decideix una persona."),
         ("Llegeix captures de pantalla i escanejats?", "Sí. Els escanejats necessiten OCR (Tesseract) al servidor. Una imatge passa sempre a revisió manual, encara que el compte coincideixi."),
-        ("Consulta el banc o mou diners?", "No. Exporta les transferències aprovades a un fitxer SEPA (pain.001) que tu envies al banc. No demostra que un certificat sigui autèntic ni que un compte estigui actiu."),
+        ("Consulta el banc o mou diners?", "No. El pagament el fas tu al teu banc, quan el tiquet està autoritzat. No demostra que un certificat sigui autèntic ni que un compte estigui actiu."),
         ("Amb quines versions d'Odoo funciona?", "Odoo 16, 17, 18, 19 i 20, en servidor propi o a Odoo.sh. No a Odoo Online, que no admet mòduls propis."),
         ("Poden arribar les sol·licituds per correu?", "Sí. Connectes la bústia de l'empresa (Gmail, Outlook o una altra) i cada correu es converteix en un tiquet amb els seus adjunts."),
         ("Surt cap dada del meu Odoo?", "A ORIVEXY no s'hi envia res. Tiquets, factures, certificats i signatures es queden al teu Odoo, i l'accés segueix els rols del teu Odoo."),

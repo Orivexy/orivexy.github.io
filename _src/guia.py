@@ -58,7 +58,7 @@ git push -u origin orivexy-staging</code></pre></li>
 
 <h2>4. Primera configuración</h2>
 <h3>Quién hace qué</h3>
-<p>Los permisos se dan en <em>ORIVEXY Verify › Usuarios y permisos</em>. Una persona puede tener varios.</p>
+<p>Los permisos se dan en <em>Ajustes › Usuarios y compañías › Usuarios</em>, en el apartado ORIVEXY Verify de cada usuario. Una persona puede tener varios.</p>
 <table><thead><tr><th>Permiso</th><th>Para qué</th></tr></thead><tbody>
 <tr><td>Contable</td><td>Trabaja con los tickets y las transferencias.</td></tr>
 <tr><td>Validador</td><td>Revisa los casos dudosos y valida o rechaza.</td></tr>
@@ -78,7 +78,7 @@ Outlook o IMAP. Cada correo se convierte en un ticket con sus adjuntos.</p>
 <li>Crea un ticket y añade la factura: PDF, imagen, Word, Excel, CSV, TXT, JSON o XML SEPA, hasta 25 MB por archivo.</li>
 <li>Pulsa <strong>Validar</strong>. La cuenta de la factura se compara con el certificado de ese proveedor.</li>
 <li>Si coincide, el primer firmante pulsa <strong>Firmar</strong> y el segundo lo encuentra en <em>Pendientes de mi firma</em>.</li>
-<li>Con las dos firmas, genera el fichero SEPA (pain.001) y súbelo a tu banco.</li>
+<li>Con las dos firmas, el ticket queda autorizado: haz el pago en tu banco.</li>
 </ol>
 <p>Si algo cambia después de una firma, la firma se anula y se pide otra vez.</p>
 <table><thead><tr><th>Respuesta</th><th>Qué significa</th><th>Qué hacer</th></tr></thead><tbody>
@@ -171,7 +171,7 @@ git push -u origin orivexy-staging</code></pre></li>
 
 <h2>4. First settings</h2>
 <h3>Who does what</h3>
-<p>Give the roles in <em>ORIVEXY Verify › Users and permissions</em>. One person can have several.</p>
+<p>Give the roles in <em>Settings › Users &amp; Companies › Users</em>, in the ORIVEXY Verify section of each user. One person can have several.</p>
 <table><thead><tr><th>Role</th><th>What it is for</th></tr></thead><tbody>
 <tr><td>Accountant</td><td>Works with the tickets and the transfers.</td></tr>
 <tr><td>Validator</td><td>Reviews the doubtful cases and validates or rejects.</td></tr>
@@ -191,7 +191,7 @@ mailbox. Each email becomes a ticket with its attachments.</p>
 <li>Create a ticket and add the invoice: PDF, image, Word, Excel, CSV, TXT, JSON or SEPA XML, up to 25 MB per file.</li>
 <li>Press <strong>Validate</strong>. The account of the invoice is compared with the certificate of that supplier.</li>
 <li>If it matches, the first signer presses <strong>Sign</strong> and the second one finds it in <em>Pending my signature</em>.</li>
-<li>With both signatures, generate the SEPA file (pain.001) and upload it to your bank.</li>
+<li>With both signatures, the ticket is authorised: make the payment in your bank.</li>
 </ol>
 <p>If anything changes after a signature, that signature is voided and asked for again.</p>
 <table><thead><tr><th>Answer</th><th>What it means</th><th>What to do</th></tr></thead><tbody>
