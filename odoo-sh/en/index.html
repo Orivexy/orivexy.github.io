@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Install ORIVEXY Verify in Odoo · Video and guide</title>
+<title>Install ORIVEXY Verify in Odoo · Step-by-step guide</title>
 <meta name="description" content="Step-by-step guide to install ORIVEXY Verify on Odoo.sh or your own server: module, roles, bank certificates and a first payment with two signatures.">
 <link rel="canonical" href="https://orivexy.github.io/odoo-sh/en/">
 <link rel="alternate" hreflang="es" href="https://orivexy.github.io/odoo-sh/">
@@ -11,9 +11,9 @@
 <link rel="alternate" hreflang="x-default" href="https://orivexy.github.io/odoo-sh/en/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_GB">
-<meta property="og:title" content="Install ORIVEXY Verify in Odoo · Video and guide">
+<meta property="og:title" content="Install ORIVEXY Verify in Odoo · Step-by-step guide">
 <meta property="og:description" content="Step-by-step guide to install ORIVEXY Verify on Odoo.sh or your own server: module, roles, bank certificates and a first payment with two signatures.">
-<meta property="og:image" content="https://orivexy.github.io/odoo-sh/miniatura.jpg">
+<meta property="og:image" content="https://orivexy.github.io/img/v2/og-en.jpg">
 <meta property="og:url" content="https://orivexy.github.io/odoo-sh/en/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0f2747">
@@ -28,12 +28,8 @@ header { background:linear-gradient(160deg,#0F2747,#0B1426); color:#E8EEF6; padd
 .marca img { width:36px; height:36px; border-radius:8px; }
 h1 { font-size:clamp(2rem,4.5vw,3.2rem); line-height:1.08; letter-spacing:-0.02em; margin:40px 0 12px; }
 header p { color:#A9C1DA; font-size:1.15rem; margin:0; max-width:720px; }
-.video { margin-top:-40px; background:#000; border-radius:16px; overflow:hidden; box-shadow:0 24px 60px rgba(15,39,71,.25); }
-video { display:block; width:100%; height:auto; }
-.aviso { margin:18px 0 0; padding:12px 16px; border-radius:10px; background:#E3F1F2; color:var(--texto); font-size:15px; }
+.pantalla { display:block; width:100%; height:auto; margin-top:-40px; border-radius:16px; box-shadow:0 24px 60px rgba(15,39,71,.25); }
 .descargas { display:flex; flex-wrap:wrap; align-items:center; gap:14px 10px; margin:18px 0 0; }
-.capitulos { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:18px 0 0; font-size:15px; }
-.capitulos button { font:inherit; cursor:pointer; color:var(--verde); text-decoration:none; border:1px solid var(--borde); border-radius:999px; padding:6px 12px; background:#fff; }
 .descargas a { color:var(--verde); font-weight:600; text-decoration:none; border:1px solid var(--borde); border-radius:999px; padding:8px 16px; background:#fff; }
 main { padding:40px 0 80px; }
 #guia h1 { color:var(--marino); font-size:2rem; margin-top:48px; }
@@ -62,16 +58,11 @@ a:focus-visible, button:focus-visible { outline:3px solid #0EA5A0; outline-offse
   <div class="top"><a class="marca" href="../../"><img src="../../img/web-simbolo.svg" width="36" height="36" alt=""> ORIVEXY Verify</a>
   <a class="idioma" href="../" lang="es" hreflang="es">Leer en español</a></div>
   <h1>Install ORIVEXY Verify</h1>
-  <p>On Odoo.sh or your own server, from the download to the first signed payment. With video.</p>
+  <p>On Odoo.sh or your own server, from the download to the first signed payment.</p>
 </div></header>
 <div class="ancho">
-  <div class="video"><video controls preload="none" width="1280" height="720" poster="../miniatura.jpg">
-    <source src="../odoo-sh-installation.mp4" type="video/mp4"><track kind="subtitles" srclang="es" label="Español" src="../odoo-sh-installation.vtt"><track kind="subtitles" srclang="ca" label="Català" src="../odoo-sh-installation.ca.vtt"><track kind="subtitles" srclang="en" label="English" src="../odoo-sh-installation.en.vtt" default>
-  </video></div>
-  <p class="aviso"><strong>About the video:</strong> it is in Spanish, with English subtitles, and was recorded with an earlier version on Odoo 18. The installation steps are the same; the screens have changed, so follow the written guide to use the module.</p>
-  <div class="capitulos"><b>Chapters:</b><button type="button" data-t="0">00:00 · 1. Introduction</button><button type="button" data-t="51">00:51 · 2. Preparation</button><button type="button" data-t="139">02:19 · 3. Installation</button><button type="button" data-t="211">03:31 · 4. Configuration</button><button type="button" data-t="263">04:23 · 5. Demonstration</button><button type="button" data-t="412">06:52 · 6. Check</button></div>
-  <div class="descargas"><a class="comprar" href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments">Buy on Odoo Apps</a><a href="../odoo-sh-installation.mp4" download>Download the video (MP4)</a>
-    <span>Subtitles: <a href="../odoo-sh-installation.srt" download lang="es">Español</a> <a href="../odoo-sh-installation.ca.srt" download lang="ca">Català</a> <a href="../odoo-sh-installation.en.srt" download lang="en">English</a></span></div>
+  <img class="pantalla" src="../../img/v2/en-tablero.webp" width="1600" height="933" alt="The ticket board of ORIVEXY Verify in Odoo, with fictitious data">
+  <div class="descargas"><a class="comprar" href="https://apps.odoo.com/apps/modules/18.0/orivexy_payments">Buy on Odoo Apps</a></div>
 </div>
 <main class="ancho" id="guia">
 <h2 id="s1">1. Before you start</h2>
@@ -170,16 +161,5 @@ certificate is authentic, and its signature is an authorisation record, not a qu
 screenshot of the error. The person who answers is the one who wrote the module. Do not send real certificates or invoices.</p>
 </main>
 <footer class="ancho">ORIVEXY Verify · <a href="../../privacy.html">Privacy</a> · <a href="../../terms.html">Terms</a></footer>
-<script>
-document.querySelectorAll('[data-t]').forEach(function (b) {
-  b.addEventListener('click', function () {
-    var v = document.querySelector('video'), t = +b.dataset.t;
-    if (v.readyState) v.currentTime = t;
-    else v.addEventListener('loadedmetadata', function () { v.currentTime = t; }, { once: true });
-    v.play();
-    v.scrollIntoView({ block: 'center' });
-  });
-});
-</script>
 </body>
 </html>
